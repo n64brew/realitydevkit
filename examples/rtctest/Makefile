@@ -3,7 +3,7 @@ all: rtctest.z64
 
 BUILD_DIR = build
 # This example uses some rtc preview APIs
-LIBDRAGON_PREVIEW = 2
+RDK_PREVIEW = 2
 include $(N64_INST)/include/n64.mk
 
 OBJS = $(BUILD_DIR)/rtctest.o

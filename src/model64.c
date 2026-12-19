@@ -10,7 +10,7 @@
 #include "fmath.h"
 #include "n64sys.h"
 #include "GL/gl.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "dma.h"
 #include "model64.h"
 #include "model64_internal.h"

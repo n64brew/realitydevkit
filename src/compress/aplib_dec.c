@@ -9,7 +9,7 @@
 #ifdef N64
 #include "n64sys.h"
 #include "dma.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "debug.h"
 #include "asset.h"
 

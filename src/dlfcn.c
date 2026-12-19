@@ -15,7 +15,7 @@
 #include "asset.h"
 #include "asset_internal.h"
 #include "scratch.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "dma.h"
 #include "n64sys.h"
 #include "joypad.h"
@@ -32,7 +32,7 @@
  * @brief Interface to libdl-style dynamic linker
  *
  * The dynamic linker subsystem allows users to load code from the
- * program's DragonFS filesystem (see dfs.h). Code is stored in a custom
+ * program's DmaFS filesystem (see dfs.h). Code is stored in a custom
  * dynamically linked format (extension of .dso) to allow for loading
  * and running code placed at arbitrary memory addresses and resolving
  * external references to the main executable and other dynamically

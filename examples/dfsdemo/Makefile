@@ -6,7 +6,7 @@ include $(N64_INST)/include/n64.mk
 
 OBJS = $(BUILD_DIR)/dfsdemo.o
 
-dfsdemo.z64: N64_ROM_TITLE = "DragonFS Demo"
+dfsdemo.z64: N64_ROM_TITLE = "DmaFS Demo"
 dfsdemo.z64: $(BUILD_DIR)/dfsdemo.dfs
 
 $(BUILD_DIR)/dfsdemo.dfs: filesystem/a_directory/a_file.txt

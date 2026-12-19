@@ -12,7 +12,7 @@
 #include "wav64_ulc_internal.h"
 #include "mixer.h"
 #include "mixer_internal.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "n64sys.h"
 #include "dma.h"
 #include "samplebuffer.h"

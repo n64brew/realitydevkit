@@ -1,8 +1,8 @@
 /**
- * @file dragonfs.c
+ * @file dmafs.c
  * @author Jennifer Taylor <dragonminded@dragonminded.com>
  * @author Giovanni Bajo <giovannibajo@gmail.com>
- * @brief DragonFS
+ * @brief DmaFS
  * @ingroup dfs
  */
 #include <stdio.h>
@@ -13,7 +13,7 @@
 #include <malloc.h>
 #include <stdalign.h>
 #include <fcntl.h>
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "n64sys.h"
 #include "dma.h"
 #include "debug.h"
@@ -1115,7 +1115,7 @@ static void *__open( char *name, int flags )
     /* Always want a consistent interface */
     __dfs_chdir("/");
 
-    /* DragonFS only supports read-only access */
+    /* DmaFS only supports read-only access */
     if ((flags & O_ACCMODE) != O_RDONLY) {
         errno = EACCES;
         return NULL;
@@ -1325,12 +1325,12 @@ static int __ioctl(void *file, unsigned long cmd, void *argp)
 }
 
 /**
- * @brief Structure used for hooking DragonFS into newlib
+ * @brief Structure used for hooking DmaFS into newlib
  *
  * The following section of code is for bridging into newlib's filesystem hooks 
- * to allow posix access to DragonFS filesystem.
+ * to allow posix access to DmaFS filesystem.
  */
-static filesystem_t dragon_fs = {
+static filesystem_t dma_fs = {
     .open = __open,
     .fstat = __fstat,
     .stat = __stat,
@@ -1369,7 +1369,7 @@ static void __dfs_check_emulation(void)
 
 int dfs_init(pi_addr_t base_fs_loc)
 {
-    /* Detect if we are running on emulator accurate enough to emulate DragonFS. */
+    /* Detect if we are running on emulator accurate enough to emulate DmaFS. */
     __dfs_check_emulation();
 
     if( base_fs_loc == DFS_DEFAULT_LOCATION )
@@ -1378,7 +1378,7 @@ int dfs_init(pi_addr_t base_fs_loc)
         base_fs_loc = rompak_search_ext( ".dfs", NULL );
         if( !base_fs_loc )
         {
-            /* We could not find the DragonFS via rompak.
+            /* We could not find the DmaFS via rompak.
              * For backward compatibility, fallback to the address we used
              * to hardcode as default. */
             base_fs_loc = 0x10101000;
@@ -1403,7 +1403,7 @@ int dfs_init(pi_addr_t base_fs_loc)
     }
 
     /* Succeeded, push our filesystem into newlib */
-    attach_filesystem( "rom:/", &dragon_fs );
+    attach_filesystem( "rom:/", &dma_fs );
 
     return DFS_ESUCCESS;
 }

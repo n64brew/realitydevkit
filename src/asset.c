@@ -28,7 +28,7 @@
 #include "debug.h"
 #include "n64sys.h"
 #include "dma.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #else
 #include <stdlib.h>
 #include <assert.h>

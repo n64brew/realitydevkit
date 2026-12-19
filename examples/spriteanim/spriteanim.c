@@ -70,7 +70,7 @@ int main()
     
     //Init display
     display_init(RESOLUTION_320x240, DEPTH_16_BPP, 3, GAMMA_NONE, FILTERS_DISABLED);
-    //Init DragonFS
+    //Init DmaFS
     dfs_init(DFS_DEFAULT_LOCATION);
     //Init RDPQ
     rdpq_init();

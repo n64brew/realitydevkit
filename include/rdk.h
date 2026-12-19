@@ -48,7 +48,7 @@
 #include "tpak.h"
 #include "display.h"
 #include "dma.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "asset.h"
 #include "pifile.h"
 #include "eeprom.h"

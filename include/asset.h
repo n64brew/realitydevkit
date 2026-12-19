@@ -20,7 +20,7 @@
  * 
  * Asset filenames are always prefixed with a filesystem identifier which
  * has a syntax similar to an URL. For instance, to load a file from ROM
- * through the DragonFS filesystem, use a filename like "rom:/myfile.txt".
+ * through the DmaFS filesystem, use a filename like "rom:/myfile.txt".
  * 
  * While it is possible to simply open asset files using fopen, which supports
  * the filesystem prefix as well, the asset subsystem provides a few helpers

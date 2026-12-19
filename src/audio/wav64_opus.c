@@ -38,7 +38,7 @@
 #include "wav64_opus_internal.h"
 #include "samplebuffer.h"
 #include "debug.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "dma.h"
 #include "n64sys.h"
 #include "rspq.h"

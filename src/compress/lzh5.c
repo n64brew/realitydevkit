@@ -16,7 +16,7 @@
 #include "dma.h"
 #include "utils.h"
 #include "n64sys.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "asset.h"
 
 #else

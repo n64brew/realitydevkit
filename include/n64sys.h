@@ -181,9 +181,6 @@ extern int __boot_tvtype;
  */
 #define CachedAddr(_addr) ((void *)(((unsigned long)(_addr))&~0x20000000))
 
-/** @brief Symbol at the start of code (start of ROM contents after header) */
-extern char __libdragon_text_start[];
-
 /** @brief Symbol at the end of code, data, and sdata (set by the linker) */
 extern char __rom_end[];
 

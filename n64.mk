@@ -11,7 +11,7 @@ endif
 #   0 — using a preview API is a compile-time error (default)
 #   1 — preview APIs are usable but produce a compiler warning
 #   2 — preview APIs are fully unlocked (no diagnostics)
-RDK_PREVIEW ?= 2
+RDK_PREVIEW ?= 0
 
 # Override this if your project uses a different directory for your DFS filesystem root
 N64_MKDFS_ROOT ?= filesystem

@@ -10,10 +10,13 @@ include $(N64_INST)/include/n64.mk
 # being passed down and re-split by the shell. It is irrelevant here anyway,
 # as nothing is actually code generated.
 CHECK_CFLAGS = $(filter-out -ffile-prefix-map=%,$(N64_CFLAGS))
+CHECK_CXXFLAGS = $(filter-out -ffile-prefix-map=%,$(N64_CXXFLAGS))
 
 test:
 	@echo "    [RUN] preview"
-	N64_CC="$(N64_CC)" N64_CFLAGS="$(CHECK_CFLAGS)" $(SOURCE_DIR)/check.sh
+	N64_CC="$(N64_CC)" N64_CFLAGS="$(CHECK_CFLAGS)" \
+	N64_CXX="$(N64_CXX)" N64_CXXFLAGS="$(CHECK_CXXFLAGS)" \
+	N64_INCLUDEDIR="$(N64_INCLUDEDIR)" $(SOURCE_DIR)/check.sh
 
 ifneq ($(V),1)
 .SILENT:

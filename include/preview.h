@@ -18,7 +18,8 @@
  * including n64.mk:
  *
  * * `0` — using a preview API is a hard error (default)
- * * `1` — preview APIs are usable but each use produces a warning
+ * * `1` — preview APIs are usable; function and symbol uses produce warnings,
+ *   and including a preview header produces a compiler notice
  * * `2` — preview APIs are fully unlocked (no diagnostics)
  *
  * There are three ways of marking an API as preview:
@@ -60,10 +61,11 @@
  * @def LIBDRAGON_PREVIEW_HEADER
  * @brief Gate a whole header when preview APIs are disabled
  *
- * Put this at the top of a header to make its inclusion an error (or a warning
- * in warning mode). Only use it for headers that are not reachable from
- * rdk.h, otherwise every stable project would fail to build. Mark single
- * entry points with #LIBDRAGON_PREVIEW_API or #LIBDRAGON_PREVIEW_SYM instead.
+ * Put this at the top of a header to make its inclusion an error (or a notice
+ * in warning mode). GCC reports the notice as a note, even with -Werror.
+ * Only use it for headers that are not reachable from rdk.h, otherwise every
+ * stable project would fail to build. Mark single entry points with
+ * #LIBDRAGON_PREVIEW_API or #LIBDRAGON_PREVIEW_SYM instead.
  */
 
 /**
@@ -125,22 +127,11 @@
 #define LIBDRAGON_PREVIEW_SYM
 #elif defined(LIBDRAGON_PREVIEW) && (LIBDRAGON_PREVIEW) == 1
 #define LIBDRAGON_HAVE_PREVIEW 1
-// Whole-header gate: declare a deprecated unused object so including the
-// header warns, without tripping -Werror (n64.mk exempts deprecated-declarations).
-// Installed headers live on the compiler's system include path, where GCC
-// normally suppresses diagnostics — temporarily enable -Wsystem-headers so the
-// warning still fires. __LINE__ keeps the names unique across gated headers.
-#define __LIBDRAGON_PREVIEW_HEADER_PASTE2(a, b) a##b
-#define __LIBDRAGON_PREVIEW_HEADER_PASTE(a, b) __LIBDRAGON_PREVIEW_HEADER_PASTE2(a, b)
-#define __LIBDRAGON_PREVIEW_HEADER_IMPL(uniq) \
-    _Pragma("GCC diagnostic push") \
-    _Pragma("GCC diagnostic warning \"-Wsystem-headers\"") \
-    typedef int __attribute__((deprecated(__LIBDRAGON_PREVIEW_MSG_WARN))) \
-        __LIBDRAGON_PREVIEW_HEADER_PASTE(__libdragon_ph_t, uniq); \
-    static __LIBDRAGON_PREVIEW_HEADER_PASTE(__libdragon_ph_t, uniq) \
-        __LIBDRAGON_PREVIEW_HEADER_PASTE(__libdragon_ph_v, uniq) __attribute__((unused)); \
-    _Pragma("GCC diagnostic pop")
-#define LIBDRAGON_PREVIEW_HEADER __LIBDRAGON_PREVIEW_HEADER_IMPL(__LINE__)
+// A message pragma remains visible in system headers and nonfatal under
+// -Werror without changing diagnostic state. GCC reports it as a note;
+// function and symbol uses still produce deprecated-declarations warnings.
+#define LIBDRAGON_PREVIEW_HEADER \
+    __LIBDRAGON_PREVIEW_PRAGMA(message(__LIBDRAGON_PREVIEW_MSG_WARN))
 #define LIBDRAGON_PREVIEW_API __attribute__((deprecated(__LIBDRAGON_PREVIEW_MSG_WARN)))
 #define LIBDRAGON_PREVIEW_SYM __attribute__((deprecated(__LIBDRAGON_PREVIEW_MSG_WARN)))
 #elif defined(LIBDRAGON_PREVIEW) && (LIBDRAGON_PREVIEW) != 0

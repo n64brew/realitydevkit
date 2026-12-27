@@ -148,7 +148,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Gate a whole header when preview APIs are disabled. </p>
-<p>Put this at the top of a header to make its inclusion an error (or a warning in warning mode). Only use it for headers that are not reachable from <a class="el" href="rdk_8h.html" title="Main include file for programs seeking to link against RDK.">rdk.h</a>, otherwise every stable project would fail to build. Mark single entry points with <a class="el" href="#ab1912250c8ac23a2fa1af9360cb533bd" title="Mark a function as preview.">LIBDRAGON_PREVIEW_API</a> or <a class="el" href="#a572abc74ab231c6e09d820743458e033" title="Mark a field, enumerator or global as preview.">LIBDRAGON_PREVIEW_SYM</a> instead. </p>
+<p>Put this at the top of a header to make its inclusion an error (or a notice in warning mode). GCC reports the notice as a note, even with -Werror. Only use it for headers that are not reachable from <a class="el" href="rdk_8h.html" title="Main include file for programs seeking to link against RDK.">rdk.h</a>, otherwise every stable project would fail to build. Mark single entry points with <a class="el" href="#ab1912250c8ac23a2fa1af9360cb533bd" title="Mark a function as preview.">LIBDRAGON_PREVIEW_API</a> or <a class="el" href="#a572abc74ab231c6e09d820743458e033" title="Mark a field, enumerator or global as preview.">LIBDRAGON_PREVIEW_SYM</a> instead. </p>
 
 </div>
 </div>
@@ -188,7 +188,7 @@ Macros</h2></td></tr>
 <div class="line">    <a class="code hl_define" href="#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a> <span class="keywordtype">int</span> b;   <span class="comment">// always present in the layout</span></div>
 <div class="line">};</div>
 <div class="line"><span class="keyword">enum</span> { OLD = 0, NEW <a class="code hl_define" href="#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a> = 1 };</div>
-<div class="ttc" id="apreview_8h_html_a572abc74ab231c6e09d820743458e033"><div class="ttname"><a href="#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_SYM</div><div class="ttdoc">Mark a field, enumerator or global as preview.</div><div class="ttdef"><b>Definition</b> preview.h:150</div></div>
+<div class="ttc" id="apreview_8h_html_a572abc74ab231c6e09d820743458e033"><div class="ttname"><a href="#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_SYM</div><div class="ttdoc">Mark a field, enumerator or global as preview.</div><div class="ttdef"><b>Definition</b> preview.h:141</div></div>
 </div><!-- fragment --><p>Do <b>not</b> put this on a typedef that is still mentioned later in the same header (eg: in function signatures): <code>unavailable</code> would then make the header itself fail to compile under stable.</p>
 <dl class="section note"><dt>Note</dt><dd>On GCC, designated initializers (<code></code>.field = ...) of an unavailable field are currently not diagnosed (Clang does diagnose them). </dd>
 <dd>
@@ -199,7 +199,7 @@ In warning mode this expands to <code>deprecated</code> rather than <code>unavai
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Dec 21 2026 20:00:40 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

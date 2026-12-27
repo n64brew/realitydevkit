@@ -14,7 +14,7 @@ N64_INCLUDEDIR = $(CURDIR)/include
 # N64_BACKTRACE_FILE_PREFIX is exposed from n64.mk, so we can use it to set the
 # prefix for RDK. It is still possible to override this when running make
 # for RDK specifically via a make override.
-N64_BACKTRACE_FILE_PREFIX=rdk
+N64_BACKTRACE_FILE_PREFIX=realitydevkit
 
 RDK_CFLAGS = -I$(CURDIR)/src -D__RDK_INTERNAL_BUILD
 

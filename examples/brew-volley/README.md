@@ -4,7 +4,7 @@ This is a modified MULLER Marian's (tfmoe__) entry for the N64brew Game Jam #4 (
 
 The game should be played with two controllers.
 
-This example shows how one can easily build a simple game with preview RDK using RDPQ library.
+This example shows how one can easily build a simple game with RDK using the RDPQ library.
 
 # Assets attributions
 

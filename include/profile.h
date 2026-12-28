@@ -10,20 +10,29 @@
 #include "n64sys.h"
 #include <stdint.h>
 
+// Keep compatibility with pre-rename macro
+#ifdef LIBDRAGON_PROFILE
+#pragma GCC diagnostic push
+#pragma GCC diagnostic warning "-Wcpp"
+#warning "LIBDRAGON_PROFILE is deprecated. Set RDK_PROFILE instead."
+#pragma GCC diagnostic pop
+#define RDK_PROFILE LIBDRAGON_PROFILE
+#endif
+
 /** 
  * @brief Enable/disable of the profiler.
  * 
  * You can define this to 0 at compile-time if you want to keep PROFILE_*
  * calls in your code but otherwise ignore them.
  */
-#ifndef LIBDRAGON_PROFILE
-#define LIBDRAGON_PROFILE 1
+#ifndef RDK_PROFILE
+#define RDK_PROFILE 1
 #endif
 
 // On PC, always disable the profiler.
 #ifndef N64
-#undef LIBDRAGON_PROFILE
-#define LIBDRAGON_PROFILE 0
+#undef RDK_PROFILE
+#define RDK_PROFILE 0
 #endif
 
 #ifdef __cplusplus
@@ -178,7 +187,7 @@ inline void __profile_record(int slot, int32_t len) {
 }
 ///@endcond
 
-#if LIBDRAGON_PROFILE
+#if RDK_PROFILE
 	#include "emux.h"
 	#include "pputils.h"
 
@@ -291,7 +300,7 @@ inline void __profile_record(int slot, int32_t len) {
 	#define PROFILE_SCOPE(slot)     for (bool __prof_once_##slot = true; __prof_once_##slot; __prof_once_##slot = false)
 	///@endcond
 
-#endif /* LIBDRAGON_PROFILE */
+#endif /* RDK_PROFILE */
 
 #ifdef __cplusplus
 }

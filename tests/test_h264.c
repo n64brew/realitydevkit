@@ -1,4 +1,4 @@
-#define LIBDRAGON_PROFILE 0
+#define RDK_PROFILE 0
 #include <rdk.h>
 #include <malloc.h>
 #include <stdint.h>

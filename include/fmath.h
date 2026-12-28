@@ -42,7 +42,7 @@
  * for all inputs).
  *
  * All the functions defined by this library prefixed with "fm_" (eg: #fm_sinf).
- * It is possible to define the preprocess macro LIBDRAGON_FAST_MATH to
+ * It is possible to define the preprocess macro RDK_FAST_MATH to
  * additionally define macros that override the standard library functions,
  * so that calling `sinf(x)` will actually invoke `fm_sinf(x)`.
  * 
@@ -310,6 +310,14 @@ RDK_PREVIEW_API
 float fm_wrap_angle(float angle);
 
 #ifdef LIBDRAGON_FAST_MATH
+#pragma GCC diagnostic push
+#pragma GCC diagnostic warning "-Wcpp"
+#warning "LIBDRAGON_FAST_MATH is deprecated. Set RDK_FAST_MATH instead."
+#pragma GCC diagnostic pop
+#define RDK_FAST_MATH
+#endif
+
+#ifdef RDK_FAST_MATH
     #define truncf(x)     fm_truncf(x)
     #define floorf(x)     fm_floorf(x)
     #define ceilf(x)      fm_ceilf(x)

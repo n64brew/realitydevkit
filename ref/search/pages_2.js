@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['libdragon_0',['libdragon',['../index.html',1,'']]],
-  ['list_1',['Deprecated List',['../deprecated.html',1,'']]]
+  ['kit_0',['Reality Development Kit',['../index.html',1,'']]]
 ];

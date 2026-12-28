@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: rdpq_mat.h Source File</title>
+<title>Reality Development Kit: rdpq_mat.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="rdpq__mat_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="preprocessor">#ifndef LIBDRAGON_RDPQ_MAT_H</span></div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="preprocessor">#define LIBDRAGON_RDPQ_MAT_H</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="preprocessor">#ifndef RDK_RDPQ_MAT_H</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="preprocessor">#define RDK_RDPQ_MAT_H</span></div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span></div>
@@ -113,22 +113,22 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="keywordtype">bool</span> __rdpq_mat_ext_get_string(rdpq_mat_t *mat, uint32_t ext_key, <span class="keywordtype">char</span> **value);</div>
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="keywordtype">bool</span> __rdpq_mat_ext_get_float(rdpq_mat_t *mat, uint32_t ext_key, <span class="keywordtype">float</span> *value);</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><a class="code hl_struct" href="rdpq__mat__internal_8h.html#structrdpq__matdb__t">rdpq_matdb_t</a>* <a class="code hl_function" href="rdpq__mat_8h.html#a9e0deee80bb3db2fcaf52d3fefe91b78">rdpq_matdb_open</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *filename);</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="keywordtype">void</span> <a class="code hl_function" href="rdpq__mat_8h.html#af4759a45cc8917bff49ef6f4ecc60677">rdpq_matdb_close</a>(<a class="code hl_struct" href="rdpq__mat__internal_8h.html#structrdpq__matdb__t">rdpq_matdb_t</a>* mdb);</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>rdpq_mat_t* <a class="code hl_function" href="rdpq__mat_8h.html#aa172ffc8672665fc7a2fd39a4045a669">rdpq_matdb_load</a>(<a class="code hl_struct" href="rdpq__mat__internal_8h.html#structrdpq__matdb__t">rdpq_matdb_t</a>* mdb, <span class="keyword">const</span> <span class="keywordtype">char</span> *mat_name);</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>rdpq_mat_t* <a class="code hl_function" href="rdpq__mat_8h.html#a2d703c175dee2e4c8de6dd852a096ce5">rdpq_mat_load_buf</a>(<span class="keywordtype">void</span> *buf, <span class="keywordtype">int</span> size);</div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span><span class="keywordtype">void</span> <a class="code hl_function" href="rdpq__mat_8h.html#a043e4f8dc479eb95b9bb4a7029b70d0d">rdpq_mat_draw_begin</a>(rdpq_mat_t *mat);</div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span> </div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span><span class="keywordtype">void</span> <a class="code hl_function" href="rdpq__mat_8h.html#a89221bdf04e68e02d365e52d6d5e5506">rdpq_mat_draw_end</a>(rdpq_mat_t *mat);</div>
 <div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span> </div>
 <div class="foldopen" id="foldopen00199" data-start="" data-end="">
@@ -152,11 +152,11 @@ $(function(){ initResizable(false); });
 </div>
 <div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span> </div>
 <div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span> </div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span><span class="keywordtype">void</span> <a class="code hl_function" href="rdpq__mat_8h.html#ac135a91b365bf88bdb8037eed8f7b613">rdpq_mat_free</a>(rdpq_mat_t *mat);</div>
 <div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span> </div>
 <div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span> </div>
-<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span><span class="keywordtype">void</span> <a class="code hl_function" href="rdpq__mat_8h.html#ad5b093602dd4a547fe1b5b2eff36c893">rdpq_mat_set_texture_path</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *path);</div>
 <div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span> </div>
 <div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span><span class="preprocessor">#ifdef __cplusplus</span></div>
@@ -165,7 +165,7 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span> </div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_ab1912250c8ac23a2fa1af9360cb533bd"><div class="ttname"><a href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
+<div class="ttc" id="apreview_8h_html_aa0bbf76fdfa254bf7b62be5c60816123"><div class="ttname"><a href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div><div class="ttdeci">#define RDK_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
 <div class="ttc" id="ardpq__mat_8h_html_a043e4f8dc479eb95b9bb4a7029b70d0d"><div class="ttname"><a href="rdpq__mat_8h.html#a043e4f8dc479eb95b9bb4a7029b70d0d">rdpq_mat_draw_begin</a></div><div class="ttdeci">void rdpq_mat_draw_begin(rdpq_mat_t *mat)</div><div class="ttdoc">Activate a material by configuring the RDP state and uploading textures to TMEM.</div><div class="ttdef"><b>Definition</b> rdpq_mat.c:256</div></div>
 <div class="ttc" id="ardpq__mat_8h_html_a2d703c175dee2e4c8de6dd852a096ce5"><div class="ttname"><a href="rdpq__mat_8h.html#a2d703c175dee2e4c8de6dd852a096ce5">rdpq_mat_load_buf</a></div><div class="ttdeci">rdpq_mat_t * rdpq_mat_load_buf(void *buf, int size)</div><div class="ttdoc">Load a single material from a raw buffer.</div><div class="ttdef"><b>Definition</b> rdpq_mat.c:249</div></div>
 <div class="ttc" id="ardpq__mat_8h_html_a89221bdf04e68e02d365e52d6d5e5506"><div class="ttname"><a href="rdpq__mat_8h.html#a89221bdf04e68e02d365e52d6d5e5506">rdpq_mat_draw_end</a></div><div class="ttdeci">void rdpq_mat_draw_end(rdpq_mat_t *mat)</div><div class="ttdoc">Deactivate a material after drawing with it.</div><div class="ttdef"><b>Definition</b> rdpq_mat.c:353</div></div>
@@ -179,7 +179,7 @@ $(function(){ initResizable(false); });
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

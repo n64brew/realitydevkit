@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: sf64_midi.c File Reference</title>
+<title>Reality Development Kit: sf64_midi.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
   <div class="summary">
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">sf64_midi.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
+  <div class="headertitle"><div class="title">sf64_midi.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -178,7 +178,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Return the synthesizer as a <a class="el" href="midi__target_8h.html#structmidi__target__t" title="Opaque MIDI target (synth backend).">midi_target_t</a> for MID64 playback. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000441">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000441">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Controllers mapped: CC7 volume, CC11 expression, CC10 pan, CC64 sustain, CC0/CC32 bank select, CC6/CC38/CC100/CC101 RPN (pitch bend sensitivity), CC120 All Sound Off, CC121 Reset All Controllers, CC123 All Notes Off. <a class="el" href="midi__target_8h.html#a2a0031166715a7afe14c6e6ea8ec53e8" title="Apply a system-level reset (e.g. GM1 System On). May be NULL.">midi_target_ops_t::system_reset</a> handles GM1 System On. </p>
 
 </div>
@@ -203,7 +203,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Select Native or General MIDI Level 1 semantics. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000443">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000443">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Does not silence voices or reset controllers. GM1 System On both switches to <a class="el" href="sf64__synth_8h.html#af4d80ef4405da4fcef92bea0d1d90963acec9bcf186e269ec86fdec09df96ea47" title="General MIDI Level 1 (channel 10 = percussion)">SF64_MODE_GM1</a> and performs a full reset via <a class="el" href="midi__target_8h.html#a2a0031166715a7afe14c6e6ea8ec53e8" title="Apply a system-level reset (e.g. GM1 System On). May be NULL.">midi_target_ops_t::system_reset</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -231,7 +231,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Current <a class="el" href="sf64__synth_8h.html#af4d80ef4405da4fcef92bea0d1d90963" title="MIDI semantics mode for sf64_synth_t.">sf64_synth_mode_t</a>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000444">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000444">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">synth</td><td>Synthesizer </td></tr>
@@ -271,7 +271,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Select bank and program for subsequent notes on <code>midi_channel</code>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000447">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000447">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Does not affect notes that are already sounding on that channel.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -311,7 +311,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Set MIDI CC7 volume for <code>midi_channel</code> (0–127). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000448">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000448">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Applies immediately to notes already sounding on that channel.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -349,7 +349,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Mute or unmute a MIDI channel (debug / mixer-style solo). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000449">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000449">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>When muted, new note-ons are ignored and sounding voices on that channel are hard-cut. Survives MIDI resets and CC7 volume; not part of GM protocol.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -387,7 +387,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Set MIDI CC11 expression for <code>midi_channel</code> (0–127). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000450">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000450">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Same voice-update rules as <a class="el" href="sf64__synth_8h.html#a786439dcc9cadc8dbdfb7187f6f208ec" title="Set MIDI CC7 volume for midi_channel (0–127).">sf64_synth_set_volume</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -425,7 +425,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Set MIDI CC10 pan for <code>midi_channel</code> (0 = left, 64 = center, 127 = right). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000451">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000451">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Combined with each region's pan. Same voice-update rules as volume.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -463,7 +463,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Set pitch bend for <code>midi_channel</code> (0–16383, center 8192). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000452">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000452">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Updates the pitch of notes already sounding on that channel. The bend spans the channel pitch range (default ±200 cents; changeable via RPN).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -501,7 +501,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Set MIDI CC64 sustain pedal for <code>midi_channel</code> (0–127). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000453">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000453">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Values <code>&gt;= 64</code> hold the pedal: note-offs keep sounding until the pedal is released (<code>&lt; 64</code>).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -546,7 +546,7 @@ Variables</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

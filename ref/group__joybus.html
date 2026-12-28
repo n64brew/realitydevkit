@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: Joybus Subsystem</title>
+<title>Reality Development Kit: Joybus Subsystem</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
 <a href="#typedef-members">Typedefs</a> &#124;
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">Joybus Subsystem<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">Joybus Subsystem<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -773,7 +773,7 @@ Transfer Pak "Powered-On" status bit. </td></tr>
 </div><!-- fragment -->
 <p>Execute a Joybus command struct synchronously. </p>
 <p>This macro is a convenience wrapper around <a class="el" href="#gab9ed6f44c13006456f30709a48e122d0" title="Execute a Joybus command synchronously on the given port.">joybus_exec_cmd</a> that uses the send and recv fields of the struct to set the proper arguments.</p>
-<p>This is not a stable feature of the libdragon API and should be considered experimental!</p>
+<p>This is not a stable feature of the RDK API and should be considered experimental!</p>
 <p>The usage of this macro will likely change as a result of the ongoing effort to integrate the multitasking kernel with asynchronous operations.</p>
 <dl class="section note"><dt>Note</dt><dd>This operation is slow: it blocks until the command completes. Calling this multiple times per frame may cause audio and video stuttering.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1192,7 +1192,7 @@ Transfer Pak "Powered-On" status bit. </td></tr>
 </div><div class="memdoc">
 
 <p>Initialize the Joybus subsystem, and background detection support. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000185">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000185">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function starts the Joybus subsystem. It begins periodically monitoring all the controller ports (by default, once per second), to check whether new Joybus devices (normally, controllers) are plugged-in or removed.</p>
 <p>Libraries can register callbacks to be notified of detection events for any type of device via <a class="el" href="#ga8514d2dd3f712dbe316e6e74f7a37e89" title="Register a callback to be notified of Joybus detection events.">joybus_register_detection_callback</a>. </p>
 
@@ -1214,7 +1214,7 @@ Transfer Pak "Powered-On" status bit. </td></tr>
 </div><div class="memdoc">
 
 <p>Deinitialize the joybus subsystem and detection support. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000186">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000186">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -1279,7 +1279,7 @@ This function is not part of the public API yet because we want to evaluate the 
 </div><div class="memdoc">
 
 <p>Write a 64-byte block of data to the PIF and read the 64-byte result. </p>
-<p>This function is not a stable feature of the libdragon API and should be considered experimental!</p>
+<p>This function is not a stable feature of the RDK API and should be considered experimental!</p>
 <p>The usage of this function will likely change as a result of the ongoing effort to integrate the multitasking kernel with asynchronous operations.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1337,7 +1337,7 @@ This function is not part of the public API yet because we want to evaluate the 
 <p>For convenience, there is a <a class="el" href="#gab66a8f8b5399fc6a3499fee9bf62c477" title="Execute a Joybus command struct synchronously.">joybus_exec_cmd_struct</a> macro that uses the send and recv fields of a command struct to call this function with the proper send_len and recv_len arguments.</p>
 <p>This function only sends a single command to a single port. For sending a command to multiple ports simultaneously, use <a class="el" href="#ga6d62432ce8ecd83cd1588716fd28fdb7" title="Write a 64-byte block of data to the PIF and read the 64-byte result.">joybus_exec</a> instead.</p>
 <p>For reading controllers, use the <a class="el" href="group__joypad.html">Joypad Subsystem</a> instead.</p>
-<p>This function is not a stable feature of the libdragon API and should be considered experimental!</p>
+<p>This function is not a stable feature of the RDK API and should be considered experimental!</p>
 <p>The usage of this function will likely change as a result of the ongoing effort to integrate the multitasking kernel with asynchronous operations.</p>
 <dl class="section note"><dt>Note</dt><dd>This function is slow: it blocks until the command completes. Calling this function multiple times per frame may cause audio and video stuttering.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1373,7 +1373,7 @@ This function is not part of the public API yet because we want to evaluate the 
 </div><div class="memdoc">
 
 <p>Register a callback to be notified of Joybus detection events. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000187">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000187">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function registers a callback to be called whenever a Joybus device is plugged in or removed. The callback is called under interrupt, so it should either issue followup joybus commands asynchronously (via <a class="el" href="#ga244b4723690e3c15da23bdbfda2cb7d1" title="Execute an asynchronous joybus message.">joybus_exec_async</a>), or arrange to handle the event later in a safer context.</p>
 <p>Multiple callbacks can be registered and they will all receive events for all devices on all ports. To unregister a callback, use <a class="el" href="#ga556bad5eb1297dba0f926f20ea6a1c32" title="Unregister a callback for Joybus detection events.">joybus_unregister_detection_callback</a>.</p>
 <p>If you are building support for a specific joybus device, you should register your callback, filter events for the device identifier you support, and handle them accordingly.</p>
@@ -1409,7 +1409,7 @@ This function is not part of the public API yet because we want to evaluate the 
 </div><div class="memdoc">
 
 <p>Unregister a callback for Joybus detection events. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000188">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000188">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">callback</td><td>The callback function to unregister. </td></tr>
@@ -1436,7 +1436,7 @@ This function is not part of the public API yet because we want to evaluate the 
 </div><div class="memdoc">
 
 <p>Immediately poll all Joybus ports for connected devices. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000189">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000189">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function immediately polls all Joybus ports for connected devices, and calls any registered hotplug callbacks if any device was connected or disconnected.</p>
 <p>Normally, the Joybus subsystem automatically polls all ports once per second. This function can be used to force an immediate poll, for example after initializing the Joybus subsystem via <a class="el" href="#ga8f4ce40c87b3a5eff4eb74a134d96849" title="Initialize the Joybus subsystem, and background detection support.">joybus_init</a>. </p>
 
@@ -1478,7 +1478,7 @@ This function is not part of the public API yet because we want to evaluate the 
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

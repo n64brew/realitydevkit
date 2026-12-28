@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: xm64.h File Reference</title>
+<title>Reality Development Kit: xm64.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
   <div class="summary">
 <a href="#nested-classes">Data Structures</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">xm64.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
+  <div class="headertitle"><div class="title">xm64.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -151,7 +151,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>xm64player_close</b> 
 <dl class="section author"><dt>Author</dt><dd>Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a> </dd></dl>
 <p>This module implements a player of the .XM64 file format, which is based on the Fast Tracker II .XM module format.</p>
 <p>The playback relies on the mixer (<a class="el" href="mixer_8h.html" title="RSP Audio mixer.">mixer.h</a>), as it uses it to perform the actual channel playing and mixing. It will use one mixer channel per each XM channel. You need to initialize the mixer (via mixer_init) before using <a class="el" href="#structxm64player__t" title="Player of a .XM64 file.">xm64player_t</a>.</p>
-<p>The actual XM player is based on libxm (<a href="https://github.com/Artefact2/libxm">https://github.com/Artefact2/libxm</a>), a very fast and accurate XM player library that has been adapted for usage in libdragon on N64. The main changes are:</p>
+<p>The actual XM player is based on libxm (<a href="https://github.com/Artefact2/libxm">https://github.com/Artefact2/libxm</a>), a very fast and accurate XM player library that has been adapted for usage in RDK on N64. The main changes are:</p>
 <ul>
 <li>Usage of the custom XM64 format. This formats is a serialization of the internal libxm context (<code>xm_context_t</code>), and allows us to do some required preprocessing (such as unrolling ping-pong loops which are not supported by the mixer), and to load the whole file with one single memory allocation to avoid heap fragmentation.</li>
 <li>Loading of XM patterns is done on the fly rather than all in advance, to save RAM. Patterns are also recompressed using a RLE derivative which is more efficient and still fast to decompress.</li>
@@ -555,7 +555,7 @@ tick</td>
 </div><div class="memdoc">
 
 <p>Configure the directory where external samples are stored. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000540">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000540">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is used to set the directory where the external samples are stored. It is only used for XM64 files that use external samples.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -569,7 +569,7 @@ tick</td>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: Preview APIs</title>
+<title>Reality Development Kit: Preview APIs</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -87,7 +87,7 @@ $(function(){ initResizable(false); });
 <div class="header">
   <div class="summary">
 <a href="#files">Files</a>  </div>
-  <div class="headertitle"><div class="title">Preview APIs<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a></div></div></div>
+  <div class="headertitle"><div class="title">Preview APIs<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -102,7 +102,7 @@ Files</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <p>Preview APIs may change without notice. </p>
-<p>libdragon's APIs are either stable or preview. Stable APIs are guaranteed to remain working without breakage. Preview APIs may change without notice, potentially causing project breakage.</p>
+<p>RDK's APIs are either stable or preview. Stable APIs are guaranteed to remain working without breakage. Preview APIs may change without notice, potentially causing project breakage.</p>
 <p>Preview APIs are locked by default: using one is a compile time error, unless the project opts in by setting <code>LIBDRAGON_PREVIEW</code> in its Makefile, before including n64.mk:</p>
 <ul>
 <li><code>0</code> — using a preview API is a hard error (default)</li>
@@ -111,15 +111,15 @@ Files</h2></td></tr>
 </ul>
 <p>There are three ways of marking an API as preview:</p>
 <ul>
-<li><a class="el" href="preview_8h.html#abd1dd150533350bdb28bb6d1fcd74d9b" title="Gate a whole header when preview APIs are disabled.">LIBDRAGON_PREVIEW_HEADER</a> locks a whole header. This is only meant for the few headers that the user is expected to include explicitly (eg: GL/gl.h).</li>
-<li><a class="el" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd" title="Mark a function as preview.">LIBDRAGON_PREVIEW_API</a> locks a function.</li>
-<li><a class="el" href="preview_8h.html#a572abc74ab231c6e09d820743458e033" title="Mark a field, enumerator or global as preview.">LIBDRAGON_PREVIEW_SYM</a> locks non-function declarations. Most headers are pulled in by <a class="el" href="rdk_8h.html" title="Main include file for programs seeking to link against RDK.">rdk.h</a>, so they must stay includable even in stable projects.</li>
+<li><a class="el" href="preview_8h.html#a10aa5120d20ce3599aa54d29fea88f86" title="Gate a whole header when preview APIs are disabled.">RDK_PREVIEW_HEADER</a> locks a whole header. This is only meant for the few headers that the user is expected to include explicitly (eg: GL/gl.h).</li>
+<li><a class="el" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123" title="Mark a function as preview.">RDK_PREVIEW_API</a> locks a function.</li>
+<li><a class="el" href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad" title="Mark a field, enumerator or global as preview.">RDK_PREVIEW_SYM</a> locks non-function declarations. Most headers are pulled in by <a class="el" href="rdk_8h.html" title="Main include file for programs seeking to link against RDK.">rdk.h</a>, so they must stay includable even in stable projects.</li>
 </ul>
-<dl class="section note"><dt>Note</dt><dd>libdragon itself is always built with preview enabled, so a single libdragon.a serves both stable and preview projects. This means that a preview API must never change the layout of a type, the body of an inline function or the value of a macro that stable code can also see, otherwise the library and the project would silently disagree on the ABI. Stable and preview builds must only differ in <em>which</em> declarations are usable, never in <em>how</em> they are defined. For the same reason, a preview type must never appear in a stable structure nor in the signature of a stable function, as that would make the stable API unstable as well. New fields on a stable struct must stay in the layout for everyone and be locked with <a class="el" href="preview_8h.html#a572abc74ab231c6e09d820743458e033" title="Mark a field, enumerator or global as preview.">LIBDRAGON_PREVIEW_SYM</a>: hiding them behind "#if" would change <code>sizeof</code> between the library and a stable project. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>RDK itself is always built with preview enabled, so a single librdk.a serves both stable and preview projects. This means that a preview API must never change the layout of a type, the body of an inline function or the value of a macro that stable code can also see, otherwise the library and the project would silently disagree on the ABI. Stable and preview builds must only differ in <em>which</em> declarations are usable, never in <em>how</em> they are defined. For the same reason, a preview type must never appear in a stable structure nor in the signature of a stable function, as that would make the stable API unstable as well. New fields on a stable struct must stay in the layout for everyone and be locked with <a class="el" href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad" title="Mark a field, enumerator or global as preview.">RDK_PREVIEW_SYM</a>: hiding them behind "#if" would change <code>sizeof</code> between the library and a stable project. </dd></dl>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

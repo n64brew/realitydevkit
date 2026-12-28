@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: yuv.h File Reference</title>
+<title>Reality Development Kit: yuv.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -94,7 +94,7 @@ $(function(){ initResizable(false); });
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">yuv.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__video.html">Video Subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">yuv.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__video.html">Video Subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -489,7 +489,7 @@ RSPQ block containing the blitting operation. </td></tr>
 <p>To blit a full frame, you can use <a class="el" href="#a3bbd485f18a92a9c5d93d4cee60e4ce3" title="Blit a 3-planes YUV frame into the current RDP framebuffer.">yuv_tex_blit</a>, which is similar to <a class="el" href="rdpq__tex_8c.html#a3a74ebb71eafae1b357a40417916854c" title="Blit a surface to the active framebuffer.">rdpq_tex_blit</a> as it allows to copy an arbitrary sized frame and apply transformations to it (typically, scaling or flipping).</p>
 <p>To playback a video at maximum performance, it is recommended to use <a class="el" href="#structyuv__blitter__t" title="An optimized YUV blitter, meant for drawing multiple frames.">yuv_blitter_t</a> instead. A blitter is an object that can be used to perform multiple frame conversions with the same parameters (same input size, same output size, same scaling and alignment). It is similar to <a class="el" href="rdpq__tex_8c.html#a3a74ebb71eafae1b357a40417916854c" title="Blit a surface to the active framebuffer.">rdpq_tex_blit</a> in concept, but it precalculates most of the computations using a rspq block (see <a class="el" href="rspq__internal_8h.html#structrspq__block__t" title="A rspq block: pre-recorded array of commands.">rspq_block_t</a> for more information), so that any time a conversion is needed, it is completely offloaded to the RSP+RDP with almost zero CPU overhead.</p>
 <p>You can create a <a class="el" href="#structyuv__blitter__t" title="An optimized YUV blitter, meant for drawing multiple frames.">yuv_blitter_t</a> using <a class="el" href="#a8e309e399dc5297577e0dca8c9860912" title="Create a YUV blitter optimized for rendering multiple frames with.">yuv_blitter_new</a> (which accepts parameters identical to <a class="el" href="#a3bbd485f18a92a9c5d93d4cee60e4ce3" title="Blit a 3-planes YUV frame into the current RDP framebuffer.">yuv_tex_blit</a>), or the most handy <a class="el" href="#a148a50a467fcb547b0237c38ff58c775" title="Create a YUV blitter optimized for FMV drawing (full screen movie player)">yuv_blitter_new_fmv</a> which accepts more high-level parameters more optimized for the use case of a full-screen full motion video player.</p>
-<p>Initialize the YUV conversion library. </p><dl class="preview"><dt><b><a class="el" href="preview.html#_preview000541">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<p>Initialize the YUV conversion library. </p><dl class="preview"><dt><b><a class="el" href="preview.html#_preview000541">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -509,7 +509,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Shutdown the YUV conversion library. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000542">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000542">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -548,7 +548,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Calculate coefficients for a new YUV colorspace. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000543">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000543">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is mostly for documentation purposes. It can be used to create a new colorspace, by calculating its coefficients (stored into <a class="el" href="#structyuv__colorspace__t" title="A YUV colorspace.">yuv_colorspace_t</a>) from the mathematical definition of the colorspace. Most users will not need to call this function and just use one of the predefined colorspaces such as <a class="el" href="#abbf504ff529acd5443a095b5d67d93f7" title="ITU-R BT.601 TV Range colorspace (DEFAULT).">YUV_BT601_TV</a>.</p>
 <p>A YUV colorspace is defined by three constants normally called Kr, Kg, Kb. Since the sum of these three constants must be 1.0, normally only two are provided (by convention, Kr and Kb).</p>
 <p>Because of technical issues with old analog TVs, it was not possible to display the full 8-bit range of the Y,U,V components, so during the conversion the range was often restricted a bit. The range for the Y component (as an 8-bit unsigned integer) is defined via the minimum allowed value <code>y0</code> and the number of possible values <code>yrange</code> &ndash; so the last allowed value is y0+yrange-1. The range for the U,V components (as 8-bit signed integers) is specified in <code>crange</code> and is always assumed to be centered around 0 (so the allowed values are -crange/2 to crange/2-1).</p>
@@ -605,7 +605,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Convert a single YUV pixel into RGB. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000544">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000544">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Convert a single YUV pixel to RGB, using the CPU. This function should be used only for non-performance critical tasks. For high-performance conversions, see the yuv_draw_frame_* functions that are hardware accelerated via the RDP.</p>
 <p>Notice that this function is not meant to be bit-exact with the RDP hardware accelerated version, but it will return values which are very close.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -661,7 +661,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Create a YUV blitter optimized for rendering multiple frames with. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000545">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. some possible transformation.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000545">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. some possible transformation.</dd></dl>
 <p>This function is similar to <a class="el" href="#a148a50a467fcb547b0237c38ff58c775" title="Create a YUV blitter optimized for FMV drawing (full screen movie player)">yuv_blitter_new_fmv</a> but initializes the blitter using the same interface of <a class="el" href="#a3bbd485f18a92a9c5d93d4cee60e4ce3" title="Blit a 3-planes YUV frame into the current RDP framebuffer.">yuv_tex_blit</a> or <a class="el" href="rdpq__tex_8c.html#a3a74ebb71eafae1b357a40417916854c" title="Blit a surface to the active framebuffer.">rdpq_tex_blit</a>. The interface allows to handle on-the-fly arbitrary transformations of the blitter (including scaling and rotations) and also cropping. It is indeed a superset of what is possible through <a class="el" href="#a148a50a467fcb547b0237c38ff58c775" title="Create a YUV blitter optimized for FMV drawing (full screen movie player)">yuv_blitter_new_fmv</a>, but its API might be a bit harder to use for people that just want to do a full-motion video player.</p>
 <p>In general, refer to <a class="el" href="rdpq__tex_8c.html#a3a74ebb71eafae1b357a40417916854c" title="Blit a surface to the active framebuffer.">rdpq_tex_blit</a> for more in-depth documentation related to <code>x0</code> , <code>y0</code> , and <code>parms</code> .</p>
 <p>The blitter initialized by this function must be freed with <a class="el" href="#ac23ad98bc909a862e5217501cf4927cc" title="Free the memory allocated by a blitter.">yuv_blitter_free</a> to release all allocated memory.</p>
@@ -718,7 +718,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Create a YUV blitter optimized for FMV drawing (full screen movie player) </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000546">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000546">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function creates a YUV blitter, using a configuration that is suited for full motion videos. By default (passing NULL as <code>parms</code> ), the blitter will draw each frame centered on the screen, and zooming it while maintaining its aspect ratio. Moreover, areas outside of the video will be filled with the black color. This is a good default for a full screen video player.</p>
 <p>By configuring <code>parms</code> , it is possible to tune the behavior of the player in several details: color space, alignment of the frame, type of zoom, and fill color.</p>
 <p>The blitter initialized by this function must be freed with <a class="el" href="#ac23ad98bc909a862e5217501cf4927cc" title="Free the memory allocated by a blitter.">yuv_blitter_free</a> to release all allocated memory.</p>
@@ -759,7 +759,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Perform a YUV blit using a blitter, with the specified surfaces. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000547">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000547">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function performs blitting of a YUV frame (converting it into RGB). The source frame is expected to be split into 3 planes. The conversion will be performed by a mix of RSP and RDP, and will be drawn to the currently attached surface (see <a class="el" href="rdpq__attach_8c.html#a67bd7bcd3d71538f5a10d50ba73b6b10" title="Attach the RDP to a color surface (and optionally a Z buffer)">rdpq_attach</a>).</p>
 <p>The blitter is configured at creation time with parameters that describe where to draw into the buffer, whether to perform a zoom, etc.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -788,7 +788,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Free the memory allocated by a blitter. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000548">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000548">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function release the memory allocated on a <a class="el" href="#structyuv__blitter__t" title="An optimized YUV blitter, meant for drawing multiple frames.">yuv_blitter_t</a> instance. After calling this function, the blitter instance cannot be used anymore and must be initialized again.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -834,7 +834,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><div class="memdoc">
 
 <p>Blit a 3-planes YUV frame into the current RDP framebuffer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000549">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000549">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is similar to <a class="el" href="rdpq__tex_8c.html#a3a74ebb71eafae1b357a40417916854c" title="Blit a surface to the active framebuffer.">rdpq_tex_blit</a>, but it allows to blit a YUV frame split into 3 planes. This is faster than first merging the 3 planes into a single buffer (as required by <a class="el" href="surface_8h.html#a01f43f3d6c80a7658bf729bfaf3136e1a303eb8a72aa1cd29e0314012f5bae6d3" title="Format YUV2 4:2:2 (data interleaved as YUYV)">FMT_YUV16</a>) and then blit it.</p>
 <p>This is an all-in-one function that avoids creating a <a class="el" href="#structyuv__blitter__t" title="An optimized YUV blitter, meant for drawing multiple frames.">yuv_blitter_t</a> instance, using it and then freeing it. On the other hand, it performs a lot of work on the CPU which the blitter does only one time (at creation time). Unless you only need to convert one frame, you should consider using the blitter for improved speed.</p>
 <p>For more information on how to use this function, see <a class="el" href="rdpq__tex_8c.html#a3a74ebb71eafae1b357a40417916854c" title="Blit a surface to the active framebuffer.">rdpq_tex_blit</a>.</p>
@@ -979,7 +979,7 @@ RSPQ block containing the blitting operation. </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

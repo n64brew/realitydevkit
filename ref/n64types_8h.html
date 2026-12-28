@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: n64types.h File Reference</title>
+<title>Reality Development Kit: n64types.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -91,11 +91,11 @@ $(function(){ initResizable(false); });
 <div class="header">
   <div class="summary">
 <a href="#typedef-members">Typedefs</a>  </div>
-  <div class="headertitle"><div class="title">n64types.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a></div></div></div>
+  <div class="headertitle"><div class="title">n64types.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Custom types used by libdragon.  
+<p>Custom types used by RDK.  
 <a href="#details">More...</a></p>
 
 <p><a href="n64types_8h_source.html">Go to the source code of this file.</a></p>
@@ -119,7 +119,7 @@ Typedefs</h2></td></tr>
 <tr class="separator:aa4c24059302205687e4a68dbb973d266"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Custom types used by libdragon. </p>
+<div class="textblock"><p>Custom types used by RDK. </p>
 <dl class="section author"><dt>Author</dt><dd>Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a> </dd></dl>
 </div><h2 class="groupheader">Typedef Documentation</h2>
 <a id="ad5b610fe97ee5f2bb97959c1d77c3fc3" name="ad5b610fe97ee5f2bb97959c1d77c3fc3"></a>
@@ -171,7 +171,7 @@ Typedefs</h2></td></tr>
 <p>A physical address on the MIPS bus. </p>
 <p>Physical addresses are 32-bit wide, and are used to address the memory space of the MIPS R4300 CPU. The MIPS R4300 CPU has a 32-bit address bus, and can address up to 4 GiB of memory.</p>
 <p>Physical addresses are just numbers, they cannot be used as pointers (dereferenced). To access them, you must first convert them virtual addresses using the <a class="el" href="group__n64sys.html#ga6cbe8a16157397f5f7db9faf12ab5be4" title="Create a virtual addresses in a cached segment to access a physical address.">VirtualCachedAddr</a> or <a class="el" href="group__n64sys.html#ga14c8df17b8a56f3f6d582275688e757d" title="Create a virtual addresses in an uncached segment to access a physical address.">VirtualUncachedAddr</a> macros.</p>
-<p>In general, libdragon will try to use <a class="el" href="#aaf5dda50732dd08c2496ce37ad95b0cd" title="A physical address on the MIPS bus.">phys_addr_t</a> whenever a physical address is expected or returned, and C pointers for virtual addresses. Unfortunately, not all codebase can be changed to follow this convention for backward compatibility reasons. </p>
+<p>In general, RDK will try to use <a class="el" href="#aaf5dda50732dd08c2496ce37ad95b0cd" title="A physical address on the MIPS bus.">phys_addr_t</a> whenever a physical address is expected or returned, and C pointers for virtual addresses. Unfortunately, not all codebase can be changed to follow this convention for backward compatibility reasons. </p>
 
 </div>
 </div>
@@ -208,7 +208,7 @@ Typedefs</h2></td></tr>
 </div><div class="memdoc">
 
 <p>A 64-bit virtual address (aka "pointer") </p>
-<p>VR4300 CPU supports a full 64-bit virtual address space, but this is useful only in some very niche use cases. To avoid wasting memory and performance, Libdragon uses a ILP32 ABI, meaning that C pointers are 32-bit wide (which works because MIPS64 address space has been designed to be backwards compatible with MIPS32).</p>
+<p>VR4300 CPU supports a full 64-bit virtual address space, but this is useful only in some very niche use cases. To avoid wasting memory and performance, RDK uses a ILP32 ABI, meaning that C pointers are 32-bit wide (which works because MIPS64 address space has been designed to be backwards compatible with MIPS32).</p>
 <p>In the rare cases where a full 64-bit virtual address is needed, we cannot use a C pointer, so this type is provided instead. To access the memory at this address, you must use the sys_vaddr_read* and sys_vaddr_write* functions. </p>
 
 </div>
@@ -216,7 +216,7 @@ Typedefs</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

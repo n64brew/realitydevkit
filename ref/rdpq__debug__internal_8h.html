@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: rdpq_debug_internal.h File Reference</title>
+<title>Reality Development Kit: rdpq_debug_internal.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -149,7 +149,7 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>__rdpq_debug_log_flags
 
 <p>Special detach RDRAM address. </p>
 <p>When this is set to a non-zero value, the validator will treat the address specified here as a special "detach" marker. When SET_COLOR_IMAGE or SET_Z_IMAGE are sent with this address, the validator will adjust its internal state as if the no SET_COLOR_IMAGE was ever sent, giving appropriate error messages if a drawing command is then issued.</p>
-<p>This allows libdragon to improve the user experience when the user forgets to configure the render target, explicitly telling that no render target is currently attached to RDP.</p>
+<p>This allows RDK to improve the user experience when the user forgets to configure the render target, explicitly telling that no render target is currently attached to RDP.</p>
 <p>On real hardware, when the RDP is configured to access an address in range 0x00800000 - 0x00FFFFFF, it will simply ignore all writes (and all reads return 0), so anything in that range is actually a safe value to "disable" a render target. </p>
 
 </div>
@@ -264,7 +264,7 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>__rdpq_debug_log_flags
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

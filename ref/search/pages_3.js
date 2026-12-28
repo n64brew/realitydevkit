@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['preview_20apis_0',['Preview APIs',['../preview.html',1,'']]]
+  ['list_0',['Deprecated List',['../deprecated.html',1,'']]]
 ];

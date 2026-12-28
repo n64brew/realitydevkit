@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: Real-Time Clock Subsystem</title>
+<title>Reality Development Kit: Real-Time Clock Subsystem</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
 <a href="#define-members">Macros</a> &#124;
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">Real-Time Clock Subsystem<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">Real-Time Clock Subsystem<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -253,7 +253,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>rtc_close</b> (void)<
 <p>If no hardware clock is usable, the subsystem keeps time in software for the current session only; that value does not survive reset or power loss.</p>
 <p>Initialization installs hooks so POSIX <code>gettimeofday</code> / <code>settimeofday</code> and ISO C <code>time</code> work as usual (for example <code>time(NULL)</code> for seconds since the UNIX epoch). Use <code>struct tm</code> with <code>gmtime</code>, <code>localtime</code>, and <code>mktime</code> as on any hosted C environment.</p>
 <p>Use <a class="el" href="#ga5242547032fa0271b52e361c04d22677" title="Check if the specified RTC source is usable by the subsystem.">rtc_is_source_available</a>, <a class="el" href="#ga5abdcc7db0b66202e60fb93521f9feb0" title="Get the current source clock for the subsystem.">rtc_get_source</a>, and <a class="el" href="#ga560b9ec42db4ce7b2869ebbf473fd17a" title="Switch the preferred source clock for the subsystem.">rtc_set_source</a> to query or change the active source. <a class="el" href="#ga560b9ec42db4ce7b2869ebbf473fd17a" title="Switch the preferred source clock for the subsystem.">rtc_set_source</a> resynchronizes cached time from the newly selected hardware.</p>
-<p>Each source accepts a different range of <code>time_t</code> values. Query <a class="el" href="#ga322be5d8f3f1b151c98c888ec74ffd48" title="Get the supported timestamp range for the current RTC source.">rtc_get_supported_range</a> or <a class="el" href="#gaa8a44595adc7935eed85d680295661de" title="Get the supported timestamp range for the given RTC source.">rtc_get_source_supported_range</a> instead of hard-coding limits. Roughly: Joybus is represented from 1900 through 2099 (some real chips, e.g. UltraPIF, effectively only support from 2000); 64DD uses two-digit years interpreted as 1996–1999 and 2000–2095; BBPlayer spans 2000–2099 by default (a century bit can extend the hardware range; LibDragon does not enable it automatically). The software fallback allows 1970 through 2099 (<a class="el" href="#ga6f116349f842741597622c4fef2264a2" title="Software RTC minimum timestamp (1970-01-01 00:00:00)">RTC_SOFT_TIMESTAMP_MIN</a> / <a class="el" href="#ga8c4e7de99925696480bb4e69d4c1d707" title="Software RTC maximum timestamp (2099-12-31 23:59:59)">RTC_SOFT_TIMESTAMP_MAX</a>). When the cached time would leave the active source’s range, reads wrap inside that range.</p>
+<p>Each source accepts a different range of <code>time_t</code> values. Query <a class="el" href="#ga322be5d8f3f1b151c98c888ec74ffd48" title="Get the supported timestamp range for the current RTC source.">rtc_get_supported_range</a> or <a class="el" href="#gaa8a44595adc7935eed85d680295661de" title="Get the supported timestamp range for the given RTC source.">rtc_get_source_supported_range</a> instead of hard-coding limits. Roughly: Joybus is represented from 1900 through 2099 (some real chips, e.g. UltraPIF, effectively only support from 2000); 64DD uses two-digit years interpreted as 1996–1999 and 2000–2095; BBPlayer spans 2000–2099 by default (a century bit can extend the hardware range; RDK does not enable it automatically). The software fallback allows 1970 through 2099 (<a class="el" href="#ga6f116349f842741597622c4fef2264a2" title="Software RTC minimum timestamp (1970-01-01 00:00:00)">RTC_SOFT_TIMESTAMP_MIN</a> / <a class="el" href="#ga8c4e7de99925696480bb4e69d4c1d707" title="Software RTC maximum timestamp (2099-12-31 23:59:59)">RTC_SOFT_TIMESTAMP_MAX</a>). When the cached time would leave the active source’s range, reads wrap inside that range.</p>
 <p>Writes outside the supported range fail with <a class="el" href="#ga0b0913e9150c5130ae629930f49e9928" title="RTC clock time is not representable.">RTC_EBADTIME</a>. Prefer storing game-specific “fiction time” as an offset from the wall clock rather than programming impossible dates into hardware.</p>
 <hr/><h2 class="groupheader">Data Structure Documentation</h2>
 <a name="structrtc__range__t" id="structrtc__range__t"></a>
@@ -380,7 +380,7 @@ Maximum timestamp. </td></tr>
 </div><div class="memdoc">
 
 <p>Initialize the RTC subsystem asynchronously. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000404">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000404">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Some flash carts require the RTC to be explicitly enabled before loading the ROM file. Some emulators and flash carts do not support RTC at all.</p>
 <p>This function will detect if the RTC is available and if so, will prepare the RTC so that the current time can be read from it.</p>
 <p>This will also hook the RTC into the newlib gettimeofday and settimeofday functions, so you will be able to use the ISO C time functions.</p>
@@ -429,7 +429,7 @@ Maximum timestamp. </td></tr>
 </div><div class="memdoc">
 
 <p>Get the current source clock for the subsystem. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000406">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000406">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -449,7 +449,7 @@ Maximum timestamp. </td></tr>
 </div><div class="memdoc">
 
 <p>Switch the preferred source clock for the subsystem. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000407">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000407">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>By default, the subsytem will use to the first available source, but some games may wish to specify the preferred RTC source.</p>
 <p>This function will automatically resynchronize the time with the new clock.</p>
 <dl class="retval"><dt>Return values</dt><dd>
@@ -479,7 +479,7 @@ Maximum timestamp. </td></tr>
 </div><div class="memdoc">
 
 <p>Check if the specified RTC source is usable by the subsystem. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000405">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000405">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -499,7 +499,7 @@ Maximum timestamp. </td></tr>
 </div><div class="memdoc">
 
 <p>Get the supported timestamp range for the given RTC source. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000408">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000408">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">source</td><td>the RTC source to check</td></tr>
@@ -526,7 +526,7 @@ Maximum timestamp. </td></tr>
 </div><div class="memdoc">
 
 <p>Get the supported timestamp range for the current RTC source. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000409">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000409">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>the supported timestamp range for the current source clock </dd></dl>
 
 </div>
@@ -547,7 +547,7 @@ Maximum timestamp. </td></tr>
 </div><div class="memdoc">
 
 <p>Get the string representation of an RTC error code. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000403">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000403">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -724,7 +724,7 @@ Maximum timestamp. </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: subtitles.h File Reference</title>
+<title>Reality Development Kit: subtitles.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
   <div class="summary">
 <a href="#nested-classes">Data Structures</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">subtitles.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__video.html">Video Subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">subtitles.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__video.html">Video Subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -154,7 +154,7 @@ typedef struct subrenderer_s&#160;</td><td class="memItemRight" valign="bottom">
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Subtitles API via the SUB64 format. </p>
 <dl class="section author"><dt>Author</dt><dd>Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a> </dd></dl>
-<p>SUB64 is libdragon-specific format for subtitles, created by the videoconv64 tool when converting video files with embedded subtitles, or standalone subtitle files.</p>
+<p>SUB64 is RDK-specific format for subtitles, created by the videoconv64 tool when converting video files with embedded subtitles, or standalone subtitle files.</p>
 <p>It allows to store subtitles in a linear stream of events, with each event containing a timestamp and a text string. It has very basic support for styling (bold, italic, and bold+italic), regions (just 3: bottom, top, center), and for multiple subtitles visible at the same time (up to 3: one per region).</p>
 <p>This library provides a simple API to load and parse SUB64 files. It also offers 3 different backends to visualize subtitles on the screen:</p>
 <ul>
@@ -253,8 +253,8 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Load subtitles from a SUB64 file. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000468">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
-<p>SUB64 is libdragon-specific format for subtitles, created by the videoconv64 tool when converting video files with embedded subtitles, or standalone subtitle files.</p>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000468">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<p>SUB64 is RDK-specific format for subtitles, created by the videoconv64 tool when converting video files with embedded subtitles, or standalone subtitle files.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">fn</td><td>Filename to load (including filesystem prefix, eg: "rom:/subtitles.sub64") </td></tr>
@@ -281,7 +281,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Free the subtitles handle. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000469">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000469">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function frees the subtitles handle and all the resources associated with it.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -308,7 +308,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Advance to the next frame. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000470">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000470">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function advances to the next frame. It is used to synchronize the subtitles with the video stream. It should be called once per frame.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -344,7 +344,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Get the current cue. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000471">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000471">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function returns the current cues. It is used to get the current cues to render on the screen.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -378,7 +378,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Seek to a specific frame index. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000472">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000472">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function seeks to a specific frame index. Seeking is a relatively expensive operation, and should be used only when necessary.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -406,7 +406,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Create a RDPQ-based subtitle renderer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000473">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000473">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This renderer uses the rdpq_text API to render subtitles on the screen. It is the most efficient way to render subtitles on top of videos.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -434,7 +434,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Create an EIA-608 subtitle renderer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000474">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000474">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>subrenderer_t* </dd></dl>
 
 </div>
@@ -464,7 +464,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Set a custom frame size for the subtitle renderer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000475">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000475">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>By default, the subtitle renderer assumes a frame size equal to the display size. If the video being played has a different size, this function can be used to set the correct frame size, so that subtitles are rendered in the correct position.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -502,7 +502,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Render the subtitles for the current frame. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000476">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000476">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">renderer</td><td>Subtitle renderer handle </td></tr>
@@ -530,7 +530,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><div class="memdoc">
 
 <p>Free the subtitle renderer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000477">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000477">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">renderer</td><td>Subtitle renderer handle </td></tr>
@@ -543,7 +543,7 @@ Background box color+alpha (default: no background) <p>This color is used to dra
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

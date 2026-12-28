@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: yuv.h Source File</title>
+<title>Reality Development Kit: yuv.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="yuv_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __LIBDRAGON_YUV_H</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __LIBDRAGON_YUV_H</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __RDK_YUV_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __RDK_YUV_H</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span></div>
@@ -110,10 +110,10 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="keyword">struct </span>rspq_block_s;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="keyword">typedef</span> <span class="keyword">struct </span>rspq_block_s <a class="code hl_struct" href="rspq__internal_8h.html#structrspq__block__t">rspq_block_t</a>;</div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="yuv_8h.html#a35cc5652402e20869bdc8faa50a64132">   76</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="yuv_8h.html#a35cc5652402e20869bdc8faa50a64132">yuv_init</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="yuv_8h.html#a6dc29e33dd1ab88bf561864a643280a4">   83</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="yuv_8h.html#a6dc29e33dd1ab88bf561864a643280a4">yuv_close</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
 <div class="foldopen" id="foldopen00110" data-start="{" data-end="};">
@@ -132,11 +132,11 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="keyword">extern</span> <span class="keyword">const</span> <a class="code hl_struct" href="yuv_8h.html#structyuv__colorspace__t">yuv_colorspace_t</a> <a class="code hl_variable" href="yuv_8h.html#ad4a371456a055ffb5baa78bf3d356779">YUV_BT709_FULL</a>;</div>
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span> </div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00200" name="l00200"></a><span class="lineno"><a class="line" href="yuv_8h.html#a7f48b0b199870592c35d0f78d4397c1d">  200</a></span><a class="code hl_struct" href="yuv_8h.html#structyuv__colorspace__t">yuv_colorspace_t</a> <a class="code hl_function" href="yuv_8h.html#a7f48b0b199870592c35d0f78d4397c1d">yuv_new_colorspace</a>(<span class="keywordtype">float</span> Kr, <span class="keywordtype">float</span> Kb, <span class="keywordtype">int</span> y0, <span class="keywordtype">int</span> yrange, <span class="keywordtype">int</span> crange);</div>
 <div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span> </div>
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span> </div>
-<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00223" name="l00223"></a><span class="lineno"><a class="line" href="yuv_8h.html#a8825009c47443f83b6429c7e7b05cfb2">  223</a></span><a class="code hl_struct" href="group__graphics.html#structcolor__t">color_t</a> <a class="code hl_function" href="yuv_8h.html#a8825009c47443f83b6429c7e7b05cfb2">yuv_to_rgb</a>(uint8_t y, uint8_t u, uint8_t v, <span class="keyword">const</span> <a class="code hl_struct" href="yuv_8h.html#structyuv__colorspace__t">yuv_colorspace_t</a> *cs);</div>
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span> </div>
 <div class="foldopen" id="foldopen00226" data-start="{" data-end="};">
@@ -184,22 +184,22 @@ $(function(){ initResizable(false); });
 </div>
 <div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span> </div>
 <div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span> </div>
-<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00339" name="l00339"></a><span class="lineno"><a class="line" href="yuv_8h.html#a8e309e399dc5297577e0dca8c9860912">  339</a></span><a class="code hl_struct" href="yuv_8h.html#structyuv__blitter__t">yuv_blitter_t</a> <a class="code hl_function" href="yuv_8h.html#a8e309e399dc5297577e0dca8c9860912">yuv_blitter_new</a>(<span class="keywordtype">int</span> video_width, <span class="keywordtype">int</span> video_height,</div>
 <div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    <span class="keywordtype">float</span> x0, <span class="keywordtype">float</span> y0, <span class="keyword">const</span> <a class="code hl_struct" href="rdpq__tex_8h.html#structrdpq__blitparms__t">rdpq_blitparms_t</a> *parms, <span class="keyword">const</span> <a class="code hl_struct" href="yuv_8h.html#structyuv__colorspace__t">yuv_colorspace_t</a> *cs);</div>
 <div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span> </div>
-<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00370" name="l00370"></a><span class="lineno"><a class="line" href="yuv_8h.html#a148a50a467fcb547b0237c38ff58c775">  370</a></span><a class="code hl_struct" href="yuv_8h.html#structyuv__blitter__t">yuv_blitter_t</a> <a class="code hl_function" href="yuv_8h.html#a148a50a467fcb547b0237c38ff58c775">yuv_blitter_new_fmv</a>(<span class="keywordtype">int</span> video_width, <span class="keywordtype">int</span> video_height,</div>
 <div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span>    <span class="keywordtype">int</span> screen_width, <span class="keywordtype">int</span> screen_height, <span class="keyword">const</span> <a class="code hl_struct" href="yuv_8h.html#structyuv__fmv__parms__t">yuv_fmv_parms_t</a> *parms);</div>
 <div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span> </div>
 <div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span> </div>
-<div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00390" name="l00390"></a><span class="lineno"><a class="line" href="yuv_8h.html#acbc0a986fcb50dc236dc0dcb1904a116">  390</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="yuv_8h.html#acbc0a986fcb50dc236dc0dcb1904a116">yuv_blitter_run</a>(<a class="code hl_struct" href="yuv_8h.html#structyuv__blitter__t">yuv_blitter_t</a> *blitter, <a class="code hl_struct" href="yuv_8h.html#structyuv__frame__t">yuv_frame_t</a> *frame);</div>
 <div class="line"><a id="l00391" name="l00391"></a><span class="lineno">  391</span> </div>
-<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00403" name="l00403"></a><span class="lineno"><a class="line" href="yuv_8h.html#ac23ad98bc909a862e5217501cf4927cc">  403</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="yuv_8h.html#ac23ad98bc909a862e5217501cf4927cc">yuv_blitter_free</a>(<a class="code hl_struct" href="yuv_8h.html#structyuv__blitter__t">yuv_blitter_t</a> *blitter);</div>
 <div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span> </div>
-<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00434" name="l00434"></a><span class="lineno"><a class="line" href="yuv_8h.html#a3bbd485f18a92a9c5d93d4cee60e4ce3">  434</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="yuv_8h.html#a3bbd485f18a92a9c5d93d4cee60e4ce3">yuv_tex_blit</a>(<a class="code hl_struct" href="yuv_8h.html#structyuv__frame__t">yuv_frame_t</a> *frame, <span class="keywordtype">float</span> x0, <span class="keywordtype">float</span> y0,</div>
 <div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>    <span class="keyword">const</span> <a class="code hl_struct" href="rdpq__tex_8h.html#structrdpq__blitparms__t">rdpq_blitparms_t</a> *parms, <span class="keyword">const</span> <a class="code hl_struct" href="yuv_8h.html#structyuv__colorspace__t">yuv_colorspace_t</a> *cs);</div>
 <div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span> </div>
@@ -212,7 +212,7 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="agraphics_8h_html"><div class="ttname"><a href="graphics_8h.html">graphics.h</a></div><div class="ttdoc">2D Graphics</div></div>
 <div class="ttc" id="agroup__graphics_html_structcolor__t"><div class="ttname"><a href="group__graphics.html#structcolor__t">color_t</a></div><div class="ttdoc">Generic color structure.</div><div class="ttdef"><b>Definition</b> graphics.h:54</div></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_ab1912250c8ac23a2fa1af9360cb533bd"><div class="ttname"><a href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
+<div class="ttc" id="apreview_8h_html_aa0bbf76fdfa254bf7b62be5c60816123"><div class="ttname"><a href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div><div class="ttdeci">#define RDK_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
 <div class="ttc" id="ardpq__tex_8h_html"><div class="ttname"><a href="rdpq__tex_8h.html">rdpq_tex.h</a></div><div class="ttdoc">RDP Command queue: high-level texture/surface loading and blitting.</div></div>
 <div class="ttc" id="ardpq__tex_8h_html_structrdpq__blitparms__t"><div class="ttname"><a href="rdpq__tex_8h.html#structrdpq__blitparms__t">rdpq_blitparms_t</a></div><div class="ttdoc">Blitting parameters for rdpq_tex_blit.</div><div class="ttdef"><b>Definition</b> rdpq_tex.h:325</div></div>
 <div class="ttc" id="arspq__internal_8h_html_structrspq__block__t"><div class="ttname"><a href="rspq__internal_8h.html#structrspq__block__t">rspq_block_t</a></div><div class="ttdoc">A rspq block: pre-recorded array of commands.</div><div class="ttdef"><b>Definition</b> rspq_internal.h:158</div></div>
@@ -257,7 +257,7 @@ $(function(){ initResizable(false); });
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

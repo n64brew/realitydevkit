@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: sprite.h File Reference</title>
+<title>Reality Development Kit: sprite.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,7 +93,7 @@ $(function(){ initResizable(false); });
 <a href="#nested-classes">Data Structures</a> &#124;
 <a href="#define-members">Macros</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">sprite.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__display.html">Display Subsystem</a> &raquo; <a class="el" href="group__graphics.html">2D Graphics</a></div></div></div>
+  <div class="headertitle"><div class="title">sprite.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__display.html">Display Subsystem</a> &raquo; <a class="el" href="group__graphics.html">2D Graphics</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -195,9 +195,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>sprite_free</b> (<a c
 </div><div class="memdoc">
 <div class="textblock"><p>Sprite structure. </p>
 <p>A "sprite" (as saved in a <code>.sprite</code> file) is a 2D image with metadata attached to them to facilitate drawing it onto N64.</p>
-<p>Despite the name, a libdragon sprite is basically the basic format to handle assets for images. It is commonly used for handling textures, full screen images like splash screens, tile maps, font pictures, and even "real" 2D sprites.</p>
+<p>Despite the name, a RDK sprite is basically the basic format to handle assets for images. It is commonly used for handling textures, full screen images like splash screens, tile maps, font pictures, and even "real" 2D sprites.</p>
 <p>If the sprite uses a color-indexed format like <a class="el" href="surface_8h.html#a01f43f3d6c80a7658bf729bfaf3136e1ae7c884ef15b16d8bb1fe78d46aa209c4" title="Format CI4: color index 4-bit (paletted, 2 indices per byte)">FMT_CI4</a> or <a class="el" href="surface_8h.html#a01f43f3d6c80a7658bf729bfaf3136e1a1d1f3cf5eb79947c79274c2a353e86aa" title="Format CI8: color index 8-bit (paletted, 1 index per byte)">FMT_CI8</a>, the sprite contains also the corresponding palette.</p>
-<p>To convert an image file to libdragon's sprite format, use the mksprite tool. To load a sprite into memory, use <a class="el" href="sprite_8c.html#a746970338ac3f8db984b4f08fc6e9a21" title="Load a sprite from a filesystem (eg: ROM)">sprite_load</a>. </p>
+<p>To convert an image file to RDK's sprite format, use the mksprite tool. To load a sprite into memory, use <a class="el" href="sprite_8c.html#a746970338ac3f8db984b4f08fc6e9a21" title="Load a sprite from a filesystem (eg: ROM)">sprite_load</a>. </p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -262,7 +262,7 @@ Start of graphics data. </td></tr>
 <div class="textblock"><p>Sprite detail texture information structure. </p>
 <p>A "detail texture" is a 2D image with metadata attached to it to increase the perceived resolution of the main sprite when rendering with little to no additional TMEM usage.</p>
 <p>If the sprite uses a detail texture, its information can be retreived using the <a class="el" href="sprite_8c.html#a3a867668cd0119fe7182e992698d1193" title="Create a surface_t pointing to the contents of a detail texture.">sprite_get_detail_pixels</a> function.</p>
-<p>To include a detail texture to libdragon's sprite format, use the mksprite tool with &ndash;detail argument.</p>
+<p>To include a detail texture to RDK's sprite format, use the mksprite tool with &ndash;detail argument.</p>
 <p><a class="el" href="rdpq__sprite_8c.html#a4455ad310d3a18a04c2ffee53dd0f944" title="Upload a sprite to TMEM, making it ready for drawing.">rdpq_sprite_upload</a> automatically uploads detail textures associated with the sprite. </p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
@@ -594,7 +594,7 @@ Various flags, including texture format. </td></tr>
 </div><div class="memdoc">
 
 <p>Get number of colors actually used in palette. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000462">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000462">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">sprite</td><td>The sprite to access </td></tr>
@@ -709,7 +709,7 @@ Various flags, including texture format. </td></tr>
 </div><div class="memdoc">
 
 <p>Return true if the sprite is in SHQ format. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000463">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000463">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This is a special sprite made of two mipmaps (one I4 and one RGBA16) that must be displayed using subtractive blending.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -724,7 +724,7 @@ Various flags, including texture format. </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

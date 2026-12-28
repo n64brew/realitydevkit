@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: model64.h Source File</title>
+<title>Reality Development Kit: model64.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="model64_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __LIBDRAGON_MODEL64_H</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __LIBDRAGON_MODEL64_H</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __RDK_MODEL64_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __RDK_MODEL64_H</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
@@ -126,81 +126,81 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">struct </span>model64_node_s;</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keyword">typedef</span> <span class="keyword">struct </span>model64_node_s <a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a>;</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *<a class="code hl_function" href="model64_8h.html#aeed0723de8ae5ee42aba0032e61cbd15">model64_load</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *fn);</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *<a class="code hl_function" href="model64_8h.html#ad900d4dc05d1cc507fe1d35a43c61ae5">model64_load_buf</a>(<span class="keywordtype">void</span> *buf, <span class="keywordtype">int</span> sz);</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#adc80c4e830a0e442a41e4ce68cdd5d4a">model64_free</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model);</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *<a class="code hl_function" href="model64_8h.html#ad516aeeb0ff9b7db473fd2f8a7c8f5af">model64_clone</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model);</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>uint32_t <a class="code hl_function" href="model64_8h.html#a89b1c6f138152e3657fec47843769ef9">model64_get_mesh_count</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model);</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><a class="code hl_struct" href="model64__internal_8h.html#structmesh__t">mesh_t</a> *<a class="code hl_function" href="model64_8h.html#ae2ae42cf384719583a2e7a31b09e5f81">model64_get_mesh</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, uint32_t mesh_index);</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>uint32_t <a class="code hl_function" href="model64_8h.html#a00abb3eb89e76ddd54e0a6a0473bd79b">model64_get_node_count</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model);</div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *<a class="code hl_function" href="model64_8h.html#addff9b16de7ee1822e23931786f09504">model64_get_node</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, uint32_t node_index);</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *<a class="code hl_function" href="model64_8h.html#ab424e0bc0e7664d5a99d2636e2658787">model64_search_node</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <span class="keyword">const</span> <span class="keywordtype">char</span> *name);</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#a88f0d199c790b506d5e9c73cbdd923cd">model64_set_node_pos</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *node, <span class="keywordtype">float</span> x, <span class="keywordtype">float</span> y, <span class="keywordtype">float</span> z);</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#aef8b82fcad29eed37713ee850e1b6f44">model64_set_node_rot</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *node, <span class="keywordtype">float</span> x, <span class="keywordtype">float</span> y, <span class="keywordtype">float</span> z);</div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#aa64a6e066d13ae4523ce8c3b5b29a64b">model64_set_node_rot_quat</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *node, <span class="keywordtype">float</span> x, <span class="keywordtype">float</span> y, <span class="keywordtype">float</span> z, <span class="keywordtype">float</span> w);</div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#ac605bb8020efe1a0f0d2a80edc16557a">model64_set_node_scale</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *node, <span class="keywordtype">float</span> x, <span class="keywordtype">float</span> y, <span class="keywordtype">float</span> z);</div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span> </div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#a00bad2669c18262ca9d0d6746d114738">model64_get_node_world_mtx</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *node, <span class="keywordtype">float</span> dst[16]);</div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>uint32_t <a class="code hl_function" href="model64_8h.html#a4ae04ffdfa3d853a7803bd3bc5152d05">model64_get_primitive_count</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmesh__t">mesh_t</a> *mesh);</div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span> </div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><a class="code hl_struct" href="model64__internal_8h.html#structprimitive__t">primitive_t</a> *<a class="code hl_function" href="model64_8h.html#a54d0daff09115db03e13dad3f2a49d53">model64_get_primitive</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmesh__t">mesh_t</a> *mesh, uint32_t primitive_index);</div>
 <div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#ab37e03f2c3518f84fc3f307fe5ab2030">model64_draw</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model);</div>
 <div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span> </div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#a9b871f546f5ed9dc235df46d1f92faf2">model64_draw_mesh</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmesh__t">mesh_t</a> *mesh);</div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
-<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#a1b20b5d08ae173f11842d980c843d1c0">model64_draw_node</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_struct" href="model64__internal_8h.html#structmodel64__node__t">model64_node_t</a> *node);</div>
 <div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#a9c396137faac64b3fe7974b7e0e80400">model64_draw_primitive</a>(<a class="code hl_struct" href="model64__internal_8h.html#structprimitive__t">primitive_t</a> *primitive);</div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span> </div>
-<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#a1c92f7371e191b81c2a2e9df13172ac4">model64_anim_play</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <span class="keyword">const</span> <span class="keywordtype">char</span> *anim, <a class="code hl_enumeration" href="model64_8h.html#a48758bef368a735b31bf0213cc222df6">model64_anim_slot_t</a> slot, <span class="keywordtype">bool</span> paused, <span class="keywordtype">float</span> start_time);</div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#ad2800c46dddc4052086303012aee5f24">model64_anim_stop</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_enumeration" href="model64_8h.html#a48758bef368a735b31bf0213cc222df6">model64_anim_slot_t</a> slot);</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span><span class="keywordtype">float</span> <a class="code hl_function" href="model64_8h.html#ade69d482ead20477d66a89c2918cb52f">model64_anim_get_length</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <span class="keyword">const</span> <span class="keywordtype">char</span> *anim);</div>
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span><span class="keywordtype">float</span> <a class="code hl_function" href="model64_8h.html#aa3e7f1b4d6806a1effcf9810590c4be8">model64_anim_get_time</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_enumeration" href="model64_8h.html#a48758bef368a735b31bf0213cc222df6">model64_anim_slot_t</a> slot);</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span><span class="keywordtype">float</span> <a class="code hl_function" href="model64_8h.html#a9d7cce18157d12174ed051144ad27b0a">model64_anim_set_time</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_enumeration" href="model64_8h.html#a48758bef368a735b31bf0213cc222df6">model64_anim_slot_t</a> slot, <span class="keywordtype">float</span> time);</div>
-<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span><span class="keywordtype">float</span> <a class="code hl_function" href="model64_8h.html#a22417490f345d57ef2a8f402b4e93cc2">model64_anim_set_speed</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_enumeration" href="model64_8h.html#a48758bef368a735b31bf0213cc222df6">model64_anim_slot_t</a> slot, <span class="keywordtype">float</span> speed);</div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span><span class="keywordtype">bool</span> <a class="code hl_function" href="model64_8h.html#adca97463251937d39238da180aa4a60c">model64_anim_set_loop</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_enumeration" href="model64_8h.html#a48758bef368a735b31bf0213cc222df6">model64_anim_slot_t</a> slot, <span class="keywordtype">bool</span> loop);</div>
-<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="keywordtype">bool</span> <a class="code hl_function" href="model64_8h.html#ab57cd5bcb1cace2f477f8cc7038c4b91">model64_anim_set_pause</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <a class="code hl_enumeration" href="model64_8h.html#a48758bef368a735b31bf0213cc222df6">model64_anim_slot_t</a> slot, <span class="keywordtype">bool</span> paused);</div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="keywordtype">void</span> <a class="code hl_function" href="model64_8h.html#a7387106fe613d0239d6558b85b5c27f5">model64_update</a>(<a class="code hl_struct" href="model64__internal_8h.html#structmodel64__t">model64_t</a> *model, <span class="keywordtype">float</span> deltatime);</div>
 <div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span><span class="preprocessor">#ifdef __cplusplus</span></div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>}</div>
@@ -242,11 +242,11 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="amodel64__internal_8h_html_structmodel64__t"><div class="ttname"><a href="model64__internal_8h.html#structmodel64__t">model64_t</a></div><div class="ttdoc">A model64 instance.</div><div class="ttdef"><b>Definition</b> model64_internal.h:174</div></div>
 <div class="ttc" id="amodel64__internal_8h_html_structprimitive__t"><div class="ttname"><a href="model64__internal_8h.html#structprimitive__t">primitive_t</a></div><div class="ttdoc">A single draw call that makes up part of a mesh (part of mesh_t)</div><div class="ttdef"><b>Definition</b> model64_internal.h:43</div></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_ab1912250c8ac23a2fa1af9360cb533bd"><div class="ttname"><a href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
+<div class="ttc" id="apreview_8h_html_aa0bbf76fdfa254bf7b62be5c60816123"><div class="ttname"><a href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div><div class="ttdeci">#define RDK_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

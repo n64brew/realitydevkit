@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: coroutine.c File Reference</title>
+<title>Reality Development Kit: coroutine.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
   <div class="summary">
 <a href="#nested-classes">Data Structures</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">coroutine.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a></div></div></div>
+  <div class="headertitle"><div class="title">coroutine.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -227,7 +227,7 @@ Caller of the coroutine. </td></tr>
 </div><div class="memdoc">
 
 <p>Creates a new coroutine. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000029">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. This creates a new execution context for the specified function. After creation, the coroutine can be executed with coro_resume.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000029">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. This creates a new execution context for the specified function. After creation, the coroutine can be executed with coro_resume.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">fn</td><td>function to use for the coroutine </td></tr>
@@ -256,7 +256,7 @@ Caller of the coroutine. </td></tr>
 </div><div class="memdoc">
 
 <p>Resumes execution. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000030">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000030">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Continues to execute the coroutine until the next yield. If the function reached the end, it will no longer be called. To check if a coroutine is done, use coro_finished.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -283,7 +283,7 @@ Caller of the coroutine. </td></tr>
 </div><div class="memdoc">
 
 <p>Puts the current coroutine to sleep. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000032">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000032">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function will yield, and prevent execution of the current coroutine until the given time as passed. Note that the time is a minimum, and the actual time depends on how often you try to execute the function via coro_resume.</p>
 <p>This function should be preferred over spin-waiting inside the coroutine, since it avoids a context switch alltogether if the time has not passed yet.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -311,7 +311,7 @@ Caller of the coroutine. </td></tr>
 </div><div class="memdoc">
 
 <p>Yields and gives back control to the caller context. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000031">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000031">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This can be used within the context of a coroutine to pause execution. When doing so, it gives back control to the code that called coro_resume. </p>
 
 </div>
@@ -332,7 +332,7 @@ Caller of the coroutine. </td></tr>
 </div><div class="memdoc">
 
 <p>Frees all resources associated with a coroutine. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000033">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000033">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>After this function is called it is no longer safe to resume execution, or interact with the coroutine in any way.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -359,7 +359,7 @@ Caller of the coroutine. </td></tr>
 </div><div class="memdoc">
 
 <p>Checks if a coroutine has finished execution. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000034">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000034">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">co</td><td>coroutine to check </td></tr>
@@ -386,7 +386,7 @@ Caller of the coroutine. </td></tr>
 </div><div class="memdoc">
 
 <p>Returns the currently active coroutine. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000035">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000035">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>If currently inside a coroutine, it will return the handle. When outside, it returns NULL.</p>
 <p>This can also be used to detect and change behaviour of a function depending on if it's running in a coroutine or not.</p>
 <dl class="section return"><dt>Returns</dt><dd>active coroutine, NULL if in main context </dd></dl>
@@ -396,7 +396,7 @@ Caller of the coroutine. </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

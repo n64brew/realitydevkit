@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: interrupt.c File Reference</title>
+<title>Reality Development Kit: interrupt.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -94,7 +94,7 @@ $(function(){ initResizable(false); });
 <a href="#define-members">Macros</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">interrupt.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__interrupt.html">Interrupt Controller</a></div></div></div>
+  <div class="headertitle"><div class="title">interrupt.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__interrupt.html">Interrupt Controller</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -864,7 +864,7 @@ VI interrupts are not generated until the VI is turned on. Use <a class="el" hre
 
 <p>Register a CART interrupt callback. </p>
 <p>The callback will be called when a CART interrupt is triggered. CART interrupts are interrupts triggered by devices attached to the PI bus (aka CART bus), for instance the 64DD, or the modem cassette.</p>
-<p>CART interrupts are disabled by default in libdragon. Use <a class="el" href="interrupt_8h.html#ac7ddaefc83763af0e97886beb7600d8b" title="Enable or disable the CART interrupt.">set_CART_interrupt</a> to enable/disable them.</p>
+<p>CART interrupts are disabled by default in RDK. Use <a class="el" href="interrupt_8h.html#ac7ddaefc83763af0e97886beb7600d8b" title="Enable or disable the CART interrupt.">set_CART_interrupt</a> to enable/disable them.</p>
 <p>Notice that there is no generic way to acknowledge those interrupts, so if you activate CART interrupts, make also sure to register an handler that acknowledge them, otherwise the interrupt will deadlock the console.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -918,7 +918,7 @@ VI interrupts are not generated until the VI is turned on. Use <a class="el" hre
 <p>Register a handler that will be called when the user presses the RESET button. </p>
 <p>The N64 sends an interrupt when the RESET button is pressed, and then actually resets the console after about ~500ms (but less on some models, see <a class="el" href="interrupt_8h.html#a32eeb0dea6b0c382ea7bb73cdd56b521" title="Guaranteed length of the reset time.">RESET_TIME_LENGTH</a>).</p>
 <p>Registering a handler can be used to perform a clean reset. Technically, at the hardware level, it is important that the RCP is completely idle when the reset happens, or it might freeze and require a power-cycle to unfreeze. This means that any I/O, audio, video activity must cease before <a class="el" href="interrupt_8h.html#a32eeb0dea6b0c382ea7bb73cdd56b521" title="Guaranteed length of the reset time.">RESET_TIME_LENGTH</a> has elapsed.</p>
-<p>This entry point can be used by the game code to basically halts itself and stops issuing commands. Libdragon itself will register handlers to halt internal modules so to provide a basic good reset experience.</p>
+<p>This entry point can be used by the game code to basically halts itself and stops issuing commands. RDK itself will register handlers to halt internal modules so to provide a basic good reset experience.</p>
 <p>Handlers can use <a class="el" href="interrupt_8h.html#a288a573e9c25f474c0e71cfcde6f388a" title="Check whether the RESET button was pressed and how long we are into the reset process.">exception_reset_time</a> to read how much has passed since the RESET button was pressed.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1910,7 +1910,7 @@ Even if enabled here in the interrupt controller, VI interrupts are not generate
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

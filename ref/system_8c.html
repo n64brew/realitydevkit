@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: system.c File Reference</title>
+<title>Reality Development Kit: system.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -613,7 +613,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Change ownership on a file or directory. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">path</td><td>Path of the file or directory to operate on </td></tr>
@@ -651,7 +651,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Load and execute an executable given a path. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">name</td><td>Filename of the executable </td></tr>
@@ -706,7 +706,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Fork execution into two threads. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>PID of child process if parent, 0 if child, negative value on failure. </dd></dl>
 
 </div>
@@ -758,7 +758,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Return the PID of the current thread. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>The PID on success or a negative value on error. </dd></dl>
 
 </div>
@@ -878,7 +878,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Send a signal to a PID. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">pid</td><td>The PID of the process </td></tr>
@@ -910,7 +910,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Link a new file to an existing file. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">existing</td><td>The path of the existing file </td></tr>
@@ -1058,7 +1058,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Read a link. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">path</td><td>Path of the link </td></tr>
@@ -1175,7 +1175,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Create a symbolic link to a file. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">path1</td><td>Path to symlink to </td></tr>
@@ -1203,7 +1203,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Return time information on the current process. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[out]</td><td class="paramname">buf</td><td>Buffer to place timing information</td></tr>
@@ -1256,7 +1256,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><div class="memdoc">
 
 <p>Wait for a child process. </p>
-<dl class="section note"><dt>Note</dt><dd>Not supported in libdragon.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Not supported in RDK.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[out]</td><td class="paramname">status</td><td>Status of the wait operation</td></tr>
@@ -1720,7 +1720,7 @@ True if a lock is needed for this filesystem. </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

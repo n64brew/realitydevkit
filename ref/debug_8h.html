@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: debug.h File Reference</title>
+<title>Reality Development Kit: debug.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -233,7 +233,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>debug_assert_func_f</
 </div><div class="memdoc">
 
 <p>Flag to activate the logging on CompactFlash/SD card. </p>
-<p>When this feature is activated, and assuming a SD card is inserted into the cartridge slot and its read-only physical switch is disabled, libdragon will write the logging stream to a file called "libdragon.log" on the root of the card. If the file already exists, logging will be appended to it.</p>
+<p>When this feature is activated, and assuming a SD card is inserted into the cartridge slot and its read-only physical switch is disabled, RDK will write the logging stream to a file called "rdk.log" on the root of the card. If the file already exists, logging will be appended to it.</p>
 <p>The SD card must be formatted in either FAT16, FAT32 or ExFat.</p>
 <p>Logging can be done by writing to stderr. You can use the <a class="el" href="#a9d7b18857c2b18437251bcc38c866d35" title="Write a message to the debugging channel.">debugf()</a> macro as a simple wrapper over fprintf(stderr) that can be disabled when building the final ROM through the NDEBUG macro.</p>
 <p>Supported development cartridges:</p>
@@ -352,7 +352,7 @@ Because of a 64drive firmware bug, the 64drive USB stack will crash if a SD comm
 </div><!-- fragment -->
 <p><a class="el" href="#a66673aad3e392c6b58054aebe66fe28e" title="assertf() is like assert() with an attached printf().">assertf()</a> is like assert() with an attached printf(). </p>
 <p><a class="el" href="#a66673aad3e392c6b58054aebe66fe28e" title="assertf() is like assert() with an attached printf().">assertf()</a> behaves exactly like assert(), but allows for a better debugging experience because it is possible to attach a formatted string that will be displayed in case the assert triggers.</p>
-<p>Assertion in general are supported by libdragon even without this debugging library: they abort execution displaying a console screen with the error message. Moreover, the assertion is also printed on stderr, so when using this debug library, it can be read on PC using one of the supported debugging channel. </p>
+<p>Assertion in general are supported by RDK even without this debugging library: they abort execution displaying a console screen with the error message. Moreover, the assertion is also printed on stderr, so when using this debug library, it can be read on PC using one of the supported debugging channel. </p>
 
 </div>
 </div>
@@ -481,7 +481,7 @@ Because of a 64drive firmware bug, the 64drive USB stack will crash if a SD comm
 
 <p>Dump a backtrace (call stack) via <a class="el" href="#a9d7b18857c2b18437251bcc38c866d35" title="Write a message to the debugging channel.">debugf</a>. </p>
 <p>This function will dump the current call stack to the debugging channel. It is useful to understand where the program is currently executing, and to understand the context of an error.</p>
-<p>The implementation of this function relies on the lower level <a class="el" href="group__backtrace.html#ga3747bea884034d32d4d558872223969e" title="Walk the stack and return the current call stack.">backtrace</a> and <a class="el" href="group__backtrace.html#gaca2b35f3378753df6b8d2a2d48b8b9d9" title="Translate the buffer returned by backtrace into a list of strings.">backtrace_symbols</a> functions, which are implemented in libdragon itself via a symbol table embedded in the ROM. See <a class="el" href="group__backtrace.html#gaca2b35f3378753df6b8d2a2d48b8b9d9" title="Translate the buffer returned by backtrace into a list of strings.">backtrace_symbols</a> for more information.</p>
+<p>The implementation of this function relies on the lower level <a class="el" href="group__backtrace.html#ga3747bea884034d32d4d558872223969e" title="Walk the stack and return the current call stack.">backtrace</a> and <a class="el" href="group__backtrace.html#gaca2b35f3378753df6b8d2a2d48b8b9d9" title="Translate the buffer returned by backtrace into a list of strings.">backtrace_symbols</a> functions, which are implemented in RDK itself via a symbol table embedded in the ROM. See <a class="el" href="group__backtrace.html#gaca2b35f3378753df6b8d2a2d48b8b9d9" title="Translate the buffer returned by backtrace into a list of strings.">backtrace_symbols</a> for more information.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="group__backtrace.html#ga3747bea884034d32d4d558872223969e" title="Walk the stack and return the current call stack.">backtrace</a> </dd>
 <dd>
 <a class="el" href="group__backtrace.html#gaca2b35f3378753df6b8d2a2d48b8b9d9" title="Translate the buffer returned by backtrace into a list of strings.">backtrace_symbols</a> </dd></dl>
@@ -491,7 +491,7 @@ Because of a 64drive firmware bug, the 64drive USB stack will crash if a SD comm
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

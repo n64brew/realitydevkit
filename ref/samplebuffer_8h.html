@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: samplebuffer.h File Reference</title>
+<title>Reality Development Kit: samplebuffer.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -94,7 +94,7 @@ $(function(){ initResizable(false); });
 <a href="#define-members">Macros</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">samplebuffer.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
+  <div class="headertitle"><div class="title">samplebuffer.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -197,7 +197,7 @@ ptr_and_flags</td>
 <td class="fieldname">
 unit_bytes</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000414">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Bytes per logical unit counted by wpos/widx/size. PCM: 1, 2, or 4. Compressed frame stores: e.g. 9 for mono VADPCM. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000414">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Bytes per logical unit counted by wpos/widx/size. PCM: 1, 2, or 4. Compressed frame stores: e.g. 9 for mono VADPCM. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="a426c286528e201d0b4c555819a4632cd" name="a426c286528e201d0b4c555819a4632cd"></a>int</td>
@@ -211,14 +211,14 @@ size</td>
 <td class="fieldname">
 append_units</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000415">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Granularity in units of the appends done by the producer, or 0 if unknown: declared via <a class="el" href="mixer_8h.html#a81dc704ba906cecd6e9878a27d1228b1" title="Granularity in units of the appends made by read (0 if unknown).">waveform_t::append_units</a>. The mirrored tail is sized to <a class="el" href="#af22fea33dc675fdc9e5d8cc5d8467fa3">margin_units</a> = MAX(<a class="el" href="#aaeb4959dd3dc17bc1df114726ba1fc43">SAMPLEBUFFER_MARGIN_UNITS</a>, this), so a single append of that size is always contiguous. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000415">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Granularity in units of the appends done by the producer, or 0 if unknown: declared via <a class="el" href="mixer_8h.html#a81dc704ba906cecd6e9878a27d1228b1" title="Granularity in units of the appends made by read (0 if unknown).">waveform_t::append_units</a>. The mirrored tail is sized to <a class="el" href="#af22fea33dc675fdc9e5d8cc5d8467fa3">margin_units</a> = MAX(<a class="el" href="#aaeb4959dd3dc17bc1df114726ba1fc43">SAMPLEBUFFER_MARGIN_UNITS</a>, this), so a single append of that size is always contiguous. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="af22fea33dc675fdc9e5d8cc5d8467fa3" name="af22fea33dc675fdc9e5d8cc5d8467fa3"></a>int</td>
 <td class="fieldname">
 margin_units</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000416">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Size of the mirrored tail in units: MAX(<a class="el" href="#aaeb4959dd3dc17bc1df114726ba1fc43">SAMPLEBUFFER_MARGIN_UNITS</a>, <a class="el" href="#a06e61abc52d4c5698070bbe3fb8d269f">append_units</a>). Fixed for the life of a configuration. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000416">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Size of the mirrored tail in units: MAX(<a class="el" href="#aaeb4959dd3dc17bc1df114726ba1fc43">SAMPLEBUFFER_MARGIN_UNITS</a>, <a class="el" href="#a06e61abc52d4c5698070bbe3fb8d269f">append_units</a>). Fixed for the life of a configuration. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="a73e969a4d788679d42b3abae10258ada" name="a73e969a4d788679d42b3abae10258ada"></a>int</td>
@@ -253,21 +253,21 @@ wnext</td>
 <td class="fieldname">
 state</td>
 <td class="fielddoc">
-Pointer to the state of the waveform decoder. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000417">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+Pointer to the state of the waveform decoder. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000417">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="a377c0897aa2feeb78093629d126bfad9" name="a377c0897aa2feeb78093629d126bfad9"></a>int</td>
 <td class="fieldname">
 state_size</td>
 <td class="fielddoc">
-Allocated state size. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000418">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+Allocated state size. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000418">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="ad7559dff5a5d40a60a1bb66dd9a13414" name="ad7559dff5a5d40a60a1bb66dd9a13414"></a><a class="el" href="mixer_8h.html#structwaveform__t">waveform_t</a> *</td>
 <td class="fieldname">
 wave</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000419">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Waveform being played back on this sample buffer. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000419">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Waveform being played back on this sample buffer. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="a9bc76559025664618f3fcc8c3abde8e5" name="a9bc76559025664618f3fcc8c3abde8e5"></a><a class="el" href="mixer_8h.html#ab0e995bf04880a3e14f689f48fdb2475">WaveformRead</a></td>
@@ -281,28 +281,28 @@ wv_read</td>
 <td class="fieldname">
 dma_ticket</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000420">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Ticket of the most recent async PI DMA into this buffer (0 = none). Producers set it when issuing dma_read_async; consumers wait via <a class="el" href="samplebuffer_8c.html#a3bca09756ff9879fbf8382bee94ea70a">samplebuffer_dma_wait</a> before touching the bytes or freeing memory. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000420">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Ticket of the most recent async PI DMA into this buffer (0 = none). Producers set it when issuing dma_read_async; consumers wait via <a class="el" href="samplebuffer_8c.html#a3bca09756ff9879fbf8382bee94ea70a">samplebuffer_dma_wait</a> before touching the bytes or freeing memory. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="a3894c2f89bf0b3cf2dc1519892ab14e7" name="a3894c2f89bf0b3cf2dc1519892ab14e7"></a>int</td>
 <td class="fieldname">
 capacity_bytes</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000421">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Total bytes allocated for the sample area (usable size + margin). </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000421">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Total bytes allocated for the sample area (usable size + margin). </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="a263bfddd6f0270cfecaff92a994d8405" name="a263bfddd6f0270cfecaff92a994d8405"></a>int</td>
 <td class="fieldname">
 head</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000422">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Physical index (0 .. size-1) of <a class="el" href="#a73e969a4d788679d42b3abae10258ada">wpos</a> in the circular sample area. A unit at relative offset <code>rel</code> from wpos lives at <code>(head + rel) % size</code>. Advances when the oldest units are discarded. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000422">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Physical index (0 .. size-1) of <a class="el" href="#a73e969a4d788679d42b3abae10258ada">wpos</a> in the circular sample area. A unit at relative offset <code>rel</code> from wpos lives at <code>(head + rel) % size</code>. Advances when the oldest units are discarded. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="a3c243fe2953e1e8f510f4db9bde46976" name="a3c243fe2953e1e8f510f4db9bde46976"></a>int</td>
 <td class="fieldname">
 spill</td>
 <td class="fielddoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000423">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Units of the latest append that spilled past <a class="el" href="#a426c286528e201d0b4c555819a4632cd">size</a> into the margin and still need to be copied back to the start of the sample area. 0 means nothing pending. Flushed by the next get/append/flush/undo. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000423">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Units of the latest append that spilled past <a class="el" href="#a426c286528e201d0b4c555819a4632cd">size</a> into the margin and still need to be copied back to the start of the sample area. 0 means nothing pending. Flushed by the next get/append/flush/undo. </dd></dl>
 </td></tr>
 </table>
 
@@ -384,7 +384,7 @@ spill</td>
 </div><div class="memdoc">
 
 <p>Size of the mirrored tail, in units, for the given append granularity. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000410">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000410">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>The caller that allocates the memory of a samplebuffer has to add this on top of the usable size it wants (see <a class="el" href="#af22fea33dc675fdc9e5d8cc5d8467fa3">samplebuffer_t::margin_units</a>). </p>
 
 </div>
@@ -537,7 +537,7 @@ spill</td>
 </div><div class="memdoc">
 
 <p>Start fetching samples that will be requested later (zero-wait). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000411">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000411">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Fetches the part of [wpos, wpos+wlen) that the buffer does not hold yet, leaving any PI DMA in flight: the next <a class="el" href="#a7b810c10cdb970e8bebbfddce80fdea1" title="Get a pointer to specific set of samples in the buffer (zero-copy).">samplebuffer_get</a> finds the samples already there and only has to wait for a transfer that ran meanwhile.</p>
 <p>This is best-effort: the call does nothing unless the waveform declares <a class="el" href="mixer_8h.html#a8b1c2ac82832d2fcd33dfbd1a8081844" title="True if read returns with its transfer still in flight.">waveform_t::async_read</a> (there would be nothing to overlap with), and likewise if the window is already available, if it is not contiguous with what the buffer holds (a seek is coming, so anything fetched now would be discarded), or if the samplebuffer has no room for it. </p>
 
@@ -567,7 +567,7 @@ spill</td>
 </div><div class="memdoc">
 
 <p>Granularity, in units, that keeps appends 8-byte aligned. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000412">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000412">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>A producer that writes through the RSP (<a class="el" href="mixer_8h.html#aebf88169231e7d9fa90d56273ddd7483" title="True if read produces samples through an RSP overlay.">waveform_t::rsp_written</a>) deposits its samples with SP DMA, which needs an 8-byte aligned destination. Appends of whole blocks preserve that alignment on their own, but a producer that undoes part of what it appended — a block codec trimming the samples past the end of a waveform — has to round the part it keeps to this granularity, or the next append lands mid-word. <a class="el" href="#a392b4b826167c5157e983a18493cd4b5" title="Append samples into the buffer (zero-copy).">samplebuffer_append</a> checks it. </p>
 
 </div>
@@ -628,7 +628,7 @@ spill</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000413">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Wait for any in-flight async PI DMA into this buffer to complete. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000413">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. Wait for any in-flight async PI DMA into this buffer to complete. </dd></dl>
 
 </div>
 </div>
@@ -653,7 +653,7 @@ spill</td>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: rand_internal.h File Reference</title>
+<title>Reality Development Kit: rand_internal.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -144,8 +144,8 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>__randf32</b> (void)
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Internal random number generation functions. </p>
 <dl class="section author"><dt>Author</dt><dd>Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a> </dd></dl>
-<p>This module provides a simple and fast PRNG, only for internal libdragon use.</p>
-<p>Whenever libdragon needs some random number, it should use this module instead of the standard library functions. This is important because C rand() is deterministic and if determinism is needed, users will expect all calls to rand() to happen under their control. If libdragon itself started calling rand() without the user knowing, it would break determinism. </p>
+<p>This module provides a simple and fast PRNG, only for internal RDK use.</p>
+<p>Whenever RDK needs some random number, it should use this module instead of the standard library functions. This is important because C rand() is deterministic and if determinism is needed, users will expect all calls to rand() to happen under their control. If RDK itself started calling rand() without the user knowing, it would break determinism. </p>
 </div><h2 class="groupheader">Macro Definition Documentation</h2>
 <a id="aa690a183e57a450d5c0278b392fb82c8" name="aa690a183e57a450d5c0278b392fb82c8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa690a183e57a450d5c0278b392fb82c8">&#9670;&#160;</a></span>__randn</h2>
@@ -205,7 +205,7 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>__randf32</b> (void)
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

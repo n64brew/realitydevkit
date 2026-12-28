@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: Asset Subsystem</title>
+<title>Reality Development Kit: Asset Subsystem</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -88,7 +88,7 @@ $(function(){ initResizable(false); });
   <div class="summary">
 <a href="#groups">Topics</a> &#124;
 <a href="#files">Files</a>  </div>
-  <div class="headertitle"><div class="title">Asset Subsystem<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a></div></div></div>
+  <div class="headertitle"><div class="title">Asset Subsystem<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -127,14 +127,14 @@ Asset compression</h2>
 <p>To compress your own data files, you can use the mkasset tool.</p>
 <p>There are currently two compression levels:</p>
 <ul>
-<li>Level 1: this is based on LZ4 by Yann Collet. It is extremely fast and produce reasonable compression ratios. It is so fast at decompression that our implementation is typically faster at loading and decompressing a compressed asset, rather than loading it uncompressed. Libdragon tools will compress at level 1 by default.</li>
+<li>Level 1: this is based on LZ4 by Yann Collet. It is extremely fast and produce reasonable compression ratios. It is so fast at decompression that our implementation is typically faster at loading and decompressing a compressed asset, rather than loading it uncompressed. RDK tools will compress at level 1 by default.</li>
 <li>Level 2: this is based on LZH5 by Haruhiko Okumura, part of the LHA archiver. It is slower than LZ4, but it produces better compression ratios. It has been measured to beat gzip/zlib for small files like those typically used on N64. Level 2 should be selected if there is a necessity to squeeze data at the maximum ratio, at the expense of loading speed.</li>
 </ul>
 <p>To minimize text siz and RAM usage, only the decompression code for level 1 is compiled by default. If you need to use level 2, you must call <a class="el" href="asset_8h.html#a6bdfd4d8e3a7e807dd7e1b8cb00332a4" title="Enable a non-default compression level.">asset_init_compression(2)</a>. </p>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

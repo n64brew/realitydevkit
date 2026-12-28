@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: N64 System Interface</title>
+<title>Reality Development Kit: N64 System Interface</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">N64 System Interface<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a></div></div></div>
+  <div class="headertitle"><div class="title">N64 System Interface<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -129,7 +129,7 @@ Data Structures</h2></td></tr>
 <tr class="memdesc:structheap__stats__t"><td class="mdescLeft">&#160;</td><td class="mdescRight">Heap statistics.  <a href="#structheap__stats__t">More...</a><br /></td></tr>
 <tr class="separator:structheap__stats__t"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:structsys__version__t" id="r_structsys__version__t"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#structsys__version__t">sys_version_t</a></td></tr>
-<tr class="memdesc:structsys__version__t"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libdragon version information.  <a href="#structsys__version__t">More...</a><br /></td></tr>
+<tr class="memdesc:structsys__version__t"><td class="mdescLeft">&#160;</td><td class="mdescRight">RDK version information.  <a href="#structsys__version__t">More...</a><br /></td></tr>
 <tr class="separator:structsys__version__t"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
@@ -655,7 +655,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>sys_bbplayer</b> (voi
 <tr class="memdesc:ga02ef0703856e19e17dd1e3575ad4d771"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the PI address of the main ELF in ROM.  <br /></td></tr>
 <tr class="separator:ga02ef0703856e19e17dd1e3575ad4d771"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gaaa076a12ae427a76303e17ece0d4a521" id="r_gaaa076a12ae427a76303e17ece0d4a521"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaaa076a12ae427a76303e17ece0d4a521">sys_get_version</a> (<a class="el" href="#structsys__version__t">sys_version_t</a> *version)</td></tr>
-<tr class="memdesc:gaaa076a12ae427a76303e17ece0d4a521"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of Libdragon.  <br /></td></tr>
+<tr class="memdesc:gaaa076a12ae427a76303e17ece0d4a521"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of RDK.  <br /></td></tr>
 <tr class="separator:gaaa076a12ae427a76303e17ece0d4a521"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gacf53fb4d652e09a6ed6175f1ad96d138" id="r_gacf53fb4d652e09a6ed6175f1ad96d138"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacf53fb4d652e09a6ed6175f1ad96d138">sys_hw_memset</a> (void *ptr, uint8_t value, size_t len)</td></tr>
 <tr class="memdesc:gacf53fb4d652e09a6ed6175f1ad96d138"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform a hardware-accelerated memory set.  <br /></td></tr>
@@ -720,21 +720,21 @@ Used heap size in bytes. </td></tr>
 <td class="fieldname">
 free</td>
 <td class="fielddoc">
-Free heap size in bytes. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000339">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+Free heap size in bytes. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000339">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="ac54e9444e60217ae0ad78b8acd5574e1" name="ac54e9444e60217ae0ad78b8acd5574e1"></a>int</td>
 <td class="fieldname">
 fragmented</td>
 <td class="fielddoc">
-Free bytes in malloc chunks that are not in the top chunk. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000340">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+Free bytes in malloc chunks that are not in the top chunk. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000340">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 </td></tr>
 <tr><td class="fieldtype">
 <a id="acadec23c6277804feaa016e9a4d07003" name="acadec23c6277804feaa016e9a4d07003"></a>float</td>
 <td class="fieldname">
 fragmentation</td>
 <td class="fielddoc">
-Fragmentation factor, in range [0, 1]. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000341">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+Fragmentation factor, in range [0, 1]. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000341">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 </td></tr>
 </table>
 
@@ -751,8 +751,8 @@ Fragmentation factor, in range [0, 1]. <dl class="preview"><dt><b><a class="el" 
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="textblock"><p>Libdragon version information. </p>
-<p>This structure contains information about the current version of Libdragon, that was embedded in the ROM at build time. </p>
+<div class="textblock"><p>RDK version information. </p>
+<p>This structure contains information about the current version of RDK, that was embedded in the ROM at build time. </p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -778,7 +778,7 @@ Commit date (YYYY-MM-DD) </td></tr>
 <td class="fieldname">
 dirty</td>
 <td class="fielddoc">
-True if Libdragon repository was dirty at build time. </td></tr>
+True if RDK repository was dirty at build time. </td></tr>
 </table>
 
 </div>
@@ -2203,7 +2203,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Read the number of ticks since system startup (user time) </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000329">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000329">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is similar to <a class="el" href="#ga3686b92a0667e9774993808f4d2ac2b4" title="Read the number of ticks since system startup (wall time)">get_ticks</a>, but it returns the number of ticks spent in "user time", that is excluding the "system time". This is useful to measure the actual CPU time spent doing an operation, subtracting all the various wait/spin loops and interrupts.</p>
 <p>For instance, calling <a class="el" href="#gacdeb4b5d45cf79fdf51946de6ad96cc4" title="Read the number of ticks since system startup (user time)">get_user_ticks()</a> once at each main loop iteration, and then subtracting the result from the previous iteration, will give the actual CPU time spent preparing the frame, excluding all the waiting for vblank or for RSP to finish its work and interrupts.</p>
 <dl class="section return"><dt>Returns</dt><dd>The number of ticks since system startup (user time) </dd></dl>
@@ -2237,7 +2237,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Read the number of system ticks since system startup (system time) </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000330">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000330">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function returns the number of ticks spent in "system time", that is the time spent in wait/spin loops and interrupts. This is useful to measure how much time the CPU is not doing actual work and is just waiting for hardware components to finish their tasks.</p>
 <dl class="section return"><dt>Returns</dt><dd>The number of system ticks since system startup </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#ga3686b92a0667e9774993808f4d2ac2b4" title="Read the number of ticks since system startup (wall time)">get_ticks</a> </dd>
@@ -2586,7 +2586,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Force an instruction cache fill over a memory region. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000331">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000331">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>Pointer to memory in question </td></tr>
@@ -2683,7 +2683,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Is expansion pak in use. </p>
-<p>Checks whether the maximum available memory has been expanded to 8 MiB. If your application needs to the use of the expansion pak, you should provide an error message to the user if it is not present. Libdragon offers a function to do this, <a class="el" href="#ga536cf32fcf76fe117b6964c9d09004a2" title="Assert that the expansion pak is present.">assert_memory_expanded</a>, which will emit an error</p>
+<p>Checks whether the maximum available memory has been expanded to 8 MiB. If your application needs to the use of the expansion pak, you should provide an error message to the user if it is not present. RDK offers a function to do this, <a class="el" href="#ga536cf32fcf76fe117b6964c9d09004a2" title="Assert that the expansion pak is present.">assert_memory_expanded</a>, which will emit an error</p>
 <dl class="section return"><dt>Returns</dt><dd>true if expansion pak detected, false otherwise.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>On iQue, this function returns true only if the game has been assigned exactly 8 MiB of RAM. </dd></dl>
 
@@ -2840,7 +2840,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Reallocate an uncached memory buffer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000332">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000332">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function changes the size of the memory buffer pointed to by <code>old_buf</code> to the size specified by <code>new_size</code>. The contents will be unchanged up to the minimum of the old and new sizes.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -2919,7 +2919,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Get the PI address of the main ELF in ROM. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000333">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000333">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function returns the PI address of the main ELF in ROM, that is, the address where the running application has been loaded from.</p>
 <p>This is only useful in some very niche cases, eg. for manually loading sections of the ELF at runtime, or inspecting custom ROM layouts.</p>
 <p>Use <a class="el" href="group__dma.html#ga9c79d4f41eacb14335a0fac57fecf0a0" title="Read data from a peripheral through PI DMA, waiting for completion.">dma_read</a> or <a class="el" href="group__dma.html#ga3888b19d3c25fd2d4a7a44dba1b165fc" title="Read a 32 bit integer from a peripheral on the PI bus using the CPU.">io_read</a> to access the ROM contents at this address space.</p>
@@ -2942,9 +2942,9 @@ True if Libdragon repository was dirty at build time. </td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Get the version of Libdragon. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000334">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
-<p>This function will fill the version structure with the information about the current version of Libdragon, that was embedded in the ROM at build time.</p>
+<p>Get the version of RDK. </p>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000334">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<p>This function will fill the version structure with the information about the current version of RDK, that was embedded in the ROM at build time.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">version</td><td>Pointer to the version structure to fill </td></tr>
@@ -2980,7 +2980,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Perform a hardware-accelerated memory set. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000335">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000335">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function uses a special function in the RCP (MI repeat mode) to perform a fast memset operation. The actual speed is about 6x a standard 64-bit memeset, and 12x a 32-bit memset.</p>
 <p>You can use both cached and uncached memory addresses. For cached addresses, full cache coherency is guaranteed (so it will behave like a CPU memset would do).</p>
 <p>All the sys_hw_memsetN functions run at the same speed, so this function is just as fast as <a class="el" href="#ga00f81f18aa10130196e590b79cfd2a2b" title="Perform a hardware-accelerated memory set of a 64-bit pattern.">sys_hw_memset64</a>. You don't need to use the 64-bit version unless you have a 64-bit pattern to repeat.</p>
@@ -3027,7 +3027,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Perform a hardware-accelerated memory set of a 16-bit pattern. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000336">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000336">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is similar to <a class="el" href="#gacf53fb4d652e09a6ed6175f1ad96d138" title="Perform a hardware-accelerated memory set.">sys_hw_memset</a>, but repeats a 16-bit value instead of an 8-bit value. For instance, doing a memset of value 0xAABB for 7 bytes will result in the following memory contents: AA BB AA BB AA BB AA</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -3066,7 +3066,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Perform a hardware-accelerated memory set of a 32-bit pattern. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000337">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000337">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is similar to <a class="el" href="#gacf53fb4d652e09a6ed6175f1ad96d138" title="Perform a hardware-accelerated memory set.">sys_hw_memset</a>, but repeats a 32-bit value instead of an 8-bit value. For instance, doing a memset of value 0xAABBCCDD for 7 bytes will result in the following memory contents: AA BB CC DD AA BB CC</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -3105,7 +3105,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><div class="memdoc">
 
 <p>Perform a hardware-accelerated memory set of a 64-bit pattern. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000338">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000338">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is similar to <a class="el" href="#gacf53fb4d652e09a6ed6175f1ad96d138" title="Perform a hardware-accelerated memory set.">sys_hw_memset</a>, but repeats a 64-bit value instead of an 8-bit value. For instance, doing a memset of value 0xAABBCCDD11223344 for 11 bytes will result in the following memory contents: AA BB CC DD 11 22 33 44 AA BB CC</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -3122,7 +3122,7 @@ True if Libdragon repository was dirty at build time. </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

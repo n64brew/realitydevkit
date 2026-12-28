@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: video.h File Reference</title>
+<title>Reality Development Kit: video.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -160,12 +160,12 @@ Functions</h2></td></tr>
 <dl class="section author"><dt>Author</dt><dd>Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a> </dd></dl>
 <p>This library allows to playback videos on the N64, using video codecs that can be registered into it. It provides an uniform and flexible API for any video-related tasks, including advanced uses such as showing videos are part of a 3D scene, or making a game based on videos.</p>
 <p>If you just want to display a full-motion video (FMV) with audio, consider using the <a class="el" href="fmv_8h.html" title="Full-motion video playback (high-level API)">fmv.h</a> module instead, which provides a much higher-level API to do just that.</p>
-<p>Currently two video codecs are supported and provided as part of libdragon:</p>
+<p>Currently two video codecs are supported and provided as part of RDK:</p>
 <ul>
 <li><a class="el" href="mpeg1_8h.html#afed2d3cf6968138603356cfad1fdef01" title="MPEG1 video codec.">mpeg1_codec</a>: MPEG1</li>
 <li><a class="el" href="h264_8h.html#aaca10380a5323d2dd9f8101ce3a017e5" title="H.264 video codec.">h264_codec</a>: H.264 Custom Profile (Baseline + Weighted Prediction)</li>
 </ul>
-<p>Higher-level information on how to encode videos and suggested settings can be found in the Libdragon wiki: <a href="https://github.com/n64brew/libdragon/wiki/MPEG1-Player">https://github.com/n64brew/libdragon/wiki/MPEG1-Player</a></p>
+<p>Higher-level information on how to encode videos and suggested settings can be found in the RDK wiki: <a href="https://github.com/n64brew/realitydevkit/wiki/MPEG1-Player">https://github.com/n64brew/realitydevkit/wiki/MPEG1-Player</a></p>
 <p>The API in this file is quite simple. The main entry point is <a class="el" href="#a75dd059a81124d5e2e2222c0e0258a07" title="Open a video file and decode its header info.">video_open</a>, which opens a video file and returns a handle to it. <a class="el" href="#a5432623cdfc2a1fbc9808743a872296c" title="Get information about the video.">video_get_info</a> can be used to query information about the video, such as width, height, framerate, etc.</p>
 <p>To play the video, the main loop should call <a class="el" href="#a0a99ace5f06728f653d92f4aa79638e2" title="Move to the next frame in the video stream.">video_next_frame</a> any time a new frame is needed (depending on the desired playback frequency), and then <a class="el" href="#a444eb4b15aebe4dbd21c5fe269d76a58" title="Retrieve the last fully-decoded frame.">video_get_frame</a> to get the frame to display. The frame is returned as a <a class="el" href="yuv_8h.html#structyuv__frame__t" title="A YUV frame, made of three distinct planes.">yuv_frame_t</a>. You can then use the YUV library to display it, either fullscreen, in a smaller portion, or even into an offscreen surface to be used eg. like a texture.</p>
 <p>In other words, this library only handles video decoding into a YUV surface in memory. It does not perform any display by itself; it is up to the client code to display the frames using the <a class="el" href="yuv_8h.html" title="Hardware accelerated YUV conversion.">yuv.h</a> library or any other method.</p>
@@ -265,7 +265,7 @@ YUV colorspace for the video. <p>YUV pictures can be encoded with different colo
 </div><div class="memdoc">
 
 <p>Register a video codec. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000528">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000528">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function registers a video codec into the video subsystem. It is necessary to call this function for each codec that the video subsystem must support, before calling <a class="el" href="#a75dd059a81124d5e2e2222c0e0258a07" title="Open a video file and decode its header info.">video_open</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -296,7 +296,7 @@ YUV colorspace for the video. <p>YUV pictures can be encoded with different colo
 </div><div class="memdoc">
 
 <p>Open a video file and decode its header info. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000529">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000529">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function opens a video file and returns a handle to it. The video file will be handled by the appropriate codec, based on the file extension.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -325,7 +325,7 @@ YUV colorspace for the video. <p>YUV pictures can be encoded with different colo
 </div><div class="memdoc">
 
 <p>Get information about the video. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000530">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000530">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function retrieves information about the opened video, such as its width, height, framerate, aspect ratio, and colorspace. It is useful to configure the display subsystem before starting playback.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -353,7 +353,7 @@ YUV colorspace for the video. <p>YUV pictures can be encoded with different colo
 </div><div class="memdoc">
 
 <p>Move to the next frame in the video stream. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000531">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000531">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function decodes the next frame in the video stream. If the frame is successfully decoded, it can be retrieved with <a class="el" href="#a444eb4b15aebe4dbd21c5fe269d76a58" title="Retrieve the last fully-decoded frame.">video_get_frame</a>. Otherwise, the stream is finished and the function will return false.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -383,7 +383,7 @@ false If the stream is finished </dd></dl>
 </div><div class="memdoc">
 
 <p>Retrieve the last fully-decoded frame. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000532">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000532">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function returns the last frame decoded by <a class="el" href="#a45e0b4ff8f51e236a0423d948aa4af83" title="Do some work of video decoding.">video_poll</a> or <a class="el" href="#a0a99ace5f06728f653d92f4aa79638e2" title="Move to the next frame in the video stream.">video_next_frame</a>. The frame is returned as a <a class="el" href="yuv_8h.html#structyuv__frame__t" title="A YUV frame, made of three distinct planes.">yuv_frame_t</a>, which can be used to display the frame on the screen via the <a class="el" href="yuv_8h.html" title="Hardware accelerated YUV conversion.">yuv.h</a> library.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -416,7 +416,7 @@ false If the stream is finished </dd></dl>
 </div><div class="memdoc">
 
 <p>Do some work of video decoding. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000533">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000533">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function tells the video decoder to do a chunk of work, and keep decoding the video stream ahead. It can be used for scenarios where the client needs to perform other tasks while the video is being decoded.</p>
 <p>Usage of this function is totally optionally. A client can simply call <a class="el" href="#a0a99ace5f06728f653d92f4aa79638e2" title="Move to the next frame in the video stream.">video_next_frame</a> repeatedly to decode the video stream frame by frame. It is however useful to make use of idle CPU time to buffer ahead. Depending on the exact video encoding parameters and how the codec is written, this function can decode multiple frames ahead of time.</p>
 <p>For <a class="el" href="#a45e0b4ff8f51e236a0423d948aa4af83" title="Do some work of video decoding.">video_poll</a> to decode ahead, <a class="el" href="#af412a19de30f8a21246a36d8ae079b6b" title="Number of fully decoded pictures the decoder is allowed to keep buffered.">video_parms_t::buffered_pics</a> must be greater than 0 (when video_open is called). In fact this is the number of pictures that the decoder is allowed to keep buffered.</p>
@@ -451,7 +451,7 @@ false If the stream is finished </dd></dl>
 </div><div class="memdoc">
 
 <p>Rewind the video to the beginning. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000534">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000534">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">v</td><td>Handle to the video </td></tr>
@@ -481,7 +481,7 @@ false If the stream is finished </dd></dl>
 </div><div class="memdoc">
 
 <p>Seek the video to a specific frame index. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000535">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000535">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>In general, video codecs only allow fast seeking to keyframes. If the specified frame index is not a keyframe, the videoplayer will seek to the closest previous keyframe. In that case, the client will need to call <a class="el" href="#a0a99ace5f06728f653d92f4aa79638e2" title="Move to the next frame in the video stream.">video_next_frame</a> repeatedly until the desired frame index is reached.</p>
 <p>Seeking can be done instantly if the seek index has been generated at build time (using videoconv64 &ndash;seek). The seek index is stored in a file with the same name as the video, but with .seek extension. If no seek index file is found, seeking will be performed by linearly scanning the video, and will thus be slower.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -515,7 +515,7 @@ false If the stream is finished </dd></dl>
 </div><div class="memdoc">
 
 <p>Check if a frame index is a seekpoint (keyframe) according to the seektable. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000536">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000536">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function returns true only if a seek index (.seek file) has been loaded for the specified video and the specified frame index is an exact entry in that table. If no seek index is available, the function returns false.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -546,7 +546,7 @@ false Otherwise (including missing seektable) </dd></dl>
 </div><div class="memdoc">
 
 <p>Close the video file. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000537">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000537">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">v</td><td>Handle to the video </td></tr>
@@ -559,7 +559,7 @@ false Otherwise (including missing seektable) </dd></dl>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

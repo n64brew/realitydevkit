@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: Console Support</title>
+<title>Reality Development Kit: Console Support</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -89,7 +89,7 @@ $(function(){ initResizable(false); });
 <a href="#files">Files</a> &#124;
 <a href="#define-members">Macros</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">Console Support<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__display.html">Display Subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">Console Support<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__display.html">Display Subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -160,7 +160,7 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <p>Software console emulation for debugging and simple text output. </p>
 <p>Console support is provided as a poor-man's console for simple debugging on the N64. It does not respect common escape sequences and is nonstandard in size. When using the console, code should be careful to make sure that the display system has not been initialized. Similarly, if the display system is needed, code should be sure that the console is not initialized.</p>
-<p>Code wishing to use the console should first initialize the console support in libdragon with <a class="el" href="#ga463df5bcb42f4d4ad7d73c17c555e53d" title="Initialize the console.">console_init</a>. Once the console has been initialized, it wil operate in one of two modes. In automatic mode, every write to the console will be immediately displayed on the screen. The console will be scrolled when the buffer fills. In manual mode, the console will only be displayed after calling <a class="el" href="#ga24ccc39d7786d9c45e14389efdd64f70" title="Render the console.">console_render</a>. To set the render mode, use <a class="el" href="#ga4767e9d68500cb84a81984a525325112" title="Set the console rendering mode.">console_set_render_mode</a>. To add data to the console, use printf or iprintf. To clear the console and reset the scroll, use <a class="el" href="#ga54a293959bd682e2c2ec170f9a50011f" title="Clear the console.">console_clear</a>. Once the console is not needed or when the code wishes to switch to the display subsystem, <a class="el" href="#ga54a293959bd682e2c2ec170f9a50011f" title="Clear the console.">console_clear</a> should be called to cleanly shut down the console support. </p>
+<p>Code wishing to use the console should first initialize the console support in RDK with <a class="el" href="#ga463df5bcb42f4d4ad7d73c17c555e53d" title="Initialize the console.">console_init</a>. Once the console has been initialized, it wil operate in one of two modes. In automatic mode, every write to the console will be immediately displayed on the screen. The console will be scrolled when the buffer fills. In manual mode, the console will only be displayed after calling <a class="el" href="#ga24ccc39d7786d9c45e14389efdd64f70" title="Render the console.">console_render</a>. To set the render mode, use <a class="el" href="#ga4767e9d68500cb84a81984a525325112" title="Set the console rendering mode.">console_set_render_mode</a>. To add data to the console, use printf or iprintf. To clear the console and reset the scroll, use <a class="el" href="#ga54a293959bd682e2c2ec170f9a50011f" title="Clear the console.">console_clear</a>. Once the console is not needed or when the code wishes to switch to the display subsystem, <a class="el" href="#ga54a293959bd682e2c2ec170f9a50011f" title="Clear the console.">console_clear</a> should be called to cleanly shut down the console support. </p>
 <h2 class="groupheader">Macro Definition Documentation</h2>
 <a id="ga4d4483f024061765e1c6cf1de58875d1" name="ga4d4483f024061765e1c6cf1de58875d1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga4d4483f024061765e1c6cf1de58875d1">&#9670;&#160;</a></span>RENDER_MANUAL</h2>
@@ -402,7 +402,7 @@ Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

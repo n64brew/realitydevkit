@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: rspq.h Source File</title>
+<title>Reality Development Kit: rspq.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="rspq_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="preprocessor">#ifndef __LIBDRAGON_RSPQ_H</span></div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="preprocessor">#define __LIBDRAGON_RSPQ_H</span></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="preprocessor">#ifndef __RDK_RSPQ_H</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="preprocessor">#define __RDK_RSPQ_H</span></div>
 <div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span> </div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span> </div>
 <div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
@@ -137,7 +137,7 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span> </div>
 <div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#a79bb76d8572e721cb4fdd322a6f6cb43">rspq_overlay_register_static</a>(<a class="code hl_struct" href="rsp_8h.html#structrsp__ucode__t">rsp_ucode_t</a> *overlay_ucode, uint32_t overlay_id);</div>
 <div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span> </div>
-<div class="line"><a id="l00386" name="l00386"></a><span class="lineno">  386</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00386" name="l00386"></a><span class="lineno">  386</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00387" name="l00387"></a><span class="lineno">  387</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#a6c88550a7041ab0952ad15d086725f8a">rspq_overlay_share_state</a>(<a class="code hl_struct" href="rsp_8h.html#structrsp__ucode__t">rsp_ucode_t</a> *overlay_dest, <a class="code hl_struct" href="rsp_8h.html#structrsp__ucode__t">rsp_ucode_t</a> *overlay_source);</div>
 <div class="line"><a id="l00388" name="l00388"></a><span class="lineno">  388</span> </div>
 <div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#a1e9b877ae18c66a9258c1b5d04c06e20">rspq_overlay_unregister</a>(uint32_t overlay_id);</div>
@@ -240,14 +240,14 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span> </div>
 <div class="line"><a id="l00735" name="l00735"></a><span class="lineno">  735</span><a class="code hl_typedef" href="rspq_8h.html#a80d73a81524565e802d89bb14523b1cf">rspq_syncpoint_t</a> <a class="code hl_function" href="rspq_8h.html#a4d6fb26b5312a98ad83f758cd7514e6e">rspq_syncpoint_new</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00736" name="l00736"></a><span class="lineno">  736</span> </div>
-<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span><a class="code hl_typedef" href="rspq_8h.html#a80d73a81524565e802d89bb14523b1cf">rspq_syncpoint_t</a> <a class="code hl_function" href="rspq_8h.html#af60189017f6e4a25e7407250429f4d71">rspq_syncpoint_new_cb</a>(<span class="keywordtype">void</span> (*func)(<span class="keywordtype">void</span> *), <span class="keywordtype">void</span> *arg);</div>
 <div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span> </div>
 <div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span><span class="keywordtype">bool</span> <a class="code hl_function" href="rspq_8h.html#a86e818e81e25912cddbb86672dcd9976">rspq_syncpoint_check</a>(<a class="code hl_typedef" href="rspq_8h.html#a80d73a81524565e802d89bb14523b1cf">rspq_syncpoint_t</a> sync_id);</div>
 <div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span> </div>
 <div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#ac3aa6ceb175fd56a5969fa01985e1d60">rspq_syncpoint_wait</a>(<a class="code hl_typedef" href="rspq_8h.html#a80d73a81524565e802d89bb14523b1cf">rspq_syncpoint_t</a> sync_id);</div>
 <div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span> </div>
-<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="foldopen" id="foldopen00816" data-start="{" data-end="}">
 <div class="line"><a id="l00816" name="l00816"></a><span class="lineno"><a class="line" href="rspq_8c.html#a3a6c09abcb40109a0b0df12d40bf78f4">  816</a></span><span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#a3a6c09abcb40109a0b0df12d40bf78f4">rspq_call_deferred</a>(<span class="keywordtype">void</span> (*func)(<span class="keywordtype">void</span> *), <span class="keywordtype">void</span> *arg) {</div>
 <div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>    <a class="code hl_function" href="rspq_8h.html#af60189017f6e4a25e7407250429f4d71">rspq_syncpoint_new_cb</a>(func, arg);</div>
@@ -268,7 +268,7 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span> </div>
 <div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span><a class="code hl_struct" href="rspq__internal_8h.html#structrspq__block__t">rspq_block_t</a>* <a class="code hl_function" href="rspq_8h.html#a81339d69802148a09829d1c6d9a9f9f6">rspq_block_end</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span> </div>
-<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#a5df6c761ea2a607d36a1bd31e0ecd079">rspq_block_set_placeholder</a>(</div>
 <div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span>  <a class="code hl_struct" href="rspq__internal_8h.html#structrspq__block__t">rspq_block_t</a> *ph,</div>
 <div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span>  <a class="code hl_struct" href="rspq__internal_8h.html#structrspq__block__t">rspq_block_t</a> *ph_target</div>
@@ -278,28 +278,28 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span> </div>
 <div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#aa1d3fe8768ca839b49421bf08ac5b5c2">rspq_block_free</a>(<a class="code hl_struct" href="rspq__internal_8h.html#structrspq__block__t">rspq_block_t</a> *block);</div>
 <div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span> </div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span><span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">bool</span> rspq_block_is_recording(<span class="keywordtype">void</span>) {</div>
 <div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>    <span class="keyword">extern</span> <a class="code hl_struct" href="rspq__internal_8h.html#structrspq__block__t">rspq_block_t</a> *<a class="code hl_variable" href="rspq_8c.html#a39b062e3a4bdd3e3873623ae630fc9f4">rspq_block</a>;</div>
 <div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="rspq_8c.html#a39b062e3a4bdd3e3873623ae630fc9f4">rspq_block</a> != NULL;</div>
 <div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>}</div>
 <div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span> </div>
-<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#af6366f89f2c404b97c98e2d9a270367f">rspq_block_atexit</a>(<span class="keywordtype">void</span> (*cb)(<span class="keywordtype">void</span>*), <span class="keywordtype">void</span>* ctx);</div>
 <div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span> </div>
-<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span> <a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span> <a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span> <a class="code hl_struct" href="rspq_8c.html#structrspq__queue__t">rspq_queue_t</a>* <a class="code hl_function" href="rspq_8h.html#a0ae85e487fa0d1205dece258f3bb4900">rspq_queue_create</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span> </div>
-<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span> <a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span> <a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span> <span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#ab275d752f89d3ce1b133eb38e020e40f">rspq_queue_switch</a>(<a class="code hl_struct" href="rspq_8c.html#structrspq__queue__t">rspq_queue_t</a>* q);</div>
 <div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span> </div>
-<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span> <a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span> <a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span> <span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#aa90924bef39695961628acd175c8baae">rspq_queue_run</a>(<a class="code hl_struct" href="rspq_8c.html#structrspq__queue__t">rspq_queue_t</a>* q);</div>
 <div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span> </div>
-<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span> <a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span> <a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span> <span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#ac7804ae7479a7cf0b2dba6592201c164">rspq_queue_clear</a>(<a class="code hl_struct" href="rspq_8c.html#structrspq__queue__t">rspq_queue_t</a>* q);</div>
 <div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span> </div>
-<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span> <a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span> <a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span> <span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#a97a6a56e0927a750f93613b52838a35b">rspq_queue_destroy</a>(<a class="code hl_struct" href="rspq_8c.html#structrspq__queue__t">rspq_queue_t</a>* q);</div>
 <div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span> </div>
 <div class="line"><a id="l01107" name="l01107"></a><span class="lineno"> 1107</span><span class="keywordtype">void</span> <a class="code hl_function" href="rspq_8h.html#ae546104d15d469518ac5fba15521e965">rspq_highpri_begin</a>(<span class="keywordtype">void</span>);</div>
@@ -326,7 +326,7 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="an64sys_8h_html"><div class="ttname"><a href="n64sys_8h.html">n64sys.h</a></div><div class="ttdoc">N64 System Interface.</div></div>
 <div class="ttc" id="apputils_8h_html"><div class="ttname"><a href="pputils_8h.html">pputils.h</a></div></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_ab1912250c8ac23a2fa1af9360cb533bd"><div class="ttname"><a href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
+<div class="ttc" id="apreview_8h_html_aa0bbf76fdfa254bf7b62be5c60816123"><div class="ttname"><a href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div><div class="ttdeci">#define RDK_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
 <div class="ttc" id="arsp_8h_html"><div class="ttname"><a href="rsp_8h.html">rsp.h</a></div><div class="ttdoc">Low-level RSP hardware library.</div></div>
 <div class="ttc" id="arsp_8h_html_structrsp__ucode__t"><div class="ttname"><a href="rsp_8h.html#structrsp__ucode__t">rsp_ucode_t</a></div><div class="ttdoc">RSP ucode definition.</div><div class="ttdef"><b>Definition</b> rsp.h:282</div></div>
 <div class="ttc" id="arspq_8c_html_a39b062e3a4bdd3e3873623ae630fc9f4"><div class="ttname"><a href="rspq_8c.html#a39b062e3a4bdd3e3873623ae630fc9f4">rspq_block</a></div><div class="ttdeci">rspq_block_t * rspq_block</div><div class="ttdoc">Pointer to the current block being built, or NULL.</div><div class="ttdef"><b>Definition</b> rspq.c:395</div></div>
@@ -380,7 +380,7 @@ $(function(){ initResizable(false); });
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

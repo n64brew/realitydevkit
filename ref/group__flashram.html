@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: FlashRAM</title>
+<title>Reality Development Kit: FlashRAM</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -90,7 +90,7 @@ $(function(){ initResizable(false); });
 <a href="#nested-classes">Data Structures</a> &#124;
 <a href="#define-members">Macros</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">FlashRAM<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">FlashRAM<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -298,7 +298,7 @@ Number of program pages (derived from <code>layout</code>). </td></tr>
 </div><div class="memdoc">
 
 <p>Initialize the FlashRAM subsystem and detect the chip. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000175">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000175">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Configures the PI DOM2 registers, then reads the chip's silicon ID to check for FlashRAM and, when present, look up the model: its name and (crucially) its layout, which is cached and drives every subsequent read/write. Leaves the chip in read mode. Must be called before any other FlashRAM function.</p>
 <p>Detection is non-destructive (it does not write to the save area). The layout must be known for reads/writes to address the array correctly on word-indexed parts, which is why it is resolved here rather than in a separate step.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -337,7 +337,7 @@ Number of program pages (derived from <code>layout</code>). </td></tr>
 </div><div class="memdoc">
 
 <p>Read data from FlashRAM. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000176">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000176">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Reads a byte range from FlashRAM into <code>dst</code>. Any <b>even</b> offset and any length are accepted (an odd offset or out-of-range range asserts)</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -376,7 +376,7 @@ Number of program pages (derived from <code>layout</code>). </td></tr>
 </div><div class="memdoc">
 
 <p>Write data to FlashRAM (read-modify-write) </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000177">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000177">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Writes a byte range to FlashRAM from <code>src</code>. Because FlashRAM can only be erased a whole 16 KiB sector at a time, this performs a read-modify-write on every sector the range touches: sectors that are only partially overwritten are read back first so their untouched bytes are preserved. Pages whose final content is entirely erased (all 0xFF) are skipped.</p>
 <p>This is a blocking operation and can take up to a few hundred milliseconds per touched sector on real hardware (sector erase plus up to 128 page programs).</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -394,7 +394,7 @@ Number of program pages (derived from <code>layout</code>). </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

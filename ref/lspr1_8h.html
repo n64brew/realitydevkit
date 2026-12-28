@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: lspr1.h File Reference</title>
+<title>Reality Development Kit: lspr1.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -112,7 +112,7 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Lossy-sprite Level 1: BC1Q decoder. </p>
 <dl class="section author"><dt>Author</dt><dd>Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a> </dd></dl>
-<p>BC1Q is one of libdragon's lossy sprite formats ("Lossy-sprite Level 1"), a good fit for large textures where a low decoding cost matters. It is the lighter-weight alternative to <a class="el" href="lspr3_8c.html#a75b2bff0c408b1fbb405355ec6e4a447" title="Register the H264I (Lossy-sprite Level 3) decoder with the sprite loader.">lspr3_init</a> (Level 3, H264I), which trades a heavier runtime decoder for higher quality at a given size.</p>
+<p>BC1Q is one of RDK's lossy sprite formats ("Lossy-sprite Level 1"), a good fit for large textures where a low decoding cost matters. It is the lighter-weight alternative to <a class="el" href="lspr3_8c.html#a75b2bff0c408b1fbb405355ec6e4a447" title="Register the H264I (Lossy-sprite Level 3) decoder with the sprite loader.">lspr3_init</a> (Level 3, H264I), which trades a heavier runtime decoder for higher quality at a given size.</p>
 <p>BC1Q files are produced by <code>mksprite --lossy=&lt;quality&gt; --compress 1</code> and decode at load time into a standard <a class="el" href="surface_8h.html#a01f43f3d6c80a7658bf729bfaf3136e1ae781a51949044f96a872ca8e2715bed5" title="Format RGBA 5551 (16-bit)">FMT_RGBA16</a> sprite, so the returned <a class="el" href="sprite_8h.html#structsprite__t" title="Sprite structure.">sprite_t</a> behaves like any other sprite.</p>
 <p>To load BC1Q sprites you must first opt-in by calling <a class="el" href="#afbfc810a06c9ac3089e37af97cd1b3a8" title="Register the BC1Q (Lossy-sprite Level 1) decoder with the sprite loader.">lspr1_init</a>, which registers the decoder with <a class="el" href="sprite_8c.html#a746970338ac3f8db984b4f08fc6e9a21" title="Load a sprite from a filesystem (eg: ROM)">sprite_load</a>. After that, <a class="el" href="sprite_8c.html#a746970338ac3f8db984b4f08fc6e9a21" title="Load a sprite from a filesystem (eg: ROM)">sprite_load</a> recognizes BC1Q sprites and decodes them transparently; call <a class="el" href="#a457dd3b3b367befd411d5c66ba80a15f" title="Unregister the BC1Q (Lossy-sprite Level 1) decoder.">lspr1_close</a> when no longer needed.</p>
 <p>Internally, the format is based on BC1 / DXT1 block compression, and is decoded using the RSP to accelerate the process. </p>
@@ -133,7 +133,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Register the BC1Q (Lossy-sprite Level 1) decoder with the sprite loader. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000242">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000242">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>After registering, <a class="el" href="sprite_8c.html#a746970338ac3f8db984b4f08fc6e9a21" title="Load a sprite from a filesystem (eg: ROM)">sprite_load</a> recognizes the <code>BC1Q</code> magic and decodes matching files transparently. Until then, loading a BC1Q file via <a class="el" href="sprite_8c.html#a746970338ac3f8db984b4f08fc6e9a21" title="Load a sprite from a filesystem (eg: ROM)">sprite_load</a> fails with an assertion.</p>
 <p>Refcounted; calling this increments the refcount and will require the same number of <a class="el" href="#a457dd3b3b367befd411d5c66ba80a15f" title="Unregister the BC1Q (Lossy-sprite Level 1) decoder.">lspr1_close</a> calls to fully unregister. </p>
 
@@ -155,7 +155,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Unregister the BC1Q (Lossy-sprite Level 1) decoder. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000243">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000243">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Refcounted; calling this decrements the refcount and once it reaches zero, <a class="el" href="sprite_8c.html#a746970338ac3f8db984b4f08fc6e9a21" title="Load a sprite from a filesystem (eg: ROM)">sprite_load</a> no longer recognizes BC1Q files and attempts to load them will fail with an assertion. </p>
 
 </div>
@@ -163,7 +163,7 @@ Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

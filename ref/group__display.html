@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: Display Subsystem</title>
+<title>Reality Development Kit: Display Subsystem</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -94,7 +94,7 @@ $(function(){ initResizable(false); });
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">Display Subsystem<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a></div></div></div>
+  <div class="headertitle"><div class="title">Display Subsystem<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -275,7 +275,7 @@ const <a class="el" href="#structresolution__t">resolution_t</a>&#160;</td><td c
 <p>The display subsystem handles interfacing with the video interface (VI) and the hardware rasterizer (RDP) to allow software and hardware graphics operations. It consists of:</p>
 <ul>
 <li><a class="el" href="vi_8h.html" title="Video Interface Subsystem.">vi.h</a>: the low-level VI programming module. This is useful for people wanting to tinker with low-level video programming such as custom timings or weird effects,</li>
-<li><a class="el" href="display_8h.html" title="Display Subsystem.">display.h</a>: the higher-level display module. This is the basic module most libdragon applications will use to setup a screen resolution, a framebuffer chain, and draw onto the screen. <a class="el" href="display_8h.html" title="Display Subsystem.">display.h</a> builds upon <a class="el" href="vi_8h.html" title="Video Interface Subsystem.">vi.h</a> for low-level access.</li>
+<li><a class="el" href="display_8h.html" title="Display Subsystem.">display.h</a>: the higher-level display module. This is the basic module most RDK applications will use to setup a screen resolution, a framebuffer chain, and draw onto the screen. <a class="el" href="display_8h.html" title="Display Subsystem.">display.h</a> builds upon <a class="el" href="vi_8h.html" title="Video Interface Subsystem.">vi.h</a> for low-level access.</li>
 <li><a class="el" href="graphics_8h.html" title="2D Graphics">graphics.h</a>: this is a simple graphics library that uses CPU to draw on the screen. It is meant for very simple graphic applications like basic test ROMs, or situations where you don't want to touch the RDP (eg: exception handlers). Most applications should instead use the <a class="el" href="group__rdpq.html">RDPQ: Hardware-accelerated drawing API</a> library to draw graphics.</li>
 <li><a class="el" href="console_8h.html" title="Console Support.">console.h</a>: it provides a rudimentary textual console for developers, where you can simply write text using printf(). This is useful just for very basic tests. Notice that this console is not meant to be running while the display subsystem is active, as it will conflict with it.</li>
 </ul>
@@ -319,7 +319,7 @@ Interlace mode. </td></tr>
 <td class="fieldname">
 aspect_ratio</td>
 <td class="fielddoc">
-Configure the desired aspect ratio of the output display picture. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000060">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+Configure the desired aspect ratio of the output display picture. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000060">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>By default (when this value is 0), the framebuffer will be displayed as a 4:3 picture, irrespective of its width and height. By tweaking this value, the image will instead be letterboxed (with black bars) to achieve the requested aspect ratio.</p>
 <p>For instance, to display the framebuffer as letterboxed 16:9, specify <code>16.0f / 9.0f</code> (aka <code>1.777777777f</code>) here. </p>
 </td></tr>
@@ -328,7 +328,7 @@ Configure the desired aspect ratio of the output display picture. <dl class="pre
 <td class="fieldname">
 overscan_margin</td>
 <td class="fielddoc">
-Add a margin to the display output to compensate for the TV overscan. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000061">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+Add a margin to the display output to compensate for the TV overscan. <dl class="preview"><dt><b><a class="el" href="preview.html#_preview000061">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Leave 0 for emulators, upscaler or LCD TVs. Use <a class="el" href="#ga3f5793cb368fca2e0f6f9526747d540a">VI_CRT_MARGIN</a> for adding some margin that will allow the picture to be fully visible on most TV CRTs.</p>
 <p>By default (when this value is 0), the framebuffer will be displayed at the maximum extents allowed by VI (not a physical maximum, but a good maximum that doesn't compromise compatibility of the video signal). This picture will be good for emulators, upscalers, or LCD TVs.</p>
 <p>On TV CRTs, instead, part of the picture will be displayed by the TV overscan. To compensate for this, you can reduce the picture size by this specified amount (expressed in percentage of the original picture). <a class="el" href="#ga3f5793cb368fca2e0f6f9526747d540a">VI_CRT_MARGIN</a> (which is 0.05, aka 5%) is the suggested value you can use for this field </p>
@@ -433,7 +433,7 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 <p>Valid gamma correction settings. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga35f19c13bdc2076bd91416021036e439a93441449f3f926aa87eeddef2faec6a2" name="gga35f19c13bdc2076bd91416021036e439a93441449f3f926aa87eeddef2faec6a2"></a>GAMMA_NONE&#160;</td><td class="fielddoc"><p>Uncorrected gamma. </p>
-<p>This is the default settings, and should be used with assets built by libdragon tools </p>
+<p>This is the default settings, and should be used with assets built by RDK tools </p>
 </td></tr>
 <tr><td class="fieldname"><a id="gga35f19c13bdc2076bd91416021036e439a8185179fe454e1ca98bfe0cbd5227edf" name="gga35f19c13bdc2076bd91416021036e439a8185179fe454e1ca98bfe0cbd5227edf"></a>GAMMA_CORRECT&#160;</td><td class="fielddoc"><p>Corrected gamma. </p>
 <p>It should be used on a 32-bit framebuffer, only when assets have been produced in linear color space and accurate blending is important </p>
@@ -457,7 +457,7 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 </div><div class="memdoc">
 
 <p>Valid display filter options. </p>
-<p>Libdragon uses preconfigured options for enabling certain combinations of Video Interface filters due to a large number of wrong/invalid configurations with very strict conditions, and to simplify the options for the user.</p>
+<p>RDK uses preconfigured options for enabling certain combinations of Video Interface filters due to a large number of wrong/invalid configurations with very strict conditions, and to simplify the options for the user.</p>
 <p>Like for example antialiasing requiring resampling; dedithering not working with resampling, unless always fetching; always enabling divot filter under AA etc.</p>
 <p>The options below provide all possible configurations that are deemed useful in development. </p>
 <table class="fieldtable">
@@ -560,7 +560,7 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 </div><div class="memdoc">
 
 <p>Change display parameters without reallocating framebuffers. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000054">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000054">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Reapplies the same configuration options as <a class="el" href="#ga1763c553f071d40c4bd18cee77ae98a1" title="Initialize the display to a particular resolution and bit depth.">display_init</a> but reuses the existing framebuffer memory. Use this to change resolution, bit depth, number of buffers, gamma or filters at run time without calling <a class="el" href="#ga21c0b315e346cb1d1e4566688aa03e36" title="Close the display.">display_close</a> and <a class="el" href="#ga1763c553f071d40c4bd18cee77ae98a1" title="Initialize the display to a particular resolution and bit depth.">display_init</a>.</p>
 <p>The display must already be initialized with <a class="el" href="#ga1763c553f071d40c4bd18cee77ae98a1" title="Initialize the display to a particular resolution and bit depth.">display_init</a>. The new configuration is constrained: <code>num_buffers</code> must be less than or equal to the number of buffers originally allocated, and the new framebuffer size (width × height × bytes per pixel) must not exceed the originally allocated size. Multiple successive calls to <a class="el" href="#ga2834d69a1d74fa047386b37acca6139e" title="Change display parameters without reallocating framebuffers.">display_change</a> are allowed, always within the memory initially allocated by <a class="el" href="#ga1763c553f071d40c4bd18cee77ae98a1" title="Initialize the display to a particular resolution and bit depth.">display_init</a>.</p>
 <p>No allocation is performed: the same buffer pointers are reused. Buffers that were obtained via <a class="el" href="#gaf8ad0501f0408430e3b40f0f626a33bd" title="Get a display buffer for rendering.">display_get</a> before the change complete their lifecycle with the old dimensions and are shown correctly; only buffers obtained via <a class="el" href="#gaf8ad0501f0408430e3b40f0f626a33bd" title="Get a display buffer for rendering.">display_get</a> after the change use the new dimensions.</p>
@@ -686,7 +686,7 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 </div><div class="memdoc">
 
 <p>Return a memory surface that can be used as Z-buffer for the current. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000055">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. resolution</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000055">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. resolution</dd></dl>
 <p>This function lazily allocates and returns a surface that can be used as Z-buffer for the current resolution. The surface is automatically freed when the display is closed.</p>
 <dl class="section return"><dt>Returns</dt><dd>The Z-buffer surface </dd></dl>
 
@@ -708,7 +708,7 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 </div><div class="memdoc">
 
 <p>Get the current refresh rate of the video output in Hz. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000056">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000056">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>The refresh rate is normally 50 for PAL and 60 for NTSC, but this function returns the hardware-accurate number which is close to those but not quite exact. Moreover, this will also account for advanced VI configurations affecting the refresh rate, like PAL60.</p>
 <dl class="section return"><dt>Returns</dt><dd>Refresh rate in Hz (frames per second) </dd></dl>
 
@@ -750,7 +750,7 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 </div><div class="memdoc">
 
 <p>Returns the "delta time", that is the time it took to the last frame. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000057">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. to be prepared and rendered.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000057">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. to be prepared and rendered.</dd></dl>
 <p>This function is useful for time-based animations and physics, as it allows to calculate the time elapsed between frames. Call this function once per frame to get the time elapsed since the last frame.</p>
 <dl class="section note"><dt>Note</dt><dd>Do not call this function more than once per frame. If needed, cache the result in a variable and use it multiple times.</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>Time elapsed since the last complete frame (in seconds) </dd></dl>
@@ -773,7 +773,7 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 </div><div class="memdoc">
 
 <p>Configure a limit for the frames per second. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000058">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000058">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function allows to set a limit for the frames per second to render. The limit is enforced by the display module, which will slow down calls to <a class="el" href="#gaf8ad0501f0408430e3b40f0f626a33bd" title="Get a display buffer for rendering.">display_get()</a> if need to respect the limit.</p>
 <p>Passing 0 as argument will disable the limit.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -801,14 +801,14 @@ Add a margin to the display output to compensate for the TV overscan. <dl class=
 </div><div class="memdoc">
 
 <p>Returns a surface that points to the framebuffer currently being shown on screen. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000059">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000059">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

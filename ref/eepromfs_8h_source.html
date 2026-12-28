@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: eepromfs.h Source File</title>
+<title>Reality Development Kit: eepromfs.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="eepromfs_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __LIBDRAGON_EEPROMFS_H</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __LIBDRAGON_EEPROMFS_H</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __RDK_EEPROMFS_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __RDK_EEPROMFS_H</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;stddef.h&gt;</span></div>
@@ -119,9 +119,9 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>{</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="eepromfs_8h.html#a6dcb30eea3da6cfa572b710b9bf22b32">   63</a></span>    <span class="keyword">const</span> <span class="keywordtype">char</span> * <a class="code hl_variable" href="eepromfs_8h.html#a6dcb30eea3da6cfa572b710b9bf22b32">path</a>;</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="eepromfs_8h.html#a87704f98ab950ec19e41369dec177b09">   79</a></span>    <span class="keywordtype">size_t</span> <a class="code hl_variable" href="eepromfs_8h.html#a87704f98ab950ec19e41369dec177b09">size</a>;</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <a class="code hl_define" href="preview_8h.html#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <a class="code hl_define" href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad">RDK_PREVIEW_SYM</a></div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="eepromfs_8h.html#a13c96e834adcaddfddc201fe24241ab9">   89</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="eepromfs_8h.html#a13c96e834adcaddfddc201fe24241ab9">checksum</a>;</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>     <a class="code hl_define" href="preview_8h.html#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>     <a class="code hl_define" href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad">RDK_PREVIEW_SYM</a></div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="eepromfs_8h.html#a247f1a0ad97080e222eec46324bcc421">  107</a></span>     <span class="keywordtype">bool</span> <a class="code hl_variable" href="eepromfs_8h.html#a247f1a0ad97080e222eec46324bcc421">backup</a>;</div>
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>} <a class="code hl_struct" href="eepromfs_8h.html#structeepfs__entry__t">eepfs_entry_t</a>;</div>
 </div>
@@ -160,11 +160,11 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="aeepromfs_8h_html_ae542838b659a911edd87d2f53d581517"><div class="ttname"><a href="eepromfs_8h.html#ae542838b659a911edd87d2f53d581517">eepfs_wipe</a></div><div class="ttdeci">void eepfs_wipe(void)</div><div class="ttdoc">Erases all blocks in EEPROM and sets a new signature.</div><div class="ttdef"><b>Definition</b> eepromfs.c:524</div></div>
 <div class="ttc" id="aeepromfs_8h_html_structeepfs__entry__t"><div class="ttname"><a href="eepromfs_8h.html#structeepfs__entry__t">eepfs_entry_t</a></div><div class="ttdoc">EEPROM filesystem configuration file entry.</div><div class="ttdef"><b>Definition</b> eepromfs.h:48</div></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_a572abc74ab231c6e09d820743458e033"><div class="ttname"><a href="preview_8h.html#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_SYM</div><div class="ttdoc">Mark a field, enumerator or global as preview.</div><div class="ttdef"><b>Definition</b> preview.h:141</div></div>
+<div class="ttc" id="apreview_8h_html_a3cd63526f19079a9872b8be826f7e9ad"><div class="ttname"><a href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad">RDK_PREVIEW_SYM</a></div><div class="ttdeci">#define RDK_PREVIEW_SYM</div><div class="ttdoc">Mark a field, enumerator or global as preview.</div><div class="ttdef"><b>Definition</b> preview.h:141</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

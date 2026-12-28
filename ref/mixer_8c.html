@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: mixer.c File Reference</title>
+<title>Reality Development Kit: mixer.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -95,7 +95,7 @@ $(function(){ initResizable(false); });
 <a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">mixer.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
+  <div class="headertitle"><div class="title">mixer.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -1051,7 +1051,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Linear ramp: <code>start + (end - start) * u</code>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000285">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000285">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -1080,7 +1080,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Exponential ramp (linear in log): <code>start * (end/start)^u</code>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000286">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000286">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>For amplitude this is a constant-dB fade; for frequency, linear in cents. If <code>end</code> is ≤ 0, fades toward silence over the duration (then snaps to 0 when the ramp completes). If <code>start</code> is ≤ 0, rises as <code>end * u</code>. </p>
 
 </div>
@@ -1245,7 +1245,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Ramp the playback frequency of a channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000293">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000293">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Walks frequency from its current value to <code>frequency</code> over <code>duration</code> output samples. The mixer runs the ramp by itself (no <a class="el" href="mixer_8h.html#a21ead4fd7433fbf4a328a216dc5a56a8" title="Register a time-based event into the mixer.">mixer_add_event</a> while it is in progress). <code>curve</code> selects the shape (<a class="el" href="mixer_8h.html#a1cf36947e437bceda1e72ea985bd42ce" title="Linear ramp: start + (end - start) * u.">mixer_ramp_linear</a> in Hz, <a class="el" href="mixer_8h.html#a35b3cc56e8a6e04178e5a38a6c9610ff" title="Exponential ramp (linear in log): start * (end/start)^u.">mixer_ramp_exp</a> for linear cents, or a custom <a class="el" href="mixer_8h.html#a3aa59104a558b40543d0474be1e64d72" title="Scalar ramp curve: value at normalized time u ∈ [0, 1].">mixer_ramp_fn_t</a>).</p>
 <p>A new ramp replaces any previous one, starting from the frequency already reached. Duration 0, or <a class="el" href="mixer_8h.html#af8c01ae2bc402901e8fbf7e61e5cd9d6" title="Change the frequency for the specified channel.">mixer_ch_set_freq</a>, cancels the ramp and sets the frequency immediately; stopping the channel cancels it as well.</p>
 <p><code>started_ago</code> is how many output samples ago this ramp should be treated as having begun (0 = start now). Use it when catching up an envelope that was due earlier than the current mixer time.</p>
@@ -1331,7 +1331,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Linearly ramp channel volume to the specified values. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000287">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000287">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This is the same as <a class="el" href="mixer_8h.html#a56bc7f412e9cd0cde06c44e8acaa85ae" title="Set channel volume (as left/right).">mixer_ch_set_vol</a>, but instead of changing the volume right away, the mixer walks it linearly from its current value to the specified one over <code>duration</code> output samples. Independent of <a class="el" href="mixer_8h.html#a31ef30625f1b4e87ef82ed365891ed7d" title="Ramp the mono gain of a channel.">mixer_ch_set_gain_ramp</a>: both apply at once (gain × volume).</p>
 <p>The ramp is run by the mixer itself, across RSP rounds and audio buffers: it does not need any <a class="el" href="mixer_8h.html#a21ead4fd7433fbf4a328a216dc5a56a8" title="Register a time-based event into the mixer.">mixer_add_event</a> callback while it is in progress, and it is smooth well below the granularity of a mix round. Use it for stereo fades and crossfades; for a mono amplitude envelope prefer <a class="el" href="mixer_8h.html#a31ef30625f1b4e87ef82ed365891ed7d" title="Ramp the mono gain of a channel.">mixer_ch_set_gain_ramp</a>.</p>
 <p>A ramp replaces whatever volume ramp was running on the channel, starting from the volume that one had reached. Calling <a class="el" href="mixer_8h.html#a56bc7f412e9cd0cde06c44e8acaa85ae" title="Set channel volume (as left/right).">mixer_ch_set_vol</a> (or passing a <code>duration</code> of 0 here) cancels the volume ramp and sets the volume immediately; stopping the channel cancels it as well.</p>
@@ -1368,7 +1368,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Set the mono gain of a channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000288">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000288">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Gain is a per-channel attenuation in [0..1] (default 1.0), multiplied with <a class="el" href="mixer_8h.html#a56bc7f412e9cd0cde06c44e8acaa85ae" title="Set channel volume (as left/right).">mixer_ch_set_vol</a> when mixing. The change is immediate: it cancels a running gain ramp, and does not affect a running volume ramp.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1415,7 +1415,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Ramp the mono gain of a channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000289">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000289">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Walks gain from its current value to <code>gain</code> over <code>duration</code> output samples, independently of <a class="el" href="mixer_8h.html#ad165b4a1a3c86a2d4c991ff5fc6075a3" title="Linearly ramp channel volume to the specified values.">mixer_ch_set_vol_ramp</a>. The mixer runs the ramp by itself (no <a class="el" href="mixer_8h.html#a21ead4fd7433fbf4a328a216dc5a56a8" title="Register a time-based event into the mixer.">mixer_add_event</a> while it is in progress).</p>
 <p><code>curve</code> maps normalized time to the gain value (<a class="el" href="mixer_8h.html#a1cf36947e437bceda1e72ea985bd42ce" title="Linear ramp: start + (end - start) * u.">mixer_ramp_linear</a>, <a class="el" href="mixer_8h.html#a35b3cc56e8a6e04178e5a38a6c9610ff" title="Exponential ramp (linear in log): start * (end/start)^u.">mixer_ramp_exp</a>, or a custom <a class="el" href="mixer_8h.html#a3aa59104a558b40543d0474be1e64d72" title="Scalar ramp curve: value at normalized time u ∈ [0, 1].">mixer_ramp_fn_t</a>).</p>
 <p>A new gain ramp replaces any previous one, starting from the gain already reached. Duration 0, or <a class="el" href="mixer_8h.html#ad6b6dd6103e684bc54123b09e6594bdb" title="Set the mono gain of a channel.">mixer_ch_set_gain</a>, cancels the ramp and sets the gain immediately; stopping the channel cancels it as well.</p>
@@ -1493,7 +1493,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Enable or disable force-mono on a single channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000290">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000290">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>When enabled, the channel's output is folded equally onto both output buses regardless of its panning or stereo routing:</p><ul>
 <li>Mono channel: both buses receive (lvol + rvol) / 2 of the sample.</li>
 <li>Stereo waveform (owner + sub pair): L and R sample streams are each routed at half amplitude to both buses, yielding L_out = R_out = 0.5 * (L*lvol + R*rvol).</li>
@@ -1525,7 +1525,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Query the force-mono flag for a channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000291">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000291">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -1545,7 +1545,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Enable or disable force-mono on every channel at once. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000292">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000292">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Convenience wrapper for a global "Mono" output preference. Applies the flag to all currently-allocated channels. </p>
 
 </div>
@@ -1694,7 +1694,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Enable or disable the sustain loop on a mixer channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000294">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000294">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>The loop bounds come from the waveform (<code>#<a class="el" href="mixer_8h.html#a4a7d318ddfbb4eeb1ec144f6163b5e15" title="Length of the loop, in samples.">waveform_t::loop_len</a></code> / <code>#<a class="el" href="mixer_8h.html#a637f31ac476b392bb104cb4782d63ede" title="Exclusive end of the loop, in samples.">waveform_t::loop_end</a></code>). Disabling does not seek: playback continues from the current position through to <code>#<a class="el" href="mixer_8h.html#a85d404d379af0cb389239dc987496cb9" title="Length of the waveform, in number of samples.">waveform_t::len</a></code> (the release tail, when present) and then stops. Enabling again restores looping at the waveform's loop region.</p>
 <p>Must be called while the channel is playing a waveform that defines a loop.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1749,7 +1749,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Return the waveform being played on this channel, or NULL if none. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000295">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000295">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -1773,7 +1773,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Set the voice-stealing priority of a channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000296">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000296">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Higher values are more expensive to steal. Valid range is [<a class="el" href="mixer_8h.html#a7a400781e08c8c3723d1cac7b04ec5ce" title="Priority: always reusable / cheapest to steal.">MIXER_PRIORITY_MIN</a>]..[<a class="el" href="mixer_8h.html#a2e4c512211f71e3aab5215612250092e" title="Priority: never stolen (default after mixer_ch_play).">MIXER_PRIORITY_MAX</a>]. <a class="el" href="mixer_8h.html#a1aa94701f22d086d624fb7d938ba0062" title="Start playing the specified waveform on the specified channel.">mixer_ch_play</a> resets the channel to <a class="el" href="mixer_8h.html#a2e4c512211f71e3aab5215612250092e" title="Priority: never stolen (default after mixer_ch_play).">MIXER_PRIORITY_MAX</a>; <a class="el" href="mixer_8h.html#ae21b093a1283e06ede42363498c490cb" title="Stop playing samples on the specified channel.">mixer_ch_stop</a> resets it to <a class="el" href="mixer_8h.html#a7a400781e08c8c3723d1cac7b04ec5ce" title="Priority: always reusable / cheapest to steal.">MIXER_PRIORITY_MIN</a>. Players that participate in stealing (e.g. SF64) lower the priority of their channels before calling <a class="el" href="mixer_8h.html#a9525fcdf46c960c3bf0eae3166f68bc6" title="Plan up to count channels inside [first_ch, first_ch+num_ch).">mixer_ch_alloc</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1830,7 +1830,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Plan up to <code>count</code> channels inside <code>[first_ch, first_ch+num_ch)</code>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000297">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000297">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Plan-only: nothing is stopped or started. Occupied channels returned in <code>out</code> must be stopped by the caller before reuse. Free channels are preferred; among occupied ones, lower priority, then quieter instantaneous volume, then older start time. A channel is stealable only when its priority is <code>&lt;= @p priority</code>.</p>
 <p>If <code>stereo</code> is true, each entry in <code>out</code> is the primary of a contiguous pair (<code>ch</code>, <code>ch+1</code>); the secondary of an existing stereo pair is never returned as a primary. If <code>wave</code> is non-NULL, channels whose configured limits cannot play it are skipped.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1869,7 +1869,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Play <code>wave</code> on an automatically chosen mixer channel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000298">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000298">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Allocates with <a class="el" href="mixer_8h.html#a9525fcdf46c960c3bf0eae3166f68bc6" title="Plan up to count channels inside [first_ch, first_ch+num_ch).">mixer_ch_alloc</a> over the full mixer (stereo deduced from <code>wave-&gt;channels</code>), stops any victim, resets volume/pan to <code>(1,1)</code> and clears force-mono, then calls <a class="el" href="mixer_8h.html#a1aa94701f22d086d624fb7d938ba0062" title="Start playing the specified waveform on the specified channel.">mixer_ch_play</a> and sets the channel priority to <code>priority</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -2047,7 +2047,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Register a per-round soft callback. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000302">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000302">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>The callback is invoked after every mixer round until removed. It must not call <a class="el" href="mixer_8h.html#a49057735de9c408b332975d72c05390c" title="Run the mixer to produce output samples.">mixer_poll</a> / <a class="el" href="mixer_8h.html#acf17ef188e199bf6bf26109d60225905" title="Request the mixer to try and write audio samples to be played,.">mixer_try_play</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -2079,7 +2079,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Deregister a soft callback. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000303">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000303">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">cb</td><td>Callback registered via <a class="el" href="mixer_8h.html#ae720743cde6d1d6be0847bb9b15d220c" title="Register a per-round soft callback.">mixer_add_soft_event</a> </td></tr>
@@ -2106,7 +2106,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Throttle the mixer by specifying the maximum number of samples. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000299">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. it can generate.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000299">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. it can generate.</dd></dl>
 <p>This is an advanced function that should only be called to achieve perfect sync between a possibly slowing-down video and audio.</p>
 <p>Normally, once the mixer is initiated and assuming mixer_poll is called frequently enough, the audio will playback uninterrupted, irrespective of any slow down in the main loop. This is the expected behavior for background music for instance, but it does not work for video players or cut-scenes in which the music must be perfectly synchronized with the video. If the video happens to slowdown, the music will desynchronize.</p>
 <p>mixer_throttle sets a budget of samples that the mixer is allowed to generate. Every time the function is called, the specified number of samples is added to the budget. Every time the mixer playbacks the channel, the budget is decreased. If the budget reaches zero, the mixer will automatically pause playback until the budget is increased again, possibly creating audio cracks.</p>
@@ -2137,7 +2137,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Unthrottle the mixer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000300">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000300">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Switch back the mixer to the default unthrottled status, after some calls to <a class="el" href="mixer_8h.html#a609e245914f93ed2070304e68b42db6a" title="Throttle the mixer by specifying the maximum number of samples.">mixer_throttle</a>.</p>
 <p>After calling <a class="el" href="mixer_8h.html#a6b982bb4ca20959ae4a12aec9e014c8c" title="Unthrottle the mixer.">mixer_unthrottle</a>, the mixer will no longer be limited and will produce all the samples requested via <a class="el" href="mixer_8h.html#a49057735de9c408b332975d72c05390c" title="Run the mixer to produce output samples.">mixer_poll</a>.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="mixer_8h.html#a609e245914f93ed2070304e68b42db6a" title="Throttle the mixer by specifying the maximum number of samples.">mixer_throttle</a> </dd></dl>
@@ -2195,7 +2195,7 @@ ctx</td>
 </div><div class="memdoc">
 
 <p>Request the mixer to try and write audio samples to be played,. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000301">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. if possible.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000301">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. if possible.</dd></dl>
 <p>This function is a user helper for asking the mixer and audio subsystems to play audio during a game frame. You should call this function many times during one frame (eg. during the render step or after processing each game object) as many times as necessary. Not polling the audio subsystem often enough will result in audio stutter. </p>
 
 </div>
@@ -2203,7 +2203,7 @@ ctx</td>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

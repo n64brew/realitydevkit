@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: Multi-threading kernel</title>
+<title>Reality Development Kit: Multi-threading kernel</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,11 +92,11 @@ $(function(){ initResizable(false); });
 <a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">Multi-threading kernel<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a></div></div></div>
+  <div class="headertitle"><div class="title">Multi-threading kernel<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>A multi-threading kernel that can be used by libdragon applications.  
+<p>A multi-threading kernel that can be used by RDK applications.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="files" name="files"></a>
@@ -323,7 +323,7 @@ Variables</h2></td></tr>
 <tr class="separator:ga2edad2d8bf6789665796b33eb662dd66"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<p>A multi-threading kernel that can be used by libdragon applications. </p>
+<p>A multi-threading kernel that can be used by RDK applications. </p>
 <p>This module implements a hybrid cooperative/preemptive multi-threaded kernel for parallel execution of code.</p>
 <p>The scheduler uses a very simple logic:</p>
 <ul>
@@ -680,7 +680,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Initialize the multi-threading kernel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000190">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000190">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>The current execution context becomes the main thread of the program, with priority set to 0 (you can change priority to the main thread as well using <a class="el" href="#gab60c7527a712441eb099bf5eee4012da" title="Change priority of a thread.">kthread_set_pri</a>).</p>
 <p>The main thread uses the original stack allocated for the whole process, so it is technically unbounded (or limited by heap size). The priority of the main thread is 0.</p>
 <dl class="section return"><dt>Returns</dt><dd>a pointer to the main thread. </dd></dl>
@@ -703,7 +703,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Shutdown the multi-threading kernel. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000191">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000191">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is mostly useful for testing purposes. Since the kernel does not keep track of all created threads, this function should be called only when all created threads are exited or have been killed. </p>
 
 </div>
@@ -743,7 +743,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Create a new thread. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000192">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000192">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Create a new thread, with a specified stack size and priority. The thread is immediately made ready after creation, so if it has a priority higher than or equal to the current thread, it will be scheduled immediately, before thread_new returns.</p>
 <p>The thread will begin execution from the specified entry point function. If the function ever returns, the thread is automatically killed.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -776,7 +776,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Return a reference to the current running thread. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000193">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000193">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>Reference to the current thread </dd></dl>
 
 </div>
@@ -797,7 +797,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Yield execution of the current thread and run the scheduler. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000194">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000194">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function allows the current thread to cooperatively yield its execution to allow other threads to run.</p>
 <p>The scheduler will switch to the highest priority thread that is currently ready to run. If no ready thread has a priority higher than the current thread, the scheduler will switch to a different thread of the same priority of the current one (the scheduler will guarantee a correct round-robin scheduling among threads of the same priority). If no ready thread has a priority higher or equal than the current one, the scheduler will reschedule the current thread, that will continue execution.</p>
 <dl class="section note"><dt>Note</dt><dd>The scheduler is semi-preemptive. Any interrupt could cause a thread switch to happen if the interrupt itself makes a thread become ready. If you need a block of code to be executed without any context switch, make sure to disable interrupts. </dd></dl>
@@ -820,7 +820,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Suspend the specified thread. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000195">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000195">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Suspends the specified thread, so that it will not be scheduled anymore. The thread will be put in a "suspended" state, and will not be scheduled until it is resumed.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -847,7 +847,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Resume a thread that was previously suspended. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000196">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000196">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">th</td><td>Reference to the thread to resume </td></tr>
@@ -882,7 +882,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Return the backtrace of the specified thread. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000197">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000197">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function has the same semantic of <a class="el" href="group__backtrace.html#ga3747bea884034d32d4d558872223969e" title="Walk the stack and return the current call stack.">backtrace</a>, but it returns the backtrace of the specified thread instead of the current one.</p>
 <p>When called with a NULL argument, this function returns the backtrace of the current thread, and thus behaves identical to <a class="el" href="group__backtrace.html#ga3747bea884034d32d4d558872223969e" title="Walk the stack and return the current call stack.">backtrace</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -913,7 +913,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Sleep for the specified interval, allowing execution of other threads. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000198">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000198">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function will put the current thread to sleep for a specified time interval, allowing other threads to run.</p>
 <p>The sleeping interval is expressed in hardware ticks. See <a class="el" href="group__n64sys.html#ga3f00b2f3f7a3bb391282d0b2da8969f1" title="Returns the 32-bit hardware tick counter.">TICKS_READ</a> for an explanation of hardware ticks, and <a class="el" href="group__n64sys.html#ga3dd7b7d41c220904632461a2d95d61cf" title="Number of updates to the count register per second.">TICKS_PER_SECOND</a> and <a class="el" href="group__n64sys.html#gac393c76be44d9322b9b06c2b334f38ad" title="Returns equivalent count ticks for the given milliseconds.">TICKS_FROM_MS</a> for constants and macros that simplify conversion to standard time units.</p>
 <p>Notice that <a class="el" href="group__n64sys.html#gaf92492d6d351321a5974768b17e16d82" title="Spin wait until the number of ticks have elapsed.">wait_ticks</a> and <a class="el" href="group__n64sys.html#ga2ae016ad196fd951c5ce81d0f775f4ed" title="Spin wait until the number of milliseconds have elapsed.">wait_ms</a> are not threading aware, so they will just spin-wait while keeping the current thread ready. Other higher-priority threads might still be scheduled if they are awaken by an interrupt, but in general thread_sleep is a better primitive if you want the current thread to yield.</p>
@@ -947,7 +947,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Change priority of a thread. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000199">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000199">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Change priority of the specified thread. If the argument is NULL, this function changes priority to the current thread.</p>
 <p>The change of priority is immediately effective. It may cause a context switch if the changed thread is ready and its priority is changed in a way to start/stop it relative to the other ready threads.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -980,7 +980,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Kill a thread, aborting its execution. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000200">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000200">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>The specified thread is aborted, and its memory freed (including its stack). The execution will be aborted and the memory released to the heap for further use.</p>
 <p>This function can executed for any thread, including the current one, in which case it becomes equivalent to <a class="el" href="#ga03024332d405c8a4a403718b7dc9bb88" title="Exit from a thread, providing a result value.">kthread_exit</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1010,7 +1010,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Exit from a thread, providing a result value. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000201">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000201">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function allows to abort the execution of the current thread, optionally providing a result value. If the thread is not detached, the result value can be read by the joiner thread via <a class="el" href="#ga637cffb0438755ff4c5379b50c23ad3d" title="Wait for a thread to finish.">kthread_join</a>. If the thread is detached, the return value will be ignored.</p>
 <p>Returning from a thread's entry point is equivalent to calling kthread_exit.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1038,7 +1038,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Detach a thread, so that it can terminated without any join. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000202">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000202">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>By defaults, kernel threads are "attached" to the main thread; this means that to fully terminate, there should be a thread calling kthread_join on then. Joining a thread can happen before or after it finishes execution, but it has to happen for the thread to be fully cleaned up.</p>
 <p>If a thread is detached, it can be terminated without any join. The thread will be fully cleaned up when it finishes execution.</p>
 <p>NOTE: Pay attention to race conditions when detaching threads that you have just created. It might be advisable to let a thread detaches itself, so that you don't risk to detach a thread that is already finished.</p>
@@ -1067,7 +1067,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Wait for a thread to finish. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000203">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000203">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function blocks the current thread until the specified thread finishes its execution. The CPU is yielded so that other threads will be scheduled.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1099,7 +1099,7 @@ interrupt_sr</td>
 </div><div class="memdoc">
 
 <p>Check if a thread is finished without blocking. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000204">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000204">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is similar to <a class="el" href="#ga637cffb0438755ff4c5379b50c23ad3d" title="Wait for a thread to finish.">kthread_join</a>, but it does not block if the thread is not finished yet. If the thread is finished, it returns true and stores the result code in the res argument. If the thread is still running, it returns false.</p>
 <p>Notice that the thread <em>is</em> joined if the function returns true; after that, the thread is fully cleaned up and the memory released, so the thread pointer becomes invalid.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1131,7 +1131,7 @@ false if the thread is still running </dd></dl>
 </div><div class="memdoc">
 
 <p>Return the name of the specified thread. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000205">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000205">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">th</td><td>Reference to thread (NULL = current thread) </td></tr>
@@ -1161,7 +1161,7 @@ false if the thread is still running </dd></dl>
 </div><div class="memdoc">
 
 <p>Inititalize a new mutex. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000206">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000206">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>A mutex is a synchronization primitive that can be used to protect shared resources from concurrent access. A mutex can be locked by only one thread at a time; if another thread tries to lock a mutex that is already locked, it will block until the mutex is unlocked.</p>
 <p>The mutex can be created with the KMUTEX_RECURSIVE flag, so that the same thread can lock the mutex multiple times without blocking. In this case, the mutex must be unlocked the same number of times it was locked.</p>
 <p>Notice that it's not mandatory to initialize a mutex with this functions, as zeroing the memory is enough to create a valid, non-recursive mutex.</p>
@@ -1193,7 +1193,7 @@ false if the thread is still running </dd></dl>
 </div><div class="memdoc">
 
 <p>Destroy a mutex. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000207">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000207">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">mtx</td><td>Pointer to the mutex to free </td></tr>
@@ -1219,7 +1219,7 @@ false if the thread is still running </dd></dl>
 </div><div class="memdoc">
 
 <p>Acquire a lock to the mutex. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000208">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000208">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function tries to acquire a lock to the mutex. If the mutex is already locked, the thread will block until the mutex is unlocked.</p>
 <p>A thread can lock a mutex multiple times only if the mutex was created with the KMUTEX_RECURSIVE flag. In this case, the mutex must be unlocked the same number of times it was locked.</p>
 <p>For a non-blocking or timed version, see <a class="el" href="#ga61624f94bcc4e0d3e45724731976ab2f" title="Try to acquire a lock to the mutex for a specified amount of time.">kmutex_try_lock</a>.</p>
@@ -1251,7 +1251,7 @@ false if the thread is still running </dd></dl>
 </div><div class="memdoc">
 
 <p>Release a lock to the mutex. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000209">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000209">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">mtx</td><td>Pointer to the mutex </td></tr>
@@ -1281,7 +1281,7 @@ false if the thread is still running </dd></dl>
 </div><div class="memdoc">
 
 <p>Try to acquire a lock to the mutex for a specified amount of time. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000210">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000210">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function tries to acquire a lock to the mutex. If the mutex is already locked, the thread will block until the mutex is unlocked but only for the specified amount of <code>ticks</code>. If the mutex is not unlocked in time, the function will return false.</p>
 <p>As a special case, if <code>ticks</code> is 0, the function will never block and will return false immediately if the mutex is already locked.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1313,7 +1313,7 @@ false If the mutex was not locked in time </dd></dl>
 </div><div class="memdoc">
 
 <p>Initialize a condition variable. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000211">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000211">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>A condition variable is a synchronization primitive that allows threads to wait for a specific condition to happen. A condition variable is always associated with a mutex, and the mutex must be locked before calling <a class="el" href="#gadaca5311816ea4a7ea371214f5b61cb8" title="Wait for a condition to happen.">kcond_wait</a> or <a class="el" href="#gaba6177eff8388269efb91dd5089ec921" title="Signal a condition variable.">kcond_signal</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1341,7 +1341,7 @@ false If the mutex was not locked in time </dd></dl>
 </div><div class="memdoc">
 
 <p>Destroy a condition variable. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000212">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000212">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cond</td><td>Pointer to the condition variable </td></tr>
@@ -1371,7 +1371,7 @@ false If the mutex was not locked in time </dd></dl>
 </div><div class="memdoc">
 
 <p>Wait for a condition to happen. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000213">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000213">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function will block the current thread until the condition variable is signaled. The mutex must be locked before calling this function. It will be released while the thread is waiting and re-acquired when the thread is woken up.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1411,7 +1411,7 @@ false If the mutex was not locked in time </dd></dl>
 </div><div class="memdoc">
 
 <p>Wait for a condition to happen for a specified amount of time. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000214">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000214">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function will block the current thread until the condition variable is signaled, or until the specified amount of time has passed. The mutex must be locked before calling this function. It will be released while the thread is waiting and re-acquired when the thread is woken up.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1443,7 +1443,7 @@ false If the condition was not signaled in time </dd></dl>
 </div><div class="memdoc">
 
 <p>Signal a condition variable. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000215">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000215">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function will wake up one thread that is waiting on the condition variable. If no thread is waiting, the signal is ignored.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1473,7 +1473,7 @@ false If the condition was not signaled in time </dd></dl>
 </div><div class="memdoc">
 
 <p>Broadcast a condition variable. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000216">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000216">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function will wake up all threads that are waiting on the condition variable. If no thread is waiting, the broadcast is ignored.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1516,7 +1516,7 @@ false If the condition was not signaled in time </dd></dl>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

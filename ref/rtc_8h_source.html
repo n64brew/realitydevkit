@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: rtc.h Source File</title>
+<title>Reality Development Kit: rtc.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="rtc_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#ifndef __LIBDRAGON_RTC_H</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#define __LIBDRAGON_RTC_H</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#ifndef __RDK_RTC_H</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#define __RDK_RTC_H</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span></div>
@@ -119,7 +119,7 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="group__rtc.html#gadbdcf2785ee89a0139ccf7e3d999a888">   91</a></span><span class="preprocessor">#define RTC_ENOCLOCK  -1</span></div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="group__rtc.html#gad2f250b33b8a9e064805998dfb44f24e">   93</a></span><span class="preprocessor">#define RTC_EBADCLOCK -2</span></div>
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="group__rtc.html#ga0b0913e9150c5130ae629930f49e9928">   95</a></span><span class="preprocessor">#define RTC_EBADTIME  -3</span></div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code hl_function" href="group__rtc.html#ga9d144a8a9b403838f12b72e9113fe8c5">rtc_error_str</a>( <span class="keywordtype">int</span> error );</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
 <div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="group__rtc.html#ga6f116349f842741597622c4fef2264a2">  105</a></span><span class="preprocessor">#define RTC_SOFT_TIMESTAMP_MIN 0</span></div>
@@ -132,26 +132,26 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>} <a class="code hl_struct" href="group__rtc.html#structrtc__range__t">rtc_range_t</a>;</div>
 </div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span> </div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><span class="keywordtype">void</span> <a class="code hl_function" href="group__rtc.html#gaa0c026fd79cef16a22e7eb31df462070">rtc_init_async</a>( <span class="keywordtype">void</span> );</div>
 <div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="keywordtype">bool</span> <a class="code hl_function" href="group__rtc.html#ga7d2152c20235fcc3520e5b1931e86405">rtc_init</a>( <span class="keywordtype">void</span> );</div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span><span class="keywordtype">void</span> <a class="code hl_function" href="group__rtc.html#gae6a9800f8788fe1d2232b36724e037aa">rtc_close</a>( <span class="keywordtype">void</span> );</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span> </div>
-<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="keywordtype">bool</span> <a class="code hl_function" href="group__rtc.html#ga5242547032fa0271b52e361c04d22677">rtc_is_source_available</a>( <a class="code hl_enumeration" href="group__rtc.html#gaf361c072d6c657eb72cf1946a6d7c7cc">rtc_source_t</a> source );</div>
 <div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
-<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span><a class="code hl_enumeration" href="group__rtc.html#gaf361c072d6c657eb72cf1946a6d7c7cc">rtc_source_t</a> <a class="code hl_function" href="group__rtc.html#ga5abdcc7db0b66202e60fb93521f9feb0">rtc_get_source</a>( <span class="keywordtype">void</span> );</div>
 <div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span> </div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="keywordtype">int</span> <a class="code hl_function" href="group__rtc.html#ga560b9ec42db4ce7b2869ebbf473fd17a">rtc_set_source</a>( <a class="code hl_enumeration" href="group__rtc.html#gaf361c072d6c657eb72cf1946a6d7c7cc">rtc_source_t</a> source );</div>
 <div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span> </div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span><a class="code hl_struct" href="group__rtc.html#structrtc__range__t">rtc_range_t</a> <a class="code hl_function" href="group__rtc.html#gaa8a44595adc7935eed85d680295661de">rtc_get_source_supported_range</a>( <a class="code hl_enumeration" href="group__rtc.html#gaf361c072d6c657eb72cf1946a6d7c7cc">rtc_source_t</a> source );</div>
 <div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span> </div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span><a class="code hl_struct" href="group__rtc.html#structrtc__range__t">rtc_range_t</a> <a class="code hl_function" href="group__rtc.html#ga322be5d8f3f1b151c98c888ec74ffd48">rtc_get_supported_range</a>( <span class="keywordtype">void</span> );</div>
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span> </div>
 <div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span><span class="comment">/**************************************</span></div>
@@ -207,12 +207,12 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="agroup__rtc_html_ggaf361c072d6c657eb72cf1946a6d7c7ccae195ac3bf31f9bb72f256cd660a25e4e"><div class="ttname"><a href="group__rtc.html#ggaf361c072d6c657eb72cf1946a6d7c7ccae195ac3bf31f9bb72f256cd660a25e4e">RTC_SOURCE_NONE</a></div><div class="ttdeci">@ RTC_SOURCE_NONE</div><div class="ttdoc">Software RTC source.</div><div class="ttdef"><b>Definition</b> rtc.h:75</div></div>
 <div class="ttc" id="agroup__rtc_html_structrtc__range__t"><div class="ttname"><a href="group__rtc.html#structrtc__range__t">rtc_range_t</a></div><div class="ttdoc">Structure representing an RTC timestamp range.</div><div class="ttdef"><b>Definition</b> rtc.h:110</div></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_ab1912250c8ac23a2fa1af9360cb533bd"><div class="ttname"><a href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
+<div class="ttc" id="apreview_8h_html_aa0bbf76fdfa254bf7b62be5c60816123"><div class="ttname"><a href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div><div class="ttdeci">#define RDK_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
 <div class="ttc" id="asystem_8c_html_ac6755553c843357cc17a37ef1bcf36d1"><div class="ttname"><a href="system_8c.html#ac6755553c843357cc17a37ef1bcf36d1">settimeofday</a></div><div class="ttdeci">int settimeofday(const struct timeval *ptimeval, const struct timezone *ptimezone)</div><div class="ttdoc">Set the current time.</div><div class="ttdef"><b>Definition</b> system.c:846</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

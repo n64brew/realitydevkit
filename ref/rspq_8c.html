@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: rspq.c File Reference</title>
+<title>Reality Development Kit: rspq.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -94,7 +94,7 @@ $(function(){ initResizable(false); });
 <a href="#define-members">Macros</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">rspq.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__rsp.html">RSP: vector coprocessor</a></div></div></div>
+  <div class="headertitle"><div class="title">rspq.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__rsp.html">RSP: vector coprocessor</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -939,7 +939,7 @@ First chunk contents. </td></tr>
 </div><div class="memdoc">
 
 <p>Make an overlay share the state with another. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000392">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000392">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Sometimes it is useful for two overlays to share their state. This is common when a larger ucode is split into several ucodes for IMEM limit size, but the state must be shared among them.</p>
 <p>This function "patches" overlay_dest so that it will actually use the state of overlay_source. If the state of the dest overlay was declared as smaller, it is assumed to be a prefix of the source overlay state. It is not possible for the dest overlay to have a split state (part shared with source, part kept private).</p>
 <p>It is allowed for the state in the source and dest overlay to be kept at different offsets in DMEM.</p>
@@ -1221,7 +1221,7 @@ It is currently not possible to call a block from the high-priority queue. (FIXM
 </div><div class="memdoc">
 
 <p>Sets the target for a placeholder in a block. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000395">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000395">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>If a block contains calls to placeholders, for example:</p>
 <div class="fragment"><div class="line"><a class="code hl_function" href="#a41f292fc1f7b261f84c55fc356f86acf">rspq_block_begin</a>();</div>
 <div class="line">   ...</div>
@@ -1302,7 +1302,7 @@ It is currently not possible to call a block from the high-priority queue. (FIXM
 </div><div class="memdoc">
 
 <p>Register a callback to be called when the current block is freed. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000397">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000397">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Calling this function is only valid when a block is currently being recorded (see <a class="el" href="rspq_8h.html#a41f292fc1f7b261f84c55fc356f86acf" title="Begin creating a new block.">rspq_block_begin</a>). The callback will be called with the given context when the currently recorded block is freed using <a class="el" href="rspq_8h.html#aa1d3fe8768ca839b49421bf08ac5b5c2" title="Free a block that is not needed any more.">rspq_block_free</a>.</p>
 <p>It is possible to call this function multiple times during the recording of the same block. In that case the callbacks will be called in the reverse order that they were passed into this function.</p>
 <p>This function is useful for binding the lifetime of resources to that of a block. For example if a certain command in an rspq overlay accesses a buffer and that command is recorded into a block, it's possible to make sure that the block never outlives that buffer without any additionally required scaffolding.</p>
@@ -1332,7 +1332,7 @@ It is currently not possible to call a block from the high-priority queue. (FIXM
 </div><div class="memdoc">
 
 <p>Create a new buffered queue. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000398">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000398">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>The queue is created empty and is not active by default. Use <a class="el" href="rspq_8h.html#ab275d752f89d3ce1b133eb38e020e40f" title="Switch the current recording target to a queue.">rspq_queue_switch</a> to start recording commands into it.</p>
 <dl class="section return"><dt>Returns</dt><dd>A pointer to the newly created queue </dd></dl>
 
@@ -1354,7 +1354,7 @@ It is currently not possible to call a block from the high-priority queue. (FIXM
 </div><div class="memdoc">
 
 <p>Switch the current recording target to a queue. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000399">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000399">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>After this call, all <a class="el" href="rspq_8h.html#aefec193be7de05f725738beeb3775634" title="Write a new command into the RSP queue.">rspq_write</a> commands will go into the specified queue, and they will not be executed immediately. Use <a class="el" href="rspq_8h.html#aa90924bef39695961628acd175c8baae" title="Execute the RSP commands in the queue.">rspq_queue_run</a> to execute the queue.</p>
 <p>Passing NULL switches back to the default standard command ring buffer.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1382,7 +1382,7 @@ It is currently not possible to call a block from the high-priority queue. (FIXM
 </div><div class="memdoc">
 
 <p>Execute the RSP commands in the queue. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000400">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000400">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function will execute all pending RSP commands in the queue, in order. It is safe to call this function multiple times: each time, it will execute only new commands that were enqueued since the last call.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1409,7 +1409,7 @@ It is currently not possible to call a block from the high-priority queue. (FIXM
 </div><div class="memdoc">
 
 <p>Clear a queue contents, keeping its memory for reuse. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000401">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000401">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function clears the queue contents, basically resetting its internal write pointer to the start.</p>
 <p>Notice that this function cannot check if the RSP is still running the queue; given that the RSP is asynchronous, you must make sure that the RSP is not running the queue before calling this function. A good way to do this is to use a syncpoint, or double/triple buffer the queue(s).</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1437,7 +1437,7 @@ It is currently not possible to call a block from the high-priority queue. (FIXM
 </div><div class="memdoc">
 
 <p>Destroy a queue and free all its memory. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000402">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000402">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>After this call, the queue is invalid and must not be used anymore.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1594,7 +1594,7 @@ false if there are no more callbacks to be processed </dd></dl>
 </div><div class="memdoc">
 
 <p>Create a syncpoint in the queue that triggers a callback on the CPU. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000393">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000393">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function is similar to <a class="el" href="rspq_8h.html#a4d6fb26b5312a98ad83f758cd7514e6e" title="Create a syncpoint in the queue.">rspq_syncpoint_new</a>: it creates a new "syncpoint" that references the current position in the queue. When the RSP reaches the syncpoint, it notifies the CPU, that will invoke the provided callback function.</p>
 <p>The callback function will be called <em>outside</em> of the interrupt context, so that it is safe for instance to call into most the standard library.</p>
 <p>The callback function is guaranteed to be called after the RSP has reached the syncpoint, but there is no guarantee on "how much" after. In general the callbacks will be treated as "lower priority" by rspq, so they will be called in best effort.</p>
@@ -1922,7 +1922,7 @@ false if there are no more callbacks to be processed </dd></dl>
 </div><div class="memdoc">
 
 <p>Enqueue a callback to be called by the CPU. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000394">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000394">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function enqueues a callback that will be called by the CPU when the RSP has finished all commands put in the queue until now.</p>
 <p>An example of a use case for this function is to free resources such as rspq blocks that are no longer needed, but that you want to make sure that are not referenced anymore by the RSP.</p>
 <p>See also <a class="el" href="rdpq_8c.html#a662e5d1f8e05dff7bb673aafed1a643c" title="Enqueue a callback that will be called after the RSP and the RDP have.">rdpq_call_deferred</a> that, in addition to waiting for RSP, it also waits for RDP to process all pending commands before calling the callback.</p>
@@ -1959,7 +1959,7 @@ false if there are no more callbacks to be processed </dd></dl>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

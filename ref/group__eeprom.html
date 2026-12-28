@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: EEPROM subsystem</title>
+<title>Reality Development Kit: EEPROM subsystem</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -87,7 +87,7 @@ $(function(){ initResizable(false); });
 <div class="header">
   <div class="summary">
 <a href="#files">Files</a>  </div>
-  <div class="headertitle"><div class="title">EEPROM subsystem<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">EEPROM subsystem<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__peripherals.html">Peripherals subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -127,13 +127,13 @@ Files</h2></td></tr>
 <p>Shutting down the console while a write is in progress can result in the block being corrupted. EEPFS (<a class="el" href="eepromfs_8h.html" title="EEPROM Filesystem.">eepromfs.h</a>) provides higher-level filesystem integrity features to mitigate this.</p>
 <h2><a class="anchor" id="autotoc_md82"></a>
 Activating EEPROM in emulators or flashcarts</h2>
-<p>Libdragon offers support to advertise the need of an EEPROM to emulators and flashcarts. To do so, add <code>N64_ROM_SAVETYPE=eeprom4k</code> or <code>N64_ROM_SAVETYPE=eeprom16k</code> to your Makefile.</p>
-<p>This uses the advanced homebrew header which is supported by most emulators and flashcarts compatible with libdragon. It still advised to use the <a class="el" href="eeprom_8h.html#ad8d22be9ed8151aaf00f3aaa52909a87" title="Probe the EEPROM interface on the cartridge.">eeprom_present</a> and <a class="el" href="eeprom_8h.html#abf6fdff1ec1d5c3f51e1ab79cdec3530" title="Determine how many blocks of EEPROM exist on the cartridge.">eeprom_total_blocks</a> functions to probe the EEPROM and gracefully handles the case where no EEPROM is present, even if it was requested.</p>
+<p>RDK offers support to advertise the need of an EEPROM to emulators and flashcarts. To do so, add <code>N64_ROM_SAVETYPE=eeprom4k</code> or <code>N64_ROM_SAVETYPE=eeprom16k</code> to your Makefile.</p>
+<p>This uses the advanced homebrew header which is supported by most emulators and flashcarts compatible with RDK. It still advised to use the <a class="el" href="eeprom_8h.html#ad8d22be9ed8151aaf00f3aaa52909a87" title="Probe the EEPROM interface on the cartridge.">eeprom_present</a> and <a class="el" href="eeprom_8h.html#abf6fdff1ec1d5c3f51e1ab79cdec3530" title="Determine how many blocks of EEPROM exist on the cartridge.">eeprom_total_blocks</a> functions to probe the EEPROM and gracefully handles the case where no EEPROM is present, even if it was requested.</p>
 <p>Cheap flashcarts might not support the advanced homebrew header, and they most likely default to a 4k EEPROM as default save states for non-commercial ROMs. If your ROM requires a 16k EEPROM to operate properly, users of those flashcarts will need to manually configure the EEPROM type using flashcart-specific instructions. </p>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

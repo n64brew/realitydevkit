@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: sf64_synth.c File Reference</title>
+<title>Reality Development Kit: sf64_synth.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -91,7 +91,7 @@ $(function(){ initResizable(false); });
 <div class="header">
   <div class="summary">
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">sf64_synth.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
+  <div class="headertitle"><div class="title">sf64_synth.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__audio.html">Audio Subsystem</a> &raquo; <a class="el" href="group__mixer.html">Audio mixer</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -242,7 +242,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Create a synthesizer that plays from <code>bank</code>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000442">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000442">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Starts in <a class="el" href="sf64__synth_8h.html#af4d80ef4405da4fcef92bea0d1d90963aa634508f609083125324f2a8e5499880" title="Arbitrary SF2 banks; program change on all channels.">SF64_MODE_NATIVE</a>. Each of the <a class="el" href="sf64__synth_8h.html#a408eb8a2bd79bf8645d23c46bb308110">SF64_MIDI_CHANNELS</a> starts at bank/program 0 if present, except MIDI channel 10 (index 9) which defaults to percussion bank 128. Volume and expression are 127, pan is center, pitch bend is center with a ±200 cent range. Call <a class="el" href="sf64__synth_8h.html#af2f4a91680704e72ddd569dbcc740e94" title="Reserve a contiguous range of mixer channels for this synthesizer.">sf64_synth_set_channels</a> before the first <a class="el" href="sf64__synth_8h.html#ac64115057b9850fe61ca02acadf6a1f7" title="Start a note on midi_channel&#39;s current program.">sf64_synth_note_on</a>. Free with <a class="el" href="sf64__synth_8h.html#a003afe542789d835927b249f21ea7056" title="Stop all sounding notes and free the synthesizer.">sf64_synth_close</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -270,7 +270,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Stop all sounding notes and free the synthesizer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000445">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000445">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Does not close the bank.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -311,7 +311,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reserve a contiguous range of mixer channels for this synthesizer. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000446">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000446">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Stops any notes currently sounding. Must be called before <a class="el" href="sf64__synth_8h.html#ac64115057b9850fe61ca02acadf6a1f7" title="Start a note on midi_channel&#39;s current program.">sf64_synth_note_on</a>. Polyphony is limited to <code>num_channels</code>; when the pool is full, older or quieter voices are stolen. <code>priority</code> is the base voice-stealing priority for this synthesizer (e.g. <a class="el" href="mixer_8h.html#a90ee8baaff7ce77ce451fc6887e4e0cc" title="Base priority recommended for music players (e.g. SF64).">MIXER_PRIORITY_MUSIC</a>); envelope phase adds a small offset above it.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -377,7 +377,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Start a note on <code>midi_channel's</code> current program. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000454">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000454">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Starts every matching region for <code>key</code> and <code>velocity</code> as one note. Allocation is all-or-nothing: either every matching region starts, or none do. When the channel pool is full, existing voices are stolen (preferring released, held-by-sustain, sustain, then quieter/older voices). A velocity of 0 is treated as <a class="el" href="sf64__synth_8h.html#ad7906ba165b6ec4f41e7dd056f7b4bed" title="Release the oldest still-held note for key on midi_channel.">sf64_synth_note_off</a>. Starting a region with a non-zero exclusive class silences other sounding regions of the same preset and class.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -417,7 +417,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Release the oldest still-held note for <code>key</code> on <code>midi_channel</code>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000455">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000455">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Layered regions of that note release together. While the sustain pedal is down they keep sounding until <a class="el" href="sf64__synth_8h.html#ad0bf8a4194066076f090f9f6fa792c65" title="Set MIDI CC64 sustain pedal for midi_channel (0–127).">sf64_synth_set_sustain</a> releases the pedal. Call <a class="el" href="sf64__synth_8h.html#af63805e6819814e63ebfbafd4fb8b022" title="Tell the synthesizer that num_samples of audio have elapsed.">sf64_synth_process</a> so release fades can finish and free channels. Repeated calls peel stacked note-ons on the same key from oldest to newest.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -450,7 +450,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Tell the synthesizer that <code>num_samples</code> of audio have elapsed. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000456">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000456">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Call this with the same sample counts you feed to <a class="el" href="mixer_8c.html#ace40b3a7cefa9951fb5f956ca0afa2ac" title="Run the mixer to produce output samples.">mixer_poll</a> (or from a <a class="el" href="mixer_8c.html#a21ead4fd7433fbf4a328a216dc5a56a8" title="Register a time-based event into the mixer.">mixer_add_event</a> callback). Pass 0 to query the next deadline without advancing time.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -466,7 +466,7 @@ Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

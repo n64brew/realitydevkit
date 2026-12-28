@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: scratch.h File Reference</title>
+<title>Reality Development Kit: scratch.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -209,7 +209,7 @@ Bytes currently reserved by the scratch allocator. </td></tr>
 </div><div class="memdoc">
 
 <p>Allocate memory from the scratch heap. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000424">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000424">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Allocates <code>size</code> bytes from the scratch allocator. The returned pointer is suitably aligned for normal C object access.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -247,7 +247,7 @@ Bytes currently reserved by the scratch allocator. </td></tr>
 </div><div class="memdoc">
 
 <p>Allocate zero-initialized memory from the scratch heap. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000425">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000425">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Allocates enough memory for <code>count</code> objects of <code>size</code> bytes each and clears the allocation to zero.</p>
 <p>This function performs overflow checking on the multiplication <code>count</code> * <code>size</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -284,7 +284,7 @@ Bytes currently reserved by the scratch allocator. </td></tr>
 </div><div class="memdoc">
 
 <p>Resize a scratch allocation. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000426">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000426">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Changes the size of the allocation pointed to by <code>ptr</code> to at least <code>size</code> bytes.</p>
 <p>The contents are preserved up to the minimum of the old and new sizes. Newly allocated bytes, if any, are uninitialized.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -320,7 +320,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><div class="memdoc">
 
 <p>Free a scratch allocation. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000427">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000427">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Releases a block previously returned by any scratch allocator: <a class="el" href="#a520e219051a736535fd2ea4bfbf06468" title="Allocate memory from the scratch heap.">scratch_malloc()</a>, <a class="el" href="#a4dc7eb48b4d9c7a1876bc511487e43f5" title="Allocate zero-initialized memory from the scratch heap.">scratch_calloc()</a>, <a class="el" href="#a712479354163faa3ee5e68eae35c28f8" title="Resize a scratch allocation.">scratch_realloc()</a>, <a class="el" href="#a74dc78a22597318548debeaa7ae3c085" title="Allocate aligned memory from the scratch heap.">scratch_memalign()</a>, or <a class="el" href="#ae250f41be684f904b680aa4ed028c19c" title="Allocate uncached memory from the scratch heap.">scratch_malloc_uncached()</a>. The single entry point transparently handles cached vs uncached pointer views and direct vs aligned allocations; callers don't need to track which allocator produced the pointer.</p>
 <p>Passing NULL is allowed and has no effect.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -348,7 +348,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><div class="memdoc">
 
 <p>Allocate uncached memory from the scratch heap. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000428">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000428">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Allocates <code>size</code> bytes from the scratch allocator and returns an uncached (KSEG1) mapping of the buffer. This mirrors <a class="el" href="group__n64sys.html#gaf9f812fb3f12eaee7f5186b893266d3a" title="Allocate a buffer that will be accessed as uncached memory.">malloc_uncached()</a> and is intended for short-lived buffers shared between CPU and RSP/RDP DMA paths (decoder workspaces, staging surfaces, etc.) where the coherency cost of cached access would otherwise force manual flushes around every transfer.</p>
 <p>The underlying allocation is 16-byte aligned and the size is rounded up to a multiple of 16 bytes, so the buffer exclusively owns its cachelines and cannot suffer false sharing with neighbouring allocations.</p>
 <p>Free with the standard <a class="el" href="#ac24f3fb486ee7454398fe4ee0e57cb25" title="Free a scratch allocation.">scratch_free()</a>; it handles cached/uncached views transparently.</p>
@@ -386,7 +386,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><div class="memdoc">
 
 <p>Allocate aligned memory from the scratch heap. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000429">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000429">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Allocates <code>size</code> bytes from the scratch allocator and returns a pointer aligned to <code>alignment</code> bytes. <code>alignment</code> must be a power of two and at least the natural scratch alignment (16 bytes); requests smaller than 16 are clamped up.</p>
 <p>Free with <a class="el" href="#ac24f3fb486ee7454398fe4ee0e57cb25" title="Free a scratch allocation.">scratch_free()</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -416,7 +416,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><div class="memdoc">
 
 <p>Check internal consistency of the scratch heap. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000430">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000430">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Runs a full consistency check over the scratch heap metadata.</p>
 <p>This function validates allocator invariants and may assert if corruption or inconsistent state is detected. </p>
 
@@ -438,7 +438,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><div class="memdoc">
 
 <p>Return statistics about scratch allocator usage. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000431">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000431">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function writes all current scratch allocator counters to <code>stats</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -465,7 +465,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><div class="memdoc">
 
 <p>Check whether the scratch heap has no live allocations. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000432">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000432">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>true if there are no live scratch allocations, false otherwise. </dd></dl>
 
 </div>
@@ -486,7 +486,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><div class="memdoc">
 
 <p>Check whether an address belongs to the scratch heap. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000433">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000433">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Returns true if <code>ptr</code> falls inside the scratch heap reservation. The cached and uncached views of the same scratch address are both recognised.</p>
 <p>Intended for code paths that don't know up-front which allocator owns a pointer (e.g. fallbacks between scratch and the main heap) and need to dispatch to the correct deallocator.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -502,7 +502,7 @@ If <code>size</code> is zero, this function frees <code>ptr</code> and returns N
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

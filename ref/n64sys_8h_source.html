@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: n64sys.h Source File</title>
+<title>Reality Development Kit: n64sys.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="n64sys_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __LIBDRAGON_N64SYS_H</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __LIBDRAGON_N64SYS_H</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef __RDK_N64SYS_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define __RDK_N64SYS_H</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
@@ -184,10 +184,10 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span> </div>
 <div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>uint64_t <a class="code hl_function" href="group__n64sys.html#ga3686b92a0667e9774993808f4d2ac2b4">get_ticks</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span> </div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>uint64_t <a class="code hl_function" href="group__n64sys.html#gacdeb4b5d45cf79fdf51946de6ad96cc4">get_user_ticks</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span> </div>
-<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="foldopen" id="foldopen00342" data-start="{" data-end="}">
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno"><a class="line" href="group__n64sys.html#gac36c99d3a6842c0ef574f7691fa36d49">  342</a></span><span class="keyword">inline</span> uint64_t <a class="code hl_function" href="group__n64sys.html#gac36c99d3a6842c0ef574f7691fa36d49">get_system_ticks</a>(<span class="keywordtype">void</span>) {</div>
 <div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>    <span class="keyword">extern</span> uint64_t <a class="code hl_variable" href="accounting_8c.html#abf403164c9193be1fc0212092f4d6ab8">__acct_system_ticks</a>;</div>
@@ -220,7 +220,7 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00479" name="l00479"></a><span class="lineno">  479</span> </div>
 <div class="line"><a id="l00490" name="l00490"></a><span class="lineno">  490</span><span class="keywordtype">void</span> <a class="code hl_function" href="group__n64sys.html#gab2c93d4fcef0d7e2b4df4eba3fed362d">inst_cache_hit_invalidate</a>(<span class="keyword">volatile</span> <span class="keywordtype">void</span> *, <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span>);</div>
 <div class="line"><a id="l00491" name="l00491"></a><span class="lineno">  491</span> </div>
-<div class="line"><a id="l00501" name="l00501"></a><span class="lineno">  501</span> <a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00501" name="l00501"></a><span class="lineno">  501</span> <a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00502" name="l00502"></a><span class="lineno">  502</span> <span class="keywordtype">void</span> <a class="code hl_function" href="group__n64sys.html#ga3d83243ba7a99b705144028345136405">inst_cache_hit_fill</a>(<span class="keyword">volatile</span> <span class="keywordtype">void</span> *, <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span>);</div>
 <div class="line"><a id="l00503" name="l00503"></a><span class="lineno">  503</span> </div>
 <div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span><span class="keywordtype">void</span> <a class="code hl_function" href="group__n64sys.html#gaea59ec9f10a1305eb34502b1bb9af5e0">inst_cache_index_invalidate</a>(<span class="keyword">volatile</span> <span class="keywordtype">void</span> *, <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span>);</div>
@@ -238,11 +238,11 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00564" name="l00564"></a><span class="lineno"><a class="line" href="group__n64sys.html">  564</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span>{</div>
 <div class="line"><a id="l00565" name="l00565"></a><span class="lineno"><a class="line" href="group__n64sys.html#a44840b346e7faa6bac510de426b418e0">  565</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="group__n64sys.html#a44840b346e7faa6bac510de426b418e0">total</a>;          </div>
 <div class="line"><a id="l00566" name="l00566"></a><span class="lineno"><a class="line" href="group__n64sys.html#a24470473a14139c462436da88e813d15">  566</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="group__n64sys.html#a24470473a14139c462436da88e813d15">used</a>;           </div>
-<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>    <a class="code hl_define" href="preview_8h.html#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div>
+<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>    <a class="code hl_define" href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad">RDK_PREVIEW_SYM</a></div>
 <div class="line"><a id="l00568" name="l00568"></a><span class="lineno"><a class="line" href="group__n64sys.html#a7a6422ee893e95ede08d73cd0557995d">  568</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="group__n64sys.html#a7a6422ee893e95ede08d73cd0557995d">free</a>;           </div>
-<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>    <a class="code hl_define" href="preview_8h.html#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div>
+<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>    <a class="code hl_define" href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad">RDK_PREVIEW_SYM</a></div>
 <div class="line"><a id="l00570" name="l00570"></a><span class="lineno"><a class="line" href="group__n64sys.html#ac54e9444e60217ae0ad78b8acd5574e1">  570</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="group__n64sys.html#ac54e9444e60217ae0ad78b8acd5574e1">fragmented</a>;     </div>
-<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>    <a class="code hl_define" href="preview_8h.html#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div>
+<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>    <a class="code hl_define" href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad">RDK_PREVIEW_SYM</a></div>
 <div class="line"><a id="l00572" name="l00572"></a><span class="lineno"><a class="line" href="group__n64sys.html#acadec23c6277804feaa016e9a4d07003">  572</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="group__n64sys.html#acadec23c6277804feaa016e9a4d07003">fragmentation</a>;</div>
 <div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>} <a class="code hl_struct" href="group__n64sys.html#structheap__stats__t">heap_stats_t</a>;</div>
 </div>
@@ -255,7 +255,7 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span> </div>
 <div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span><span class="keywordtype">void</span> <a class="code hl_function" href="group__n64sys.html#gad7eb2952f66b4c6158a161eddc6f6a7d">free_uncached</a>(<span class="keywordtype">void</span> *buf);</div>
 <div class="line"><a id="l00632" name="l00632"></a><span class="lineno">  632</span> </div>
-<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00648" name="l00648"></a><span class="lineno">  648</span><span class="keywordtype">void</span> *<a class="code hl_function" href="group__n64sys.html#ga0b090dddd950b97eef1636eb5b4d96f2">realloc_uncached</a>(<span class="keywordtype">void</span> *old_buf, <span class="keywordtype">size_t</span> new_size);</div>
 <div class="line"><a id="l00649" name="l00649"></a><span class="lineno">  649</span> </div>
 <div class="line"><a id="l00650" name="l00650"></a><span class="lineno">  650</span> </div>
@@ -283,7 +283,7 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00675" name="l00675"></a><span class="lineno">  675</span> </div>
 <div class="line"><a id="l00685" name="l00685"></a><span class="lineno">  685</span><a class="code hl_enumeration" href="group__n64sys.html#ga26192e81cb759946e1a943b3f242ef7a">reset_type_t</a> <a class="code hl_function" href="group__n64sys.html#ga47a0e268efc40af2363e375440df2552">sys_reset_type</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span> </div>
-<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span><a class="code hl_typedef" href="n64types_8h.html#abbde255c6ff18b478f46cb7fdf1357e6">pi_addr_t</a> <a class="code hl_function" href="group__n64sys.html#ga02ef0703856e19e17dd1e3575ad4d771">sys_elf_address</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span> </div>
 <div class="foldopen" id="foldopen00710" data-start="{" data-end="};">
@@ -295,19 +295,19 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span>} <a class="code hl_struct" href="group__n64sys.html#structsys__version__t">sys_version_t</a>;</div>
 </div>
 <div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span> </div>
-<div class="line"><a id="l00727" name="l00727"></a><span class="lineno">  727</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00727" name="l00727"></a><span class="lineno">  727</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00728" name="l00728"></a><span class="lineno">  728</span><span class="keywordtype">bool</span> <a class="code hl_function" href="group__n64sys.html#gaaa076a12ae427a76303e17ece0d4a521">sys_get_version</a>(<a class="code hl_struct" href="group__n64sys.html#structsys__version__t">sys_version_t</a> *version);</div>
 <div class="line"><a id="l00729" name="l00729"></a><span class="lineno">  729</span> </div>
-<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span><span class="keywordtype">void</span>* <a class="code hl_function" href="group__n64sys.html#gacf53fb4d652e09a6ed6175f1ad96d138">sys_hw_memset</a>(<span class="keywordtype">void</span> *ptr, uint8_t value, <span class="keywordtype">size_t</span> len);</div>
 <div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span> </div>
-<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span><span class="keywordtype">void</span>* <a class="code hl_function" href="group__n64sys.html#ga5472a5f87fd97e72a02d0248b4b7ec85">sys_hw_memset16</a>(<span class="keywordtype">void</span> *ptr, uint16_t value, <span class="keywordtype">size_t</span> len);</div>
 <div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span> </div>
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span><span class="keywordtype">void</span>* <a class="code hl_function" href="group__n64sys.html#ga91b1dd06505f7ecf111a3fd476fb3a85">sys_hw_memset32</a>(<span class="keywordtype">void</span> *ptr, uint32_t value, <span class="keywordtype">size_t</span> len);</div>
 <div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span> </div>
-<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span><span class="keywordtype">void</span>* <a class="code hl_function" href="group__n64sys.html#ga00f81f18aa10130196e590b79cfd2a2b">sys_hw_memset64</a>(<span class="keywordtype">void</span> *ptr, uint64_t value, <span class="keywordtype">size_t</span> len);</div>
 <div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span> </div>
 <div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span><span class="comment">/* Error out if srand(time(NULL)) is used. We cannot */</span></div>
@@ -332,7 +332,7 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="acop1_8h_html"><div class="ttname"><a href="cop1_8h.html">cop1.h</a></div><div class="ttdoc">N64 COP1 Interface.</div></div>
 <div class="ttc" id="agroup__n64sys_html_a24470473a14139c462436da88e813d15"><div class="ttname"><a href="group__n64sys.html#a24470473a14139c462436da88e813d15">heap_stats_t::used</a></div><div class="ttdeci">int used</div><div class="ttdoc">Used heap size in bytes.</div><div class="ttdef"><b>Definition</b> n64sys.h:566</div></div>
 <div class="ttc" id="agroup__n64sys_html_a44840b346e7faa6bac510de426b418e0"><div class="ttname"><a href="group__n64sys.html#a44840b346e7faa6bac510de426b418e0">heap_stats_t::total</a></div><div class="ttdeci">int total</div><div class="ttdoc">Total heap size in bytes.</div><div class="ttdef"><b>Definition</b> n64sys.h:565</div></div>
-<div class="ttc" id="agroup__n64sys_html_a4f68cda14ececd984b1880508048da33"><div class="ttname"><a href="group__n64sys.html#a4f68cda14ececd984b1880508048da33">sys_version_t::dirty</a></div><div class="ttdeci">bool dirty</div><div class="ttdoc">True if Libdragon repository was dirty at build time.</div><div class="ttdef"><b>Definition</b> n64sys.h:714</div></div>
+<div class="ttc" id="agroup__n64sys_html_a4f68cda14ececd984b1880508048da33"><div class="ttname"><a href="group__n64sys.html#a4f68cda14ececd984b1880508048da33">sys_version_t::dirty</a></div><div class="ttdeci">bool dirty</div><div class="ttdoc">True if RDK repository was dirty at build time.</div><div class="ttdef"><b>Definition</b> n64sys.h:714</div></div>
 <div class="ttc" id="agroup__n64sys_html_a7a6422ee893e95ede08d73cd0557995d"><div class="ttname"><a href="group__n64sys.html#a7a6422ee893e95ede08d73cd0557995d">heap_stats_t::free</a></div><div class="ttdeci">int free</div><div class="ttdoc">Free heap size in bytes.</div><div class="ttdef"><b>Definition</b> n64sys.h:568</div></div>
 <div class="ttc" id="agroup__n64sys_html_ac54e9444e60217ae0ad78b8acd5574e1"><div class="ttname"><a href="group__n64sys.html#ac54e9444e60217ae0ad78b8acd5574e1">heap_stats_t::fragmented</a></div><div class="ttdeci">int fragmented</div><div class="ttdoc">Free bytes in malloc chunks that are not in the top chunk.</div><div class="ttdef"><b>Definition</b> n64sys.h:570</div></div>
 <div class="ttc" id="agroup__n64sys_html_acadec23c6277804feaa016e9a4d07003"><div class="ttname"><a href="group__n64sys.html#acadec23c6277804feaa016e9a4d07003">heap_stats_t::fragmentation</a></div><div class="ttdeci">float fragmentation</div><div class="ttdoc">Fragmentation factor, in range [0, 1].</div><div class="ttdef"><b>Definition</b> n64sys.h:572</div></div>
@@ -362,7 +362,7 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="agroup__n64sys_html_ga9365c415a472036d7c8dbbf71239e707"><div class="ttname"><a href="group__n64sys.html#ga9365c415a472036d7c8dbbf71239e707">data_cache_hit_writeback</a></div><div class="ttdeci">void data_cache_hit_writeback(volatile const void *, unsigned long)</div><div class="ttdoc">Force a data cache writeback over a memory region.</div><div class="ttdef"><b>Definition</b> n64sys.c:91</div></div>
 <div class="ttc" id="agroup__n64sys_html_gaa32bea9ddd5d2931d27945d63cc71e01"><div class="ttname"><a href="group__n64sys.html#gaa32bea9ddd5d2931d27945d63cc71e01">malloc_uncached_aligned</a></div><div class="ttdeci">void * malloc_uncached_aligned(int align, size_t size)</div><div class="ttdoc">Allocate a buffer that will be accessed as uncached memory, specifying alignment.</div><div class="ttdef"><b>Definition</b> n64sys.c:147</div></div>
 <div class="ttc" id="agroup__n64sys_html_gaa57816b81179fe22e8fc6b93f1e5cf69"><div class="ttname"><a href="group__n64sys.html#gaa57816b81179fe22e8fc6b93f1e5cf69">data_cache_writeback_invalidate_all</a></div><div class="ttdeci">void data_cache_writeback_invalidate_all(void)</div><div class="ttdoc">Force a data cache writeback invalidate over whole memory.</div><div class="ttdef"><b>Definition</b> n64sys.c:112</div></div>
-<div class="ttc" id="agroup__n64sys_html_gaaa076a12ae427a76303e17ece0d4a521"><div class="ttname"><a href="group__n64sys.html#gaaa076a12ae427a76303e17ece0d4a521">sys_get_version</a></div><div class="ttdeci">bool sys_get_version(sys_version_t *version)</div><div class="ttdoc">Get the version of Libdragon.</div><div class="ttdef"><b>Definition</b> n64sys.c:321</div></div>
+<div class="ttc" id="agroup__n64sys_html_gaaa076a12ae427a76303e17ece0d4a521"><div class="ttname"><a href="group__n64sys.html#gaaa076a12ae427a76303e17ece0d4a521">sys_get_version</a></div><div class="ttdeci">bool sys_get_version(sys_version_t *version)</div><div class="ttdoc">Get the version of RDK.</div><div class="ttdef"><b>Definition</b> n64sys.c:321</div></div>
 <div class="ttc" id="agroup__n64sys_html_gab2c93d4fcef0d7e2b4df4eba3fed362d"><div class="ttname"><a href="group__n64sys.html#gab2c93d4fcef0d7e2b4df4eba3fed362d">inst_cache_hit_invalidate</a></div><div class="ttdeci">void inst_cache_hit_invalidate(volatile void *, unsigned long)</div><div class="ttdoc">Force an instruction cache invalidate over a memory region.</div><div class="ttdef"><b>Definition</b> n64sys.c:122</div></div>
 <div class="ttc" id="agroup__n64sys_html_gaba18b282af73a79b576df68fe40bbc6b"><div class="ttname"><a href="group__n64sys.html#gaba18b282af73a79b576df68fe40bbc6b">data_cache_hit_writeback_invalidate</a></div><div class="ttdeci">void data_cache_hit_writeback_invalidate(volatile void *, unsigned long)</div><div class="ttdoc">Force a data cache writeback invalidate over a memory region.</div><div class="ttdef"><b>Definition</b> n64sys.c:102</div></div>
 <div class="ttc" id="agroup__n64sys_html_gac36c99d3a6842c0ef574f7691fa36d49"><div class="ttname"><a href="group__n64sys.html#gac36c99d3a6842c0ef574f7691fa36d49">get_system_ticks</a></div><div class="ttdeci">uint64_t get_system_ticks(void)</div><div class="ttdoc">Read the number of system ticks since system startup (system time)</div><div class="ttdef"><b>Definition</b> n64sys.h:342</div></div>
@@ -382,20 +382,20 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="agroup__n64sys_html_gga7f74bd3e9215d217f484cb5441a04e09a848a03bb41e5831799bcddab1e084d77"><div class="ttname"><a href="group__n64sys.html#gga7f74bd3e9215d217f484cb5441a04e09a848a03bb41e5831799bcddab1e084d77">TV_PAL</a></div><div class="ttdeci">@ TV_PAL</div><div class="ttdoc">Video output is PAL.</div><div class="ttdef"><b>Definition</b> n64sys.h:653</div></div>
 <div class="ttc" id="agroup__n64sys_html_gga7f74bd3e9215d217f484cb5441a04e09aa448059c396de3096b7f2cb91213effb"><div class="ttname"><a href="group__n64sys.html#gga7f74bd3e9215d217f484cb5441a04e09aa448059c396de3096b7f2cb91213effb">TV_NTSC</a></div><div class="ttdeci">@ TV_NTSC</div><div class="ttdoc">Video output is NTSC.</div><div class="ttdef"><b>Definition</b> n64sys.h:654</div></div>
 <div class="ttc" id="agroup__n64sys_html_structheap__stats__t"><div class="ttname"><a href="group__n64sys.html#structheap__stats__t">heap_stats_t</a></div><div class="ttdoc">Heap statistics.</div><div class="ttdef"><b>Definition</b> n64sys.h:564</div></div>
-<div class="ttc" id="agroup__n64sys_html_structsys__version__t"><div class="ttname"><a href="group__n64sys.html#structsys__version__t">sys_version_t</a></div><div class="ttdoc">Libdragon version information.</div><div class="ttdef"><b>Definition</b> n64sys.h:710</div></div>
+<div class="ttc" id="agroup__n64sys_html_structsys__version__t"><div class="ttname"><a href="group__n64sys.html#structsys__version__t">sys_version_t</a></div><div class="ttdoc">RDK version information.</div><div class="ttdef"><b>Definition</b> n64sys.h:710</div></div>
 <div class="ttc" id="an64sys_8c_html_a1112ce48cee6b38f93b465c3fb6de8af"><div class="ttname"><a href="n64sys_8c.html#a1112ce48cee6b38f93b465c3fb6de8af">__boot_consoletype</a></div><div class="ttdeci">int __boot_consoletype</div><div class="ttdoc">Console type as detected by IPL3.</div><div class="ttdef"><b>Definition</b> n64sys.c:28</div></div>
 <div class="ttc" id="an64sys_8c_html_a85f9f5f0a5930b45ff8666366a947f22"><div class="ttname"><a href="n64sys_8c.html#a85f9f5f0a5930b45ff8666366a947f22">__boot_tvtype</a></div><div class="ttdeci">int __boot_tvtype</div><div class="ttdoc">TV type as detected by IPL3.</div><div class="ttdef"><b>Definition</b> n64sys.c:26</div></div>
 <div class="ttc" id="an64sys_8c_html_abb78ab4964144f3c86d0b8041f4db161"><div class="ttname"><a href="n64sys_8c.html#abb78ab4964144f3c86d0b8041f4db161">__boot_memsize</a></div><div class="ttdeci">int __boot_memsize</div><div class="ttdoc">Memory size as detected by IPL3.</div><div class="ttdef"><b>Definition</b> n64sys.c:25</div></div>
-<div class="ttc" id="an64types_8h_html"><div class="ttname"><a href="n64types_8h.html">n64types.h</a></div><div class="ttdoc">Custom types used by libdragon.</div></div>
+<div class="ttc" id="an64types_8h_html"><div class="ttname"><a href="n64types_8h.html">n64types.h</a></div><div class="ttdoc">Custom types used by RDK.</div></div>
 <div class="ttc" id="an64types_8h_html_abbde255c6ff18b478f46cb7fdf1357e6"><div class="ttname"><a href="n64types_8h.html#abbde255c6ff18b478f46cb7fdf1357e6">pi_addr_t</a></div><div class="ttdeci">uint32_t pi_addr_t</div><div class="ttdoc">A PI address (on the peripheral bus)</div><div class="ttdef"><b>Definition</b> n64types.h:79</div></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_a572abc74ab231c6e09d820743458e033"><div class="ttname"><a href="preview_8h.html#a572abc74ab231c6e09d820743458e033">LIBDRAGON_PREVIEW_SYM</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_SYM</div><div class="ttdoc">Mark a field, enumerator or global as preview.</div><div class="ttdef"><b>Definition</b> preview.h:141</div></div>
-<div class="ttc" id="apreview_8h_html_ab1912250c8ac23a2fa1af9360cb533bd"><div class="ttname"><a href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
+<div class="ttc" id="apreview_8h_html_a3cd63526f19079a9872b8be826f7e9ad"><div class="ttname"><a href="preview_8h.html#a3cd63526f19079a9872b8be826f7e9ad">RDK_PREVIEW_SYM</a></div><div class="ttdeci">#define RDK_PREVIEW_SYM</div><div class="ttdoc">Mark a field, enumerator or global as preview.</div><div class="ttdef"><b>Definition</b> preview.h:141</div></div>
+<div class="ttc" id="apreview_8h_html_aa0bbf76fdfa254bf7b62be5c60816123"><div class="ttname"><a href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div><div class="ttdeci">#define RDK_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
 <div class="ttc" id="asystem_8c_html_a6655447bab00753d59759423bf28e22e"><div class="ttname"><a href="system_8c.html#a6655447bab00753d59759423bf28e22e">wait</a></div><div class="ttdeci">int wait(int *status)</div><div class="ttdoc">Wait for a child process.</div><div class="ttdef"><b>Definition</b> system.c:1342</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

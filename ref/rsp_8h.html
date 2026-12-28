@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: rsp.h File Reference</title>
+<title>Reality Development Kit: rsp.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,7 +93,7 @@ $(function(){ initResizable(false); });
 <a href="#nested-classes">Data Structures</a> &#124;
 <a href="#define-members">Macros</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">rsp.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__rsp.html">RSP: vector coprocessor</a></div></div></div>
+  <div class="headertitle"><div class="title">rsp.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__rsp.html">RSP: vector coprocessor</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -318,7 +318,7 @@ Macros</h2></td></tr>
 <tr class="memdesc:a95b88e6bd6d43c35101dba2588db3247"><td class="mdescLeft">&#160;</td><td class="mdescRight">SP_STATUS write mask: set SIG7 bit. <br /></td></tr>
 <tr class="separator:a95b88e6bd6d43c35101dba2588db3247"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1c69c50ce3eccc8d661dce878129b0b0" id="r_a1c69c50ce3eccc8d661dce878129b0b0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0">DEFINE_RSP_UCODE</a>(ucode_name, ...)</td></tr>
-<tr class="memdesc:a1c69c50ce3eccc8d661dce878129b0b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define one RSP ucode compiled via libdragon's build system (n64.mk).  <br /></td></tr>
+<tr class="memdesc:a1c69c50ce3eccc8d661dce878129b0b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define one RSP ucode compiled via RDK's build system (n64.mk).  <br /></td></tr>
 <tr class="separator:a1c69c50ce3eccc8d661dce878129b0b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae79047e3c1b28e7ed6b5e71025bcd1bb" id="r_ae79047e3c1b28e7ed6b5e71025bcd1bb"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae79047e3c1b28e7ed6b5e71025bcd1bb">rsp_crash</a>()</td></tr>
 <tr class="memdesc:ae79047e3c1b28e7ed6b5e71025bcd1bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Abort the program showing a RSP crash screen.  <br /></td></tr>
@@ -367,14 +367,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>rsp_init</b> (void)</
 <dd>
 Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a></dd></dl>
 <p>This library offers very low-level support for RSP programming. The goal is to provide access to the hardware by exposing macros for all hardware registers, provide a few simple helpers to load and run RSP ucode (without any constraint or limitation on how the ucode should be designed, how it should communicate with the CPU, etc.), and a few debugging helpers to aid during development.</p>
-<p>This documentation is not a guide to become a RSP programmer. It assumes familiarity with RSP programming concepts and focus on explaining libdragon RSP support.</p>
+<p>This documentation is not a guide to become a RSP programmer. It assumes familiarity with RSP programming concepts and focus on explaining RDK RSP support.</p>
 <h2><a class="anchor" id="autotoc_md109"></a>
 Ucode definition and loading</h2>
 <p>To define a RSP ucode, assuming you are using the n64.mk build system, it is sufficient to do the following:</p>
 <ol type="1">
 <li>Write your ucode in a file with extension <code>.S</code> and whose name starts with <code>rsp</code>. For instance <code>rsp_math.S</code>.</li>
 <li>Add the corresponding object file (<code>rsp_math.o</code>) in your Makefile in the list of dependencies for building your ROM, like all the other object files that come from C files.</li>
-<li>Declare the existence of the ucode in the source using <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via libdragon&#39;s build system (n64.mk).">DEFINE_RSP_UCODE</a>, for instance <code><a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via libdragon&#39;s build system (n64.mk).">DEFINE_RSP_UCODE(rsp_math)</a></code>.</li>
+<li>Declare the existence of the ucode in the source using <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via RDK&#39;s build system (n64.mk).">DEFINE_RSP_UCODE</a>, for instance <code><a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via RDK&#39;s build system (n64.mk).">DEFINE_RSP_UCODE(rsp_math)</a></code>.</li>
 </ol>
 <p>At this point, you can load the ucode using <a class="el" href="#abaaa649a5d63d3a901aa029f18743852" title="Load a RSP ucode.">rsp_load</a> and run it using either <a class="el" href="#a9b06ba89506266ccb7c962872f0c783b" title="Run RSP ucode.">rsp_run</a>, or <a class="el" href="#a896f4959706e9ecb62ecf2de43bcb276" title="Run RSP async.">rsp_run_async</a> (and later synchronize with <a class="el" href="#a5d8697b67857ad9bd55885c0eb79c984" title="Wait until RSP has finished processing.">rsp_wait</a>). You can look at the <code>ucodetest</code> example which is a very minimal program that does some RSP programming.</p>
 <p>If you don't use n64.mk, you will have to come up with your own way to load the ucode text and data segment into the ROM, and then either define your own <a class="el" href="#structrsp__ucode__t" title="RSP ucode definition.">rsp_ucode_t</a> structure, or manually call the lower level functions <a class="el" href="#a0508fe05f465102e111d6f6ae0598058" title="Do a DMA transfer to load a piece of code into RSP IMEM.">rsp_load_code</a> and <a class="el" href="#ac3b056a6e41df010803e842867700089" title="Do a DMA transfer to load a piece of data into RSP DMEM.">rsp_load_data</a>.</p>
@@ -394,7 +394,7 @@ RSP crashes</h2>
 <p>To help detect RSP crashes that involve timeouts, a macro <a class="el" href="#aef223885601547c7ff27b55520714076" title="Create a loop that waits for some condition that is related to RSP, aborting with a RSP crash after a...">RSP_WAIT_LOOP</a> is available that can be used to implement CPU busy loops where the CPU waits for the RSP to do something. The macro just simplifies the creation of a loop with a timeout that calls <a class="el" href="#ae79047e3c1b28e7ed6b5e71025bcd1bb" title="Abort the program showing a RSP crash screen.">rsp_crash</a>, the actual condition to wait for is left to the caller for the maximum programming flexibility. Notice that <a class="el" href="#a5d8697b67857ad9bd55885c0eb79c984" title="Wait until RSP has finished processing.">rsp_wait</a> and <a class="el" href="#a9b06ba89506266ccb7c962872f0c783b" title="Run RSP ucode.">rsp_run</a> use <a class="el" href="#aef223885601547c7ff27b55520714076" title="Create a loop that waits for some condition that is related to RSP, aborting with a RSP crash after a...">RSP_WAIT_LOOP</a> internally with a timeout of 500ms to wait for the RSP to finish execution of the ucode, so using those APIs is enough to detect infinite loops in ucode execution and trigger a RSP crash screen.</p>
 <h2><a class="anchor" id="autotoc_md112"></a>
 Custom ucode crash handlers</h2>
-<p>It may be useful to also dump ucode-specific information when the crash screen is triggered. For instance, a ucode might want to dump on the screen some important variable or buffers taken from DMEM, or even reconstruct some state by looking at the registers. To do so, it is possible to register a ucode-specific crash handler by filling the <code>crash_handler</code> field in the <a class="el" href="#structrsp__ucode__t" title="RSP ucode definition.">rsp_ucode_t</a> structure (it can be done either at runtime, or at compile-time when using the <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via libdragon&#39;s build system (n64.mk).">DEFINE_RSP_UCODE</a> macro).</p>
+<p>It may be useful to also dump ucode-specific information when the crash screen is triggered. For instance, a ucode might want to dump on the screen some important variable or buffers taken from DMEM, or even reconstruct some state by looking at the registers. To do so, it is possible to register a ucode-specific crash handler by filling the <code>crash_handler</code> field in the <a class="el" href="#structrsp__ucode__t" title="RSP ucode definition.">rsp_ucode_t</a> structure (it can be done either at runtime, or at compile-time when using the <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via RDK&#39;s build system (n64.mk).">DEFINE_RSP_UCODE</a> macro).</p>
 <p>The crash handler will be called by the RSP crash screen and can either add information on the screen (via printf) or dump them to the debugging log (via debugf). It receives a <a class="el" href="#structrsp__snapshot__t" title="Snapshot of the register status of the RSP.">rsp_snapshot_t</a>, which is a full snapshot of the whole RSP state at the moment of crash, including all registers (scalars and vectors), all COP0/COP2 registers, and the full IMEM and DMEM contents.</p>
 <h2><a class="anchor" id="autotoc_md113"></a>
 RSP asserts</h2>
@@ -483,7 +483,7 @@ Contents of IMEM. </td></tr>
 </div><div class="memdoc">
 <div class="textblock"><p>RSP ucode definition. </p>
 <p>This small structure holds the text/data pointers to a RSP ucode program in RDRAM. It also contains the name (for the debugging purposes) and the initial PC (usually 0).</p>
-<p>If you're using libdragon's build system (n64.mk), use <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via libdragon&#39;s build system (n64.mk).">DEFINE_RSP_UCODE()</a> to initialize one of these. </p>
+<p>If you're using RDK's build system (n64.mk), use <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via RDK&#39;s build system (n64.mk).">DEFINE_RSP_UCODE()</a> to initialize one of these. </p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -601,15 +601,15 @@ Custom assert handler. <p>If specified, this function is invoked when a RSP cras
 <div class="ttc" id="arsp_8h_html_af6450db8e75436b62cf8166d60d6ceaa"><div class="ttname"><a href="#af6450db8e75436b62cf8166d60d6ceaa">rsp_ucode_t::meta_end</a></div><div class="ttdeci">void * meta_end</div><div class="ttdoc">Pointer past the end of the meta segment.</div><div class="ttdef"><b>Definition</b> rsp.h:296</div></div>
 <div class="ttc" id="arsp_8h_html_structrsp__ucode__t"><div class="ttname"><a href="#structrsp__ucode__t">rsp_ucode_t</a></div><div class="ttdoc">RSP ucode definition.</div><div class="ttdef"><b>Definition</b> rsp.h:282</div></div>
 </div><!-- fragment -->
-<p>Define one RSP ucode compiled via libdragon's build system (n64.mk). </p>
-<p>If you're using libdragon's build system (n64.mk), use <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via libdragon&#39;s build system (n64.mk).">DEFINE_RSP_UCODE()</a> to define one ucode coming from a rsp_*.S file. For instance, if you wrote and compiled a ucode called rsp_math.S, you can use <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via libdragon&#39;s build system (n64.mk).">DEFINE_RSP_UCODE(rsp_math)</a> to define it at the global level. You can then use rsp_load(&amp;rsp_math) to load it.</p>
+<p>Define one RSP ucode compiled via RDK's build system (n64.mk). </p>
+<p>If you're using RDK's build system (n64.mk), use <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via RDK&#39;s build system (n64.mk).">DEFINE_RSP_UCODE()</a> to define one ucode coming from a rsp_*.S file. For instance, if you wrote and compiled a ucode called rsp_math.S, you can use <a class="el" href="#a1c69c50ce3eccc8d661dce878129b0b0" title="Define one RSP ucode compiled via RDK&#39;s build system (n64.mk).">DEFINE_RSP_UCODE(rsp_math)</a> to define it at the global level. You can then use rsp_load(&amp;rsp_math) to load it.</p>
 <p>To statically define attributes of the ucode, you can use the C designated initializer syntax.</p>
 <div class="fragment"><div class="line"><span class="comment">// Define the RSP ucode stored in file rsp_math.S.</span></div>
 <div class="line"><span class="comment">// For the sake of this example, we also show how to set the member</span></div>
 <div class="line"><span class="comment">// start_pc at definition time. You normally don&#39;t need to change this</span></div>
 <div class="line"><span class="comment">// as most ucode will start at 0x0 anyway (which is the default).</span></div>
 <div class="line"><a class="code hl_define" href="#a1c69c50ce3eccc8d661dce878129b0b0">DEFINE_RSP_UCODE</a>(&amp;rsp_math, .start_pc = 0x100);</div>
-<div class="ttc" id="arsp_8h_html_a1c69c50ce3eccc8d661dce878129b0b0"><div class="ttname"><a href="#a1c69c50ce3eccc8d661dce878129b0b0">DEFINE_RSP_UCODE</a></div><div class="ttdeci">#define DEFINE_RSP_UCODE(ucode_name,...)</div><div class="ttdoc">Define one RSP ucode compiled via libdragon's build system (n64.mk).</div><div class="ttdef"><b>Definition</b> rsp.h:357</div></div>
+<div class="ttc" id="arsp_8h_html_a1c69c50ce3eccc8d661dce878129b0b0"><div class="ttname"><a href="#a1c69c50ce3eccc8d661dce878129b0b0">DEFINE_RSP_UCODE</a></div><div class="ttdeci">#define DEFINE_RSP_UCODE(ucode_name,...)</div><div class="ttdoc">Define one RSP ucode compiled via RDK's build system (n64.mk).</div><div class="ttdef"><b>Definition</b> rsp.h:357</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -959,7 +959,7 @@ Custom assert handler. <p>If specified, this function is invoked when a RSP cras
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

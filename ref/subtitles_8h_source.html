@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: subtitles.h Source File</title>
+<title>Reality Development Kit: subtitles.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -93,8 +93,8 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <a href="subtitles_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#ifndef LIBDRAGON_SUBTITLES_H</span></div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">#define LIBDRAGON_SUBTITLES_H</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#ifndef RDK_SUBTITLES_H</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">#define RDK_SUBTITLES_H</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span></div>
@@ -117,20 +117,20 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>} <a class="code hl_struct" href="subtitles_8h.html#structsubtitle__cue__t">subtitle_cue_t</a>;</div>
 </div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a2ef6bd49c34f7a5c14d8c709de5c297a">   85</a></span>subtitles_t* <a class="code hl_function" href="subtitles_8h.html#a2ef6bd49c34f7a5c14d8c709de5c297a">subtitles_load</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *fn);</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="subtitles_8h.html#af9325ca5fb285bb2c85fb0ee5c36ab73">   96</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="subtitles_8h.html#af9325ca5fb285bb2c85fb0ee5c36ab73">subtitles_free</a>(subtitles_t *sub);</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a3219abe87f80912aa27f3d8b26023a92">  109</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="subtitles_8h.html#a3219abe87f80912aa27f3d8b26023a92">subtitles_next_frame</a>(subtitles_t *sub);</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a21a1ded7f3a7e89562ce508a3d2601ff">  128</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="subtitles_8h.html#a21a1ded7f3a7e89562ce508a3d2601ff">subtitles_get_current_cues</a>(subtitles_t *sub, <a class="code hl_struct" href="subtitles_8h.html#structsubtitle__cue__t">subtitle_cue_t</a> *cues, <span class="keywordtype">int</span> max_cues);</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00141" name="l00141"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a268a2b4b5231bd467e2124d7370b6b95">  141</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="subtitles_8h.html#a268a2b4b5231bd467e2124d7370b6b95">subtitles_seek</a>(subtitles_t *sub, <span class="keywordtype">int</span> frame_idx);</div>
 <div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span> </div>
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
@@ -147,19 +147,19 @@ $(function(){ initResizable(false); });
 </div>
 <div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span> </div>
 <div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span> </div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a14b983ca85901611fc7a44282575d933">  196</a></span><a class="code hl_typedef" href="subtitles_8h.html#a8221ca3ec3fbe555a09a6d4d0668645b">subrenderer_t</a>* <a class="code hl_function" href="subtitles_8h.html#a14b983ca85901611fc7a44282575d933">subrenderer_create_rdpq</a>(<a class="code hl_struct" href="subtitles_8h.html#structsubrenderer__rdpq__parms__t">subrenderer_rdpq_parms_t</a> *parms);</div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span> </div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00205" name="l00205"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a4a8bb519ad88258588ad2e0fc8c0539d">  205</a></span><a class="code hl_typedef" href="subtitles_8h.html#a8221ca3ec3fbe555a09a6d4d0668645b">subrenderer_t</a>* <a class="code hl_function" href="subtitles_8h.html#a4a8bb519ad88258588ad2e0fc8c0539d">subrenderer_create_eia608</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span> </div>
-<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a1cbd3250c11c47ccddd22101dfd10c1f">  221</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="subtitles_8h.html#a1cbd3250c11c47ccddd22101dfd10c1f">subrenderer_set_frame_size</a>(<a class="code hl_typedef" href="subtitles_8h.html#a8221ca3ec3fbe555a09a6d4d0668645b">subrenderer_t</a> *base, <span class="keywordtype">int</span> width, <span class="keywordtype">int</span> height);</div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span> </div>
-<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a0d3926835689b41e71adc10aaac4a75e">  232</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="subtitles_8h.html#a0d3926835689b41e71adc10aaac4a75e">subrenderer_render</a>(<a class="code hl_typedef" href="subtitles_8h.html#a8221ca3ec3fbe555a09a6d4d0668645b">subrenderer_t</a> *renderer, <a class="code hl_struct" href="subtitles_8h.html#structsubtitle__cue__t">subtitle_cue_t</a> *cues, <span class="keywordtype">int</span> num_cues);</div>
 <div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span> </div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><a class="code hl_define" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><a class="code hl_define" href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div>
 <div class="line"><a id="l00241" name="l00241"></a><span class="lineno"><a class="line" href="subtitles_8h.html#a569b86e2a6b3065f13a40a618680d1d1">  241</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="subtitles_8h.html#a569b86e2a6b3065f13a40a618680d1d1">subrenderer_free</a>(<a class="code hl_typedef" href="subtitles_8h.html#a8221ca3ec3fbe555a09a6d4d0668645b">subrenderer_t</a> *renderer);</div>
 <div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span> </div>
 <div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span><span class="preprocessor">#ifdef __cplusplus</span></div>
@@ -170,7 +170,7 @@ $(function(){ initResizable(false); });
 <div class="ttc" id="agraphics_8h_html"><div class="ttname"><a href="graphics_8h.html">graphics.h</a></div><div class="ttdoc">2D Graphics</div></div>
 <div class="ttc" id="agroup__graphics_html_structcolor__t"><div class="ttname"><a href="group__graphics.html#structcolor__t">color_t</a></div><div class="ttdoc">Generic color structure.</div><div class="ttdef"><b>Definition</b> graphics.h:54</div></div>
 <div class="ttc" id="apreview_8h_html"><div class="ttname"><a href="preview_8h.html">preview.h</a></div><div class="ttdoc">Preview APIs.</div></div>
-<div class="ttc" id="apreview_8h_html_ab1912250c8ac23a2fa1af9360cb533bd"><div class="ttname"><a href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd">LIBDRAGON_PREVIEW_API</a></div><div class="ttdeci">#define LIBDRAGON_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
+<div class="ttc" id="apreview_8h_html_aa0bbf76fdfa254bf7b62be5c60816123"><div class="ttname"><a href="preview_8h.html#aa0bbf76fdfa254bf7b62be5c60816123">RDK_PREVIEW_API</a></div><div class="ttdeci">#define RDK_PREVIEW_API</div><div class="ttdoc">Mark a function as preview.</div><div class="ttdef"><b>Definition</b> preview.h:140</div></div>
 <div class="ttc" id="asubtitles_8h_html_a0d3926835689b41e71adc10aaac4a75e"><div class="ttname"><a href="subtitles_8h.html#a0d3926835689b41e71adc10aaac4a75e">subrenderer_render</a></div><div class="ttdeci">void subrenderer_render(subrenderer_t *renderer, subtitle_cue_t *cues, int num_cues)</div><div class="ttdoc">Render the subtitles for the current frame.</div></div>
 <div class="ttc" id="asubtitles_8h_html_a0eae0fb09fd21e80efe88d55b5f306a1"><div class="ttname"><a href="subtitles_8h.html#a0eae0fb09fd21e80efe88d55b5f306a1">subrenderer_rdpq_parms_t::bkg_color</a></div><div class="ttdeci">color_t bkg_color</div><div class="ttdoc">Background box color+alpha (default: no background)</div><div class="ttdef"><b>Definition</b> subtitles.h:180</div></div>
 <div class="ttc" id="asubtitles_8h_html_a14b983ca85901611fc7a44282575d933"><div class="ttname"><a href="subtitles_8h.html#a14b983ca85901611fc7a44282575d933">subrenderer_create_rdpq</a></div><div class="ttdeci">subrenderer_t * subrenderer_create_rdpq(subrenderer_rdpq_parms_t *parms)</div><div class="ttdoc">Create a RDPQ-based subtitle renderer.</div></div>
@@ -191,7 +191,7 @@ $(function(){ initResizable(false); });
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:02 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

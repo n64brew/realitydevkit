@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: eia608.c File Reference</title>
+<title>Reality Development Kit: eia608.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ $(function(){ initResizable(false); });
   <div class="summary">
 <a href="#define-members">Macros</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">eia608.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__display.html">Display Subsystem</a></div></div></div>
+  <div class="headertitle"><div class="title">eia608.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__display.html">Display Subsystem</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -215,7 +215,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Initialize the eia608 library. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000070">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000070">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -235,7 +235,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Deinitialize the eia608 library. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000071">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000071">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
@@ -255,7 +255,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Start emitting a EIA-608 compliant signal on the video output. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000072">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000072">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function configures the module to start emitting EIA-608 on the current configured resolution, and starts the signal generation.</p>
 <p>Notice that internal parameters will be configured depending on the current video mode, so make sure to call this function after the video mode has been set (eg: after <a class="el" href="group__display.html#ga1763c553f071d40c4bd18cee77ae98a1" title="Initialize the display to a particular resolution and bit depth.">display_init</a>).</p>
 <p>If you need to do <em>any</em> changes to the VI configuration, make sure to stop the EIA-608 signal first by calling <a class="el" href="eia608_8h.html#a20e5c9a850d49845908db7cf5455ad8b" title="Stop emitting a EIA-608 compliant signal on the video output.">eia608_stop</a>.</p>
@@ -280,7 +280,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Stop emitting a EIA-608 compliant signal on the video output. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000073">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000073">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This function stops the EIA-608 signal generation, and resets the internal state of the module. It should be called before making any changes to the VI configuration, and then <a class="el" href="eia608_8h.html#a9ce9e0517493b2023b3e4abb633b6a6b" title="Start emitting a EIA-608 compliant signal on the video output.">eia608_start</a> should be called again to resume the EIA-608 signal (if needed).</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="eia608_8h.html#a9ce9e0517493b2023b3e4abb633b6a6b" title="Start emitting a EIA-608 compliant signal on the video output.">eia608_start</a> </dd></dl>
 
@@ -306,7 +306,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Emit raw data to the EIA-608 signal. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000074">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000074">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This is an advanced function that allows you to emit raw data to the EIA-608 signal. It is mainly useful for testing or for emitting special commands that are currently not supported by the higher-level functions.</p>
 <p>Data is stored into an internal buffer that is then flushed as frames are displayed. Normally this buffer will never be full, but if it is, the function will return early and return the number of bytes emitted.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -336,7 +336,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Write a control code to the EIA-608 signal. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000075">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000075">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>Control codes are quite low level and their exact semantic is non-trivial, as it depends on the current state of the EIA-608 signal. Please check the EIA-608 standard for more information.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -372,7 +372,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Emit a caption, with automatic positioning on the screen. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000076">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000076">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>EIA-608 captions are divided into maximum 4 lines of 32 characters each. This function will automatically word-wrap the caption into multiple lines if necessary, but also respects any embedded newlines in the caption.</p>
 <p>The caption will not be displayed but just prepared. You need to call <a class="el" href="eia608_8h.html#a0c4fc623f44bfe123208737c4649f646" title="Show a caption that was previously prepared with eia608_caption_prepare.">eia608_caption_show</a> to actually display it. This allows for perfect syncing as preparing a caption can take a non trivial amount of time (about 1 second every 60 characters), so to avoid avoid the captions always a bit late, you can prepare the next sentence in advance and then show it when needed.</p>
 <p>By default, the caption will be displayed centered, at the bottom of the screen, using white on black colors. You can change these parameters by setting fields in the <code>parms</code> structure.</p>
@@ -411,7 +411,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Show a caption that was previously prepared with <a class="el" href="eia608_8h.html#a26ecf3e295730231981f84f1feb7daf2" title="Emit a caption, with automatic positioning on the screen.">eia608_caption_prepare</a>. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000077">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000077">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>This shows a caption that was prepared by <a class="el" href="eia608_8h.html#a26ecf3e295730231981f84f1feb7daf2" title="Emit a caption, with automatic positioning on the screen.">eia608_caption_prepare</a>. The caption will be displayed on the screen for the specified duration, and then hidden.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -426,7 +426,7 @@ Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

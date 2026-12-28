@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: ROM bundle support</title>
+<title>Reality Development Kit: ROM bundle support</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -89,7 +89,7 @@ $(function(){ initResizable(false); });
 <a href="#files">Files</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">ROM bundle support<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a></div></div></div>
+  <div class="headertitle"><div class="title">ROM bundle support<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -128,9 +128,9 @@ Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <p>Rompak functions (private API) </p>
-<p>Libdragon ROMs created by n64tool allows to have several data files attached to them. We call this super minimal filesystem "rompak".</p>
-<p>The rompak can optionally contain a TOC (table of contents) which is a directory that allows to list the files and know their offset. The libdragon build system (n64.mk) creates this by default.</p>
-<p>Rompak is used by libdragon itself to provide a few features. Users should not typically use rompak directly, but rather use the DragonFS (which is itself a single file in the rompak). </p>
+<p>RDK ROMs created by n64tool allows to have several data files attached to them. We call this super minimal filesystem "rompak".</p>
+<p>The rompak can optionally contain a TOC (table of contents) which is a directory that allows to list the files and know their offset. The RDK build system (n64.mk) creates this by default.</p>
+<p>Rompak is used by RDK itself to provide a few features. Users should not typically use rompak directly, but rather use the DragonFS (which is itself a single file in the rompak). </p>
 <h2 class="groupheader">Typedef Documentation</h2>
 <a id="ga0ba9d0e12cf446523c76429d011c8009" name="ga0ba9d0e12cf446523c76429d011c8009"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga0ba9d0e12cf446523c76429d011c8009">&#9670;&#160;</a></span>rompak_walk_callback_t</h2>
@@ -277,7 +277,7 @@ false If the callback should stop walking </dd></dl>
 </div><div class="memdoc">
 
 <p>Parse a version file and call the callback for each key-value pair. </p>
-<p>Rompak can contain version files which are JSON files that contain versions related to libdragon, the toolchain or other dependencies. These files have extension ".version".</p>
+<p>Rompak can contain version files which are JSON files that contain versions related to RDK, the toolchain or other dependencies. These files have extension ".version".</p>
 <p>Version files are in JSON format to facilitate parsing also with PC tools. This function provides a minimal, non-validating parser that just extracts keys and values are raw strings.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -295,7 +295,7 @@ false If the callback should stop walking </dd></dl>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:04 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

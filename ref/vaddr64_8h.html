@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: vaddr64.h File Reference</title>
+<title>Reality Development Kit: vaddr64.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -91,7 +91,7 @@ $(function(){ initResizable(false); });
 <div class="header">
   <div class="summary">
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">vaddr64.h File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__n64sys.html">N64 System Interface</a></div></div></div>
+  <div class="headertitle"><div class="title">vaddr64.h File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__lowlevel.html">Low Level Hardware Interfaces</a> &raquo; <a class="el" href="group__n64sys.html">N64 System Interface</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -130,9 +130,9 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>64-bit virtual address space access functions </p>
 <dl class="section author"><dt>Author</dt><dd>Giovanni Bajo <a href="#" onclick="location.href='mai'+'lto:'+'gio'+'va'+'nni'+'ba'+'jo@'+'gm'+'ail'+'.c'+'om'; return false;">giova<span class="obfuscator">.nosp@m.</span>nnib<span class="obfuscator">.nosp@m.</span>ajo@g<span class="obfuscator">.nosp@m.</span>mail<span class="obfuscator">.nosp@m.</span>.com</a> </dd></dl>
-<p>Libdragon uses the O64 ABI, in which pointers are 32-bit wide. This is the right choice for basically all standard use cases because doubling the size of the pointers would waste more memory in all data structures where pointers are stored.</p>
+<p>RDK uses the O64 ABI, in which pointers are 32-bit wide. This is the right choice for basically all standard use cases because doubling the size of the pointers would waste more memory in all data structures where pointers are stored.</p>
 <p>The VR4300 CPU does support a full 64-bit virtual address space though, which might be used for some very niche use case (like e.g. emulator tests) Since it is not possible to create a 64-bit pointer in C because of the chosen ABI, these functions are provided in substitution.</p>
-<p>The virtual address must be provided as a <a class="el" href="n64types_8h.html#aa4c24059302205687e4a68dbb973d266" title="A 64-bit virtual address (aka &quot;pointer&quot;)">vaddr64_t</a> (uint64_t), as defined in <a class="el" href="n64types_8h.html" title="Custom types used by libdragon.">n64types.h</a>. </p>
+<p>The virtual address must be provided as a <a class="el" href="n64types_8h.html#aa4c24059302205687e4a68dbb973d266" title="A 64-bit virtual address (aka &quot;pointer&quot;)">vaddr64_t</a> (uint64_t), as defined in <a class="el" href="n64types_8h.html" title="Custom types used by RDK.">n64types.h</a>. </p>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="a520dec50d3690da4e9e83f1a1808bfec" name="a520dec50d3690da4e9e83f1a1808bfec"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a520dec50d3690da4e9e83f1a1808bfec">&#9670;&#160;</a></span>sys_vaddr_read8()</h2>
@@ -158,7 +158,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Read a 8-bit value from memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000480">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000480">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -193,7 +193,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Read a 16-bit value from memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000481">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000481">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -228,7 +228,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Read a 32-bit value from memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000482">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000482">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -263,7 +263,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Read a 64-bit value from memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000483">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000483">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -302,7 +302,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Write an 8-bit value to memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000484">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000484">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -341,7 +341,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Write a 16-bit value to memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000485">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000485">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -380,7 +380,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Write a 32-bit value to memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000486">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000486">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -419,7 +419,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Write a 64-bit value to memory at the given 64-bit virtual address. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000487">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000487">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">vaddr</td><td>64-bit virtual address </td></tr>
@@ -433,7 +433,7 @@ Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:14 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

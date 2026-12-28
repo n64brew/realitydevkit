@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.12.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libdragon: fmath.c File Reference</title>
+<title>Reality Development Kit: fmath.c File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -17,7 +17,7 @@
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="libdragon.css" rel="stylesheet" type="text/css"/>
+<link href="rdk.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libdragon
+   <div id="projectname">Reality Development Kit
    </div>
   </td>
  </tr>
@@ -91,7 +91,7 @@ $(function(){ initResizable(false); });
 <div class="header">
   <div class="summary">
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">fmath.c File Reference<div class="ingroups"><a class="el" href="group__libdragon.html">libdragon</a> &raquo; <a class="el" href="group__fastmath.html">Fast math routines</a></div></div></div>
+  <div class="headertitle"><div class="title">fmath.c File Reference<div class="ingroups"><a class="el" href="group__rdk.html">Reality Development Kit</a> &raquo; <a class="el" href="group__fastmath.html">Fast math routines</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -287,7 +287,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Approximation of exp(x) with a relative error &lt;3%. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000179">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. This is several times faster than exp(x). The implementation uses a method by Nicole Schraudolph.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000179">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. This is several times faster than exp(x). The implementation uses a method by Nicole Schraudolph.</dd></dl>
 <p>Note that this function does not have bounds check and will overflow if x is not in ~(-85;85) range. It is recommended to clamp x and do fm_exp(CLAMP(x, -85, 85)) </p>
 
 </div>
@@ -308,7 +308,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Faster version of exp2f (2^x). </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000180">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000180">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <p>Splits <code>x</code> into an integer power of two (via the IEEE754 exponent field) and a fractional part evaluated with a degree-5 minimax polynomial on <code>[0, 1]</code>. Relative error is about <code>1e-5</code> — several times more accurate than <a class="el" href="fmath_8h.html#a8720354eed25147d6f96a2c1d6312b6d" title="Approximation of exp(x) with a relative error &lt;3%.">fm_expf</a>, and far cheaper than newlib <code>exp2f</code> / <code>powf</code>.</p>
 <p>No bounds check: overflows if <code>x</code> is outside roughly <code>(-126, 128)</code>. </p>
 
@@ -339,7 +339,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Linearly interpolate between two angles, using the shortest path. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000182">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000182">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">a</td><td>The start angle in radians </td></tr>
@@ -368,7 +368,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Wrap an angle into [0..pi*2] range. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000183">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000183">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">angle</td><td>An angle in radians. </td></tr>
@@ -412,14 +412,14 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Linearly interpolate between two scalar values. </p>
-<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000181">Preview API</a></b></dt><dd>This API is part of the libdragon preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
+<dl class="preview"><dt><b><a class="el" href="preview.html#_preview000181">Preview API</a></b></dt><dd>This API is part of the RDK preview: it may change without notice. Set <code>LIBDRAGON_PREVIEW=1</code> (warnings) or <code>2</code> (silent) in your Makefile to use it. </dd></dl>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Dec 27 2026 14:14:15 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Mon Dec 28 2026 18:07:03 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

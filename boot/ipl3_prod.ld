@@ -19,10 +19,10 @@ SECTIONS {
         KEEP(*(.stage1))
         . = ALIGN(16);
         KEEP(*(.banner))
-        build/ipl3.o       (.text .text.* .data .rodata .rodata.*)
-        build/rdram.o      (.text .text.* .data .rodata .rodata.*)
-        build/minidragon.o (.text .text.* .data .rodata .rodata.*)
-        build/entropy.o    (.text .text.* .data .rodata .rodata.*)
+        build/ipl3.o    (.text .text.* .data .rodata .rodata.*)
+        build/rdram.o   (.text .text.* .data .rodata .rodata.*)
+        build/minirdk.o (.text .text.* .data .rodata .rodata.*)
+        build/entropy.o (.text .text.* .data .rodata .rodata.*)
         *(.bss)
     } > dmem
 

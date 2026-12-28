@@ -24,10 +24,10 @@ SECTIONS {
         KEEP(*(.stage1))
         . = ALIGN(16);
         KEEP(*(.banner))
-        build/ipl3.o       (.text .text.* .data)
-        build/rdram.o      (.text .text.* .data)
-        build/minidragon.o (.text .text.* .data)
-        build/entropy.o    (.text .text.* .data)
+        build/ipl3.o    (.text .text.* .data)
+        build/rdram.o   (.text .text.* .data)
+        build/minirdk.o (.text .text.* .data)
+        build/entropy.o (.text .text.* .data)
         *(.bss)
         . = ALIGN(8);
     } > dmem

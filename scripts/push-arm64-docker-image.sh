@@ -10,8 +10,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR/.."
 
 # === Configuration ===
-OWNER="dragonminded"
-IMAGE="libdragon"
+OWNER="n64brew"
+IMAGE="realitydevkit"
 REGISTRY="ghcr.io/${OWNER}/${IMAGE}"
 TAG="latest"
 

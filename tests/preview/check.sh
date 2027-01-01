@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Check that preview APIs are locked for a stable project, warned-about for
-# LIBDRAGON_PREVIEW=1, and fully unlocked for LIBDRAGON_PREVIEW=2.
+# RDK_PREVIEW=1, and fully unlocked for RDK_PREVIEW=2.
 #
 # This is what makes the single-branch model safe to rely on: a stable project
 # must keep building even though the headers it includes also declare preview
@@ -29,8 +29,8 @@ failures=0
 build() {
     local preview=""
     case "$1" in
-    warning) preview=-DLIBDRAGON_PREVIEW=1 ;;
-    preview) preview=-DLIBDRAGON_PREVIEW=2 ;;
+    warning) preview=-DRDK_PREVIEW=1 ;;
+    preview) preview=-DRDK_PREVIEW=2 ;;
     esac
     printf '%s\n' "$2" > "$tmp/snippet.$extension"
     # Treat the SDK headers as system headers even with a separately staged SDK.
@@ -221,7 +221,7 @@ for language in c c++; do
     int f(probe_t *p) { return p->b; }
     '
 
-    expect_notice_count preview 0 "preview headers with LIBDRAGON_PREVIEW=2" "$headers"
+    expect_notice_count preview 0 "preview headers with RDK_PREVIEW=2" "$headers"
     expect_notice_count warning 0 "preview headers during an internal build" "$headers" \
         -D__RDK_INTERNAL_BUILD
     expect_notice_count warning 3 "including three preview headers twice" "$headers"

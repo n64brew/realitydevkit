@@ -165,12 +165,12 @@ promise. Each API is either **stable** or **preview**:
 Preview APIs are documented as such (look for the "Preview API" note in the
 [documentation](https://n64brew.github.io/realitydevkit/ref/index.html)), and they are locked by
 default: using one is a compile time error that names the API you tried to use.
-To unlock them, set `LIBDRAGON_PREVIEW` in your Makefile, *before* including
+To unlock them, set `RDK_PREVIEW` in your Makefile, *before* including
 `n64.mk`:
 
 ```makefile
-LIBDRAGON_PREVIEW = 1          # allow preview APIs, but warn on each use
-# LIBDRAGON_PREVIEW = 2        # fully unlock preview APIs (no diagnostics)
+RDK_PREVIEW = 1          # allow preview APIs, but warn on each use
+# RDK_PREVIEW = 2        # fully unlock preview APIs (no diagnostics)
 include $(N64_INST)/include/n64.mk
 ```
 
@@ -187,7 +187,7 @@ changes which APIs you are allowed to call.
 
 When a preview API is considered settled, it is promoted to stable and the
 marking is simply removed. Nothing needs to change in your project, and you can
-drop `LIBDRAGON_PREVIEW` once you no longer use any preview API.
+drop `RDK_PREVIEW` once you no longer use any preview API.
 
 ## Upgrading RDK
 
@@ -195,7 +195,7 @@ Check the [ChangeLog](https://github.com/n64brew/realitydevkit/wiki/Stable-branc
 in the wiki to see the latest changes to the stable APIs.
 Also check the wiki page for [common hurdles in upgrading RDK](https://github.com/n64brew/realitydevkit/wiki/Upgrade-troubleshooting).
 
-If your project enables `LIBDRAGON_PREVIEW`, instead, remember that some
+If your project enables `RDK_PREVIEW`, instead, remember that some
 breaking changes are expected. We do not keep track of those though, so you will
 have to check the relevant header files yourself to see what has changed.
 

@@ -14,7 +14,7 @@
  * Preview APIs may change without notice, potentially causing project breakage.
  *
  * Preview APIs are locked by default: using one is a compile time error, unless
- * the project opts in by setting `LIBDRAGON_PREVIEW` in its Makefile, before
+ * the project opts in by setting `RDK_PREVIEW` in its Makefile, before
  * including n64.mk:
  *
  * * `0` — using a preview API is a hard error (default)
@@ -53,8 +53,8 @@
  * @def RDK_HAVE_PREVIEW
  * @brief 0 or 1 depending on whether preview APIs are enabled
  *
- * True for both `LIBDRAGON_PREVIEW=1` (warning mode) and
- * `LIBDRAGON_PREVIEW=2` (fully unlocked).
+ * True for both `RDK_PREVIEW=1` (warning mode) and
+ * `RDK_PREVIEW=2` (fully unlocked).
  */
 
 /**
@@ -114,8 +114,8 @@
 #define __RDK_PREVIEW_PRAGMA(x) __RDK_PREVIEW_PRAGMA_RAW(x)
 
 // Diagnostic message shown when a preview API is used by mistake
-#define __RDK_PREVIEW_MSG "RDK preview API: set LIBDRAGON_PREVIEW=1 (or 2) in your Makefile (before including n64.mk) to use it"
-#define __RDK_PREVIEW_MSG_WARN "RDK preview API: set LIBDRAGON_PREVIEW=2 in your Makefile (before including n64.mk) to silence this"
+#define __RDK_PREVIEW_MSG "RDK preview API: set RDK_PREVIEW=1 (or 2) in your Makefile (before including n64.mk) to use it"
+#define __RDK_PREVIEW_MSG_WARN "RDK preview API: set RDK_PREVIEW=2 in your Makefile (before including n64.mk) to silence this"
 /// @endcond
 
 // __RDK_INTERNAL_BUILD is only defined while building RDK itself,
@@ -125,7 +125,7 @@
 #define RDK_PREVIEW_HEADER
 #define RDK_PREVIEW_API
 #define RDK_PREVIEW_SYM
-#elif defined(LIBDRAGON_PREVIEW) && (LIBDRAGON_PREVIEW) == 1
+#elif defined(RDK_PREVIEW) && (RDK_PREVIEW) == 1
 #define RDK_HAVE_PREVIEW 1
 // A message pragma remains visible in system headers and nonfatal under
 // -Werror without changing diagnostic state. GCC reports it as a note;
@@ -134,7 +134,7 @@
     __RDK_PREVIEW_PRAGMA(message(__RDK_PREVIEW_MSG_WARN))
 #define RDK_PREVIEW_API __attribute__((deprecated(__RDK_PREVIEW_MSG_WARN)))
 #define RDK_PREVIEW_SYM __attribute__((deprecated(__RDK_PREVIEW_MSG_WARN)))
-#elif defined(LIBDRAGON_PREVIEW) && (LIBDRAGON_PREVIEW) != 0
+#elif defined(RDK_PREVIEW) && (RDK_PREVIEW) != 0
 #define RDK_HAVE_PREVIEW 1
 #define RDK_PREVIEW_HEADER
 #define RDK_PREVIEW_API

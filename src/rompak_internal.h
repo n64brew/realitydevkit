@@ -27,7 +27,7 @@
  * 
  * Rompak is used by RDK itself to provide a few features. Users
  * should not typically use rompak directly, but rather use the
- * DragonFS (which is itself a single file in the rompak).
+ * DmaFS (which is itself a single file in the rompak).
  * 
  * @{
  */

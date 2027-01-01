@@ -61,7 +61,7 @@ Seeking • <a href="https://github.com/n64brew/realitydevkit/wiki/MPEG1-Player"
 
 <h3>💾&nbsp; Storage &amp; Filesystems</h3>
 
-<a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">DragonFS</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">C/POSIX API</a> •
+<a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">DmaFS</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">C/POSIX API</a> •
 SD cards • <a href="https://n64brew.github.io/realitydevkit/ref/eeprom_8h.html">EEPROM</a> •
 SRAM •
 FlashRAM •

@@ -52,7 +52,7 @@
  *    for instance through the #debugf macro.
  *
  *  * External filesystems. In addition to the read-only filesystem
- *    stored within the ROM image (dragonfs), these debugging features
+ *    stored within the ROM image (dmafs), these debugging features
  *    allow access to an external filesystem in both read and write mode.
  *    Currently, this is possibly on SD cards (#DEBUG_FEATURE_FILE_SD).
  *

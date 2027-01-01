@@ -165,7 +165,7 @@ uint64_t dma_read_raw_async(void *ram_address, pi_addr_t pi_address, unsigned lo
  * The buffer is fully valid only after completion has been confirmed.
  *
  * For non performance sensitive tasks such as reading and parsing data from
- * ROM at loading time, a better option is to use DragonFS, where #dfs_read
+ * ROM at loading time, a better option is to use DmaFS, where #dfs_read
  * falls back to a CPU memory copy to realign the data when required.
  * 
  * @param[out] ram_pointer

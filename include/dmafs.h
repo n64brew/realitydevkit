@@ -1,19 +1,19 @@
 /**
- * @file dragonfs.h
+ * @file dmafs.h
  * @author Jennifer Taylor <dragonminded@dragonminded.com>
  * @author thekovic <https://github.com/thekovic>
- * @brief DragonFS
+ * @brief DmaFS
  * @ingroup dfs
  */
-#ifndef __RDK_DRAGONFS_H
-#define __RDK_DRAGONFS_H
+#ifndef __RDK_DMAFS_H
+#define __RDK_DMAFS_H
 
 /**
- * @defgroup dfs DragonFS
+ * @defgroup dfs DmaFS
  * @ingroup asset
- * @brief DragonFS filesystem implementation and newlib hooks.
+ * @brief DmaFS filesystem implementation and newlib hooks.
  *
- * DragonFS is a read only ROM filesystem for the N64.  It provides an interface
+ * DmaFS is a read only ROM filesystem for the N64.  It provides an interface
  * that homebrew developers can use to load resources from cartridge space that
  * were not available at compile time.  This can mean sprites or other game assets,
  * or the filesystem can be appended at a later time if the homebrew developer wishes
@@ -26,7 +26,7 @@
  * these using 'mkdfs' will result in an error.  If a filesystem contains either empty
  * files or empty directories, the result of manipulating the filesystem is undefined.
  *
- * DragonFS does not support writing, renaming or symlinking of files.  It supports only
+ * DmaFS does not support writing, renaming or symlinking of files.  It supports only
  * file and directory types.
  *
  * DFS files have a maximum size of 256 MiB.  Directories can have an unlimited
@@ -41,7 +41,7 @@
  * Files can be opened using both sets of API calls simultaneously as long as no more than
  * four files are open at any one time.
  * 
- * DragonFS does not support file compression; if you want to compress your assets,
+ * DmaFS does not support file compression; if you want to compress your assets,
  * use the asset API (#asset_load / #asset_fopen).
  * 
  * @{
@@ -74,9 +74,9 @@
 #define MAX_DIRECTORY_DEPTH 100
 
 /**
- * @brief Return the PI address of an open DragonFS file
+ * @brief Return the PI address of an open DmaFS file
  *
- * DragonFS files are stored contiguously in ROM, so this ioctl returns the
+ * DmaFS files are stored contiguously in ROM, so this ioctl returns the
  * PI address of the first byte of the file. The address does not depend on
  * the current seek position; add the result of lseek(fd, 0, SEEK_CUR) to
  * obtain the address of the current offset.
@@ -100,7 +100,7 @@
 
 
 /**
- * @name DragonFS Return values
+ * @name DmaFS Return values
  * @{
  */
 /** @brief Success */
@@ -124,7 +124,7 @@
 
 
 /**
- * @brief Macro to extract the file type from a DragonFS file flag
+ * @brief Macro to extract the file type from a DmaFS file flag
  *
  * @param[in] x
  *            File flags from DFS entry
@@ -134,7 +134,7 @@
 #define FILETYPE(x)         ((x) & 3)
 
 /**
- * @name DragonFS file type flags
+ * @name DmaFS file type flags
  * @{
  */
 /** @brief This is a file entry */
@@ -156,8 +156,8 @@ extern "C" {
  *
  * Given a base offset where the filesystem should be found, this function will
  * initialize the filesystem to read from cartridge space.  This function will
- * also register DragonFS with newlib so that standard POSIX/C file operations
- * work with DragonFS, using the "rom:/" prefix".
+ * also register DmaFS with newlib so that standard POSIX/C file operations
+ * work with DmaFS, using the "rom:/" prefix".
  * 
  * The function needs to know where the DFS image is located within the cartridge
  * space. To simplify this, you can pass #DFS_DEFAULT_LOCATION which tells
@@ -311,7 +311,7 @@ int dfs_rom_size(const char *path);
  */
 const char *dfs_strerror(int error);
 
-__attribute__((deprecated("relative paths support is deprecated; please use only absolute paths when interacting with DragonFS")))
+__attribute__((deprecated("relative paths support is deprecated; please use only absolute paths when interacting with DmaFS")))
 int dfs_chdir(const char * const path);
 
 __attribute__((deprecated("use dir_findfirst instead")))

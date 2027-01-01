@@ -13,7 +13,7 @@
 #include <assert.h>
 #include "debug.h"
 #include "interrupt.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "wav64_internal.h"
 #include "asset_internal.h"
 #include "profile.h"

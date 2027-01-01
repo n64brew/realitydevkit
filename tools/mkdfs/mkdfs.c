@@ -20,7 +20,7 @@
 #include <sys/types.h>
 #include <sys/param.h>
 #include <stdbool.h>
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "../../src/dfs_internal.h"
 #include "../common/polyfill.h"
 

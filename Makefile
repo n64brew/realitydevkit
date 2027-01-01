@@ -56,7 +56,7 @@ RDK_OBJS += \
 	$(BUILD_DIR)/fatfs/ffunicode.o \
 	$(BUILD_DIR)/fat.o \
 	$(BUILD_DIR)/rompak.o \
-	$(BUILD_DIR)/dragonfs.o \
+	$(BUILD_DIR)/dmafs.o \
 	$(BUILD_DIR)/audio.o \
 	$(BUILD_DIR)/vi.o \
 	$(BUILD_DIR)/eia608.o \

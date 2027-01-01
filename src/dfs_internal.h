@@ -19,7 +19,7 @@
 /** @brief The special ID value in #directory_entry::next_entry defining the root sector */
 #define ROOT_NEXT_ENTRY 0xDEADBEEF
 /** @brief Special path value in #directory_entry::path defining the root sector */
-#define ROOT_PATH       "DragonFS 2.1"
+#define ROOT_PATH       "DmaFS 2.1"
 
 
 /** @brief The size of a sector */

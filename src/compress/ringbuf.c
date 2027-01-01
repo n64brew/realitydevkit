@@ -11,7 +11,7 @@
 #ifdef N64
 #include "n64sys.h"
 #include "dma.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #endif
 
 void __ringbuf_init(decompress_ringbuf_t *ringbuf, uint8_t *buf, int size)

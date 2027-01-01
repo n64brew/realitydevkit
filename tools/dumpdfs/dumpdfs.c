@@ -14,7 +14,7 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <assert.h>
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "../../src/dfs_internal.h"
 #include "../common/polyfill.h"
 #include "../common/rompak.h"
@@ -769,7 +769,7 @@ void list_dir( char *directory, int depth )
 
 void usage(void)
 {
-    printf("dumpdfs - Dump the contents of a Dragon FS\n\n");
+    printf("dumpdfs - Dump the contents of a Dma FS\n\n");
     printf("Usage:\n");
     printf("   dumpdfs -l <file.dfs|file.z64> -- List contents\n");
     printf("   dumpdfs -e <file.dfs|file.z64> file -- Extract single file to stdout\n");
@@ -795,7 +795,7 @@ static void *load_dfs(const char *fn)
     fclose(fp);
 
     if (dfs_init_pc(buf + offset, 1) != DFS_ESUCCESS) {
-        fprintf(stderr, "Invalid DragonFS filesystem\n");
+        fprintf(stderr, "Invalid DmaFS filesystem\n");
         free(buf);
         return NULL;
     }
@@ -890,7 +890,7 @@ int main( int argc, char *argv[] )
 
             if (dfs_init_pc( filesystem, 1 ) != DFS_ESUCCESS)
             {
-                fprintf(stderr, "Invalid DragonFS filesystem\n");
+                fprintf(stderr, "Invalid DmaFS filesystem\n");
                 return -1;
             }
 

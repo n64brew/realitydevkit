@@ -13,10 +13,10 @@
  *   the internal SDRAM, which is mapped to the PI bus. If you want then
  *   to access the file, you can use the "pi:/" filesystem.
  * * Some applications might embed data directly into the ROM without using
- *   the DragonFS, and they might want to access it directly from the PI bus
+ *   the DmaFS, and they might want to access it directly from the PI bus
  *   as if the data was a file.
  * 
- * Normally, you should use the DragonFS filesystem to embed assets in ROM,
+ * Normally, you should use the DmaFS filesystem to embed assets in ROM,
  * which is more flexible, but this could be useful for specific cases.
  * 
  * To open a file from the PI bus, use the standard fopen function with

@@ -16,7 +16,7 @@
 #ifdef N64
 #include <malloc.h>
 #include "debug.h"
-#include "dragonfs.h"
+#include "dmafs.h"
 #include "n64sys.h"
 #endif
 #define MIN_MATCH_SIZE  4      ///< Minimum match size for LZ4.

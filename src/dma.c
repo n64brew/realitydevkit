@@ -247,8 +247,18 @@ static void pi_poll(void)
     // Execute entries until one starts an actual DMA. Entries which are
     // fully executed via CPU (tiny misaligned reads) complete inline, so
     // we must keep going to the next one.
-    while (pi_state == PI_STATE_IDLE && !__pi_queue_empty() && !__dma_busy())
+    while (pi_state == PI_STATE_IDLE && !__pi_queue_empty()) {
+        // A CPU write to the PI bus (eg: io_write) keeps it busy for a short
+        // while after the store. No interrupt is raised when it ends, so wait
+        // for it here: otherwise, nothing would ever start this entry.
+        while (PI_regs->status & PI_STATUS_IO_BUSY) {}
+
+        // External PI DMA: its interrupt will poll the queue again.
+        if (PI_regs->status & PI_STATUS_DMA_BUSY)
+            break;
+
         pi_exec_entry(&pi_msgs[pi_msgs_ridx]);
+    }
 }
 
 /**
@@ -303,7 +313,7 @@ static uint64_t pi_enqueue(uint8_t type, void *ram, pi_addr_t pi_addr, unsigned 
 
     // If the PI is idle, start the transfer immediately. For misaligned
     // reads, this also runs the CPU fixups right now, in caller context.
-    if (pi_state == PI_STATE_IDLE && !__dma_busy())
+    if (pi_state == PI_STATE_IDLE)
         pi_poll();
 
     enable_interrupts();

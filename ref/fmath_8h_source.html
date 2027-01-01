@@ -189,32 +189,40 @@ $(function(){ initResizable(false); });
 <div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span><span class="keywordtype">float</span> <a class="code hl_function" href="fmath_8h.html#aba679558d9d0988d00f7bc3ea7237f65">fm_wrap_angle</a>(<span class="keywordtype">float</span> angle);</div>
 <div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span> </div>
 <div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span><span class="preprocessor">#ifdef LIBDRAGON_FAST_MATH</span></div>
-<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span><span class="preprocessor">    #define truncf(x)     fm_truncf(x)</span></div>
-<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span><span class="preprocessor">    #define floorf(x)     fm_floorf(x)</span></div>
-<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span><span class="preprocessor">    #define ceilf(x)      fm_ceilf(x)</span></div>
-<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span> </div>
-<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>    <span class="comment">// The following macros contain a special-case: when called with constant</span></div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>    <span class="comment">// arguments, they fall back to the standard math.h version. This allows</span></div>
-<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>    <span class="comment">// the compiler to compute an accurate result at compile time.</span></div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>    <span class="comment">// For instance, if we find `sinf(sqrtf(2.0f))` in the source code,</span></div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>    <span class="comment">// we expect that to be resolved at compile-time with the maximum accuracy,</span></div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>    <span class="comment">// so it&#39;s important to generate code that calls the standard C function</span></div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>    <span class="comment">// which is then intrinsified by the compiler.</span></div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span><span class="preprocessor">    #define fmodf(x, y)     ((__builtin_constant_p(x) &amp;&amp; __builtin_constant_p(y)) ? fmodf(x,y) : fm_fmodf(x,y))</span></div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span><span class="preprocessor">    #define sinf(x)         (__builtin_constant_p(x) ? sinf(x) : fm_sinf(x))</span></div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span><span class="preprocessor">    #define cosf(x)         (__builtin_constant_p(x) ? cosf(x) : fm_cosf(x))</span></div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span><span class="preprocessor">    #define sincosf(x,s,c)  (__builtin_constant_p(x) ? sincosf(x,s,c) : fm_sincosf(x,s,c))</span></div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span><span class="preprocessor">    #define atan2f(y, x)    ((__builtin_constant_p(x) &amp;&amp; __builtin_constant_p(y)) ? atan2f(y, x) : fm_atan2f(y, x))</span></div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span><span class="preprocessor">    #define expf(x)         (__builtin_constant_p(x) ? expf(x) : fm_expf(x))</span></div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span><span class="preprocessor">    #define exp2f(x)        (__builtin_constant_p(x) ? exp2f(x) : fm_exp2f(x))</span></div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span> </div>
-<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span><span class="preprocessor">#ifdef __cplusplus</span></div>
-<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>}</div>
-<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span> </div>
-<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span> </div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span><span class="preprocessor">#pragma GCC diagnostic push</span></div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span><span class="preprocessor">#pragma GCC diagnostic warning &quot;-Wcpp&quot;</span></div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span><span class="preprocessor">#warning &quot;LIBDRAGON_FAST_MATH is deprecated. Set RDK_FAST_MATH instead.&quot;</span></div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span><span class="preprocessor">#pragma GCC diagnostic pop</span></div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span><span class="preprocessor">#define RDK_FAST_MATH</span></div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span> </div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span><span class="preprocessor">#ifdef RDK_FAST_MATH</span></div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span><span class="preprocessor">    #define truncf(x)     fm_truncf(x)</span></div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span><span class="preprocessor">    #define floorf(x)     fm_floorf(x)</span></div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span><span class="preprocessor">    #define ceilf(x)      fm_ceilf(x)</span></div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span> </div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>    <span class="comment">// The following macros contain a special-case: when called with constant</span></div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>    <span class="comment">// arguments, they fall back to the standard math.h version. This allows</span></div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>    <span class="comment">// the compiler to compute an accurate result at compile time.</span></div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>    <span class="comment">// For instance, if we find `sinf(sqrtf(2.0f))` in the source code,</span></div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>    <span class="comment">// we expect that to be resolved at compile-time with the maximum accuracy,</span></div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>    <span class="comment">// so it&#39;s important to generate code that calls the standard C function</span></div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>    <span class="comment">// which is then intrinsified by the compiler.</span></div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span><span class="preprocessor">    #define fmodf(x, y)     ((__builtin_constant_p(x) &amp;&amp; __builtin_constant_p(y)) ? fmodf(x,y) : fm_fmodf(x,y))</span></div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span><span class="preprocessor">    #define sinf(x)         (__builtin_constant_p(x) ? sinf(x) : fm_sinf(x))</span></div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span><span class="preprocessor">    #define cosf(x)         (__builtin_constant_p(x) ? cosf(x) : fm_cosf(x))</span></div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span><span class="preprocessor">    #define sincosf(x,s,c)  (__builtin_constant_p(x) ? sincosf(x,s,c) : fm_sincosf(x,s,c))</span></div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span><span class="preprocessor">    #define atan2f(y, x)    ((__builtin_constant_p(x) &amp;&amp; __builtin_constant_p(y)) ? atan2f(y, x) : fm_atan2f(y, x))</span></div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span><span class="preprocessor">    #define expf(x)         (__builtin_constant_p(x) ? expf(x) : fm_expf(x))</span></div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span><span class="preprocessor">    #define exp2f(x)        (__builtin_constant_p(x) ? exp2f(x) : fm_exp2f(x))</span></div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span> </div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span><span class="preprocessor">#ifdef __cplusplus</span></div>
+<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>}</div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span> </div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span> </div>
 <div class="ttc" id="afmath_8h_html_a1428ed86c1871641cb5906fbb5589dbb"><div class="ttname"><a href="fmath_8h.html#a1428ed86c1871641cb5906fbb5589dbb">fm_lerp</a></div><div class="ttdeci">float fm_lerp(float a, float b, float t)</div><div class="ttdoc">Linearly interpolate between two scalar values.</div><div class="ttdef"><b>Definition</b> fmath.h:285</div></div>
 <div class="ttc" id="afmath_8h_html_a5854e3b23e035ed44092d1e17936b55b"><div class="ttname"><a href="fmath_8h.html#a5854e3b23e035ed44092d1e17936b55b">fm_lerp_angle</a></div><div class="ttdeci">float fm_lerp_angle(float a, float b, float t)</div><div class="ttdoc">Linearly interpolate between two angles, using the shortest path.</div><div class="ttdef"><b>Definition</b> fmath.c:119</div></div>
 <div class="ttc" id="afmath_8h_html_a711cab47fa17a28332c596e02431ee2c"><div class="ttname"><a href="fmath_8h.html#a711cab47fa17a28332c596e02431ee2c">fm_cosf</a></div><div class="ttdeci">float fm_cosf(float x)</div><div class="ttdoc">Faster version of cosf.</div><div class="ttdef"><b>Definition</b> fmath.c:53</div></div>
@@ -230,7 +238,7 @@ $(function(){ initResizable(false); });
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 29 2026 09:31:56 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Fri Jan 1 2027 11:03:28 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

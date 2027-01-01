@@ -672,10 +672,6 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>sys_bbplayer</b> (voi
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:gaeee0500fc15a8edadab5e50494669416" id="r_gaeee0500fc15a8edadab5e50494669416"><td class="memItemLeft" align="right" valign="top"><a id="gaeee0500fc15a8edadab5e50494669416" name="gaeee0500fc15a8edadab5e50494669416"></a>
-char&#160;</td><td class="memItemRight" valign="bottom"><b>__libdragon_text_start</b> []</td></tr>
-<tr class="memdesc:gaeee0500fc15a8edadab5e50494669416"><td class="mdescLeft">&#160;</td><td class="mdescRight">Symbol at the start of code (start of ROM contents after header) <br /></td></tr>
-<tr class="separator:gaeee0500fc15a8edadab5e50494669416"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga4e07cc711f6f6d1853ee441b43cb54cb" id="r_ga4e07cc711f6f6d1853ee441b43cb54cb"><td class="memItemLeft" align="right" valign="top"><a id="ga4e07cc711f6f6d1853ee441b43cb54cb" name="ga4e07cc711f6f6d1853ee441b43cb54cb"></a>
 char&#160;</td><td class="memItemRight" valign="bottom"><b>__rom_end</b> []</td></tr>
 <tr class="memdesc:ga4e07cc711f6f6d1853ee441b43cb54cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Symbol at the end of code, data, and sdata (set by the linker) <br /></td></tr>
@@ -1999,8 +1995,8 @@ True if RDK repository was dirty at build time. </td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#ga39042176fdaeae838e23bf77575da2a7">TICKS_DISTANCE</a>(t0, <a class="code hl_define" href="#ga3f00b2f3f7a3bb391282d0b2da8969f1">TICKS_READ</a>())</div>
-<div class="ttc" id="agroup__n64sys_html_ga39042176fdaeae838e23bf77575da2a7"><div class="ttname"><a href="#ga39042176fdaeae838e23bf77575da2a7">TICKS_DISTANCE</a></div><div class="ttdeci">#define TICKS_DISTANCE(from, to)</div><div class="ttdoc">Calculate the time passed between two ticks.</div><div class="ttdef"><b>Definition</b> n64sys.h:241</div></div>
-<div class="ttc" id="agroup__n64sys_html_ga3f00b2f3f7a3bb391282d0b2da8969f1"><div class="ttname"><a href="#ga3f00b2f3f7a3bb391282d0b2da8969f1">TICKS_READ</a></div><div class="ttdeci">#define TICKS_READ()</div><div class="ttdoc">Returns the 32-bit hardware tick counter.</div><div class="ttdef"><b>Definition</b> n64sys.h:226</div></div>
+<div class="ttc" id="agroup__n64sys_html_ga39042176fdaeae838e23bf77575da2a7"><div class="ttname"><a href="#ga39042176fdaeae838e23bf77575da2a7">TICKS_DISTANCE</a></div><div class="ttdeci">#define TICKS_DISTANCE(from, to)</div><div class="ttdoc">Calculate the time passed between two ticks.</div><div class="ttdef"><b>Definition</b> n64sys.h:238</div></div>
+<div class="ttc" id="agroup__n64sys_html_ga3f00b2f3f7a3bb391282d0b2da8969f1"><div class="ttname"><a href="#ga3f00b2f3f7a3bb391282d0b2da8969f1">TICKS_READ</a></div><div class="ttdeci">#define TICKS_READ()</div><div class="ttdoc">Returns the 32-bit hardware tick counter.</div><div class="ttdef"><b>Definition</b> n64sys.h:223</div></div>
 </div><!-- fragment -->
 <p>Return how much time has passed since the instant t0. </p>
 
@@ -2048,7 +2044,7 @@ True if RDK repository was dirty at build time. </td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">(((val) * (<a class="code hl_define" href="#ga3dd7b7d41c220904632461a2d95d61cf">TICKS_PER_SECOND</a> / 1000)))</div>
-<div class="ttc" id="agroup__n64sys_html_ga3dd7b7d41c220904632461a2d95d61cf"><div class="ttname"><a href="#ga3dd7b7d41c220904632461a2d95d61cf">TICKS_PER_SECOND</a></div><div class="ttdeci">#define TICKS_PER_SECOND</div><div class="ttdoc">Number of updates to the count register per second.</div><div class="ttdef"><b>Definition</b> n64sys.h:233</div></div>
+<div class="ttc" id="agroup__n64sys_html_ga3dd7b7d41c220904632461a2d95d61cf"><div class="ttname"><a href="#ga3dd7b7d41c220904632461a2d95d61cf">TICKS_PER_SECOND</a></div><div class="ttdeci">#define TICKS_PER_SECOND</div><div class="ttdoc">Number of updates to the count register per second.</div><div class="ttdef"><b>Definition</b> n64sys.h:230</div></div>
 </div><!-- fragment -->
 <p>Returns equivalent count ticks for the given milliseconds. </p>
 
@@ -3122,7 +3118,7 @@ True if RDK repository was dirty at build time. </td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 29 2026 09:31:58 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Fri Jan 1 2027 11:03:30 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

@@ -121,7 +121,7 @@ Files</h2></td></tr>
 </ul>
 <p>The first four compromises above are similar and in-line with those that are usually accepted by programmers that compile their floating point code using <code>-ffast-math</code>.</p>
 <p>As for the numerical error, there is no single good trade-off that can be generally taken when deciding how much we want to approximate an inverse square root or a trigonometric function. Using the general understanding that most 3D games on N64 are fill-rate limited rather than CPU or RSP limited, this library stays on the side of spending more CPU cycles more than the most basic version, while still offering a couple of orders of magnitudes of speed improvement over the standard C versions (that are fully accurate for all inputs).</p>
-<p>All the functions defined by this library prefixed with "fm_" (eg: <a class="el" href="fmath_8h.html#ac0a97f3dfd3b642796b582bba56b1c4b" title="Faster version of sinf.">fm_sinf</a>). It is possible to define the preprocess macro LIBDRAGON_FAST_MATH to additionally define macros that override the standard library functions, so that calling <code>sinf(x)</code> will actually invoke <code>fm_sinf(x)</code>.</p>
+<p>All the functions defined by this library prefixed with "fm_" (eg: <a class="el" href="fmath_8h.html#ac0a97f3dfd3b642796b582bba56b1c4b" title="Faster version of sinf.">fm_sinf</a>). It is possible to define the preprocess macro RDK_FAST_MATH to additionally define macros that override the standard library functions, so that calling <code>sinf(x)</code> will actually invoke <code>fm_sinf(x)</code>.</p>
 <p>The following C99 functions have been tested and the default implementation is already very good (eg: they are intrinsified):</p>
 <ul>
 <li>fabsf</li>
@@ -131,7 +131,7 @@ Files</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 29 2026 09:31:58 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Fri Jan 1 2027 11:03:30 for Reality Development Kit by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>

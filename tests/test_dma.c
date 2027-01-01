@@ -1,4 +1,5 @@
 #include <malloc.h>
+#include <regsinternal.h>
 
 void test_dma_read_misalign(TestContext *ctx) {
 	uint32_t rom = dfs_rom_addr("counter.dat");
@@ -30,6 +31,48 @@ void test_dma_read_misalign(TestContext *ctx) {
 			run(i, i&1, j);
 			if (ctx->result == TEST_FAILED)
 				return;
+		}
+	}
+}
+
+void test_dma_io_busy(TestContext *ctx) {
+	// A CPU write to the PI bus keeps it busy for a while after the store, and
+	// no interrupt is raised when it ends. Check that a transfer queued in that
+	// window is started anyway.
+	// NOTE: some emulators do raise an interrupt there, which hides the problem.
+	volatile PI_regs_t *pi = (volatile PI_regs_t *)0xA4600000;
+	uint8_t buf[16] __attribute__((aligned(16)));
+	uint32_t rom = dfs_rom_addr("counter.dat");
+	uint32_t word = io_read(rom);
+
+	data_cache_hit_writeback_invalidate(buf, sizeof(buf));
+
+	// Use the slowest bus timings. With the normal ones, the window is so short
+	// that the code often misses it.
+	uint32_t latency = pi->dom1_latency, pulse_width = pi->dom1_pulse_width;
+	DEFER(dma_wait(); pi->dom1_latency = latency; pi->dom1_pulse_width = pulse_width);
+	dma_wait();
+	pi->dom1_latency = 0xFF;
+	pi->dom1_pulse_width = 0xFF;
+
+	// Always write back the same value, in case the cart has a writable ROM.
+	io_write(rom, word);
+	if (!(*PI_STATUS & PI_STATUS_IO_BUSY))
+		SKIP("PI busy time after a CPU write is not emulated");
+
+	for (int i=0; i<64; i++) {
+		io_write(rom, word);
+		uint64_t ticket = dma_read_raw_async(buf, rom, sizeof(buf));
+
+		uint32_t start = TICKS_READ();
+		while (!dma_finished(ticket) && TICKS_SINCE(start) < TICKS_FROM_MS(10)) {}
+
+		if (!dma_finished(ticket)) {
+			// Queue another transfer now that the bus is idle. This gets the
+			// queue going again, so that the next tests can run.
+			dma_read_raw_async(buf, rom, sizeof(buf));
+			dma_wait();
+			ASSERT(false, "transfer never started [%d]", i);
 		}
 	}
 }
